@@ -1,0 +1,171 @@
+(footprint "M1_C1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "C1"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(uuid "a9720da2-c494-41fe-97ed-87a7151cfe88")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.042)
+			)
+		)
+	)
+	(property "Value" "4u7 25V"
+		(at 0 0.6 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6a8127d1-d4ed-44e1-a025-f3a5f40dc39e")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "Datasheet" "https://jlcpcb.com/partdetail/C69335"
+		(at 0 0.6 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e5f10a81-cb77-49d9-b890-db57216975b4")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0.6 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9bd8af48-344e-4670-9fef-0e0282261333")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "MPN" "CL10A475KA8NQNC"
+		(at 0 0.6 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8c5f42d0-dc7c-5037-a17f-124e13bea38f")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "LCSC" "C69335"
+		(at 0 0.6 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "18649b6a-c06e-5335-b8ac-e6523712c332")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "Package" "0603"
+		(at 0 0.6 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "02051d51-dc7e-5978-ab82-3fac02990ffd")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(sheetname "01 USB and charge")
+	(sheetfile "01_Input.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.23 -0.54)
+		(end -1.23 0.54)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "14c53661-5eb4-5ee5-83d9-9752e59d7392")
+	)
+	(fp_line
+		(start -1.23 0.54)
+		(end 1.23 0.54)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8da5d9fe-c9f1-5e8f-97b7-55e55ab32aca")
+	)
+	(fp_line
+		(start 1.23 -0.54)
+		(end -1.23 -0.54)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4e67ef0a-8fc9-57f6-8b3a-f32bd2e4d46b")
+	)
+	(fp_line
+		(start 1.23 0.54)
+		(end 1.23 -0.54)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "790de1f1-daee-5432-95bc-9be8c033ab04")
+	)
+	(fp_rect
+		(start -0.8 -0.4)
+		(end 0.8 0.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b2360c3f-cef1-59fe-8861-8b49cd3bcafb")
+	)
+	(pad "1" smd rect
+		(at -0.74 0)
+		(size 0.76 0.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(zone_connect 1)
+		(thermal_bridge_width 0.225)
+		(thermal_gap 0.21)
+		(uuid "e9183891-4c83-51d7-a8d5-4ea6f1263e50")
+	)
+	(pad "2" smd rect
+		(at 0.74 0)
+		(size 0.76 0.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e01bdabe-0d4f-5d83-a0f7-c50f2417b7de")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D/C1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

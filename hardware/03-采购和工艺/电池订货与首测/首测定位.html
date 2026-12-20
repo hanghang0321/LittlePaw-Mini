@@ -1,0 +1,483 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>小爪 Mini · M13 首测定位</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#f3f5f2;color:#132d31;font:15px/1.5 "Microsoft YaHei",sans-serif;max-width:1050px;padding:clamp(12px,3vw,36px)}
+header,nav,aside{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:24px;letter-spacing:.04em;margin:0}small{letter-spacing:.07em;color:#4d6566}main{display:grid;grid-template-columns:4fr 5fr;gap:20px;margin-top:18px}figure,article{margin:0;padding:16px;border-radius:14px;background:white;border:1px solid #dce3df}button{cursor:pointer;font:inherit;background:white;color:inherit;border:1px solid #ccdbd8;border-radius:7px;padding:6px 13px}button[aria-pressed=true]{background:#12494c;color:white;border-color:#12494c}button:focus-visible{outline:3px solid #db9333}button:hover{border-color:#12494c}aside{justify-content:space-between;font-size:14px}
+svg{width:100%;height:min(53vh,508px);display:block;margin:6px auto}svg g rect{fill:#729894}svg g .selected{fill:#ffd480}#marker{fill:none;stroke:#ffb458;stroke-width:.105;pointer-events:none}svg text{font-size:.68px;text-anchor:middle;fill:#435d5f}figcaption{color:#4d6566;font-size:13px}h2{margin:0 0 8px;font:600 24px/1.4 "Consolas","Microsoft YaHei",sans-serif}h2 span{color:#994711}.summary{padding:14px 16px;background:#eff6f4;border-radius:10px;margin-top:14px}.summary p{margin:3px 0}#note{font-weight:600;margin-top:10px;min-height:45px}#list{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:7px}#list button{display:flex;justify-content:space-between;padding:10px;font:600 14px Consolas,monospace;gap:3px}#list b{opacity:.75}.alert{border-left:3px solid #cb7631;padding:9px 12px;font-size:14px;background:#fff8ef}footer{color:#56676a;font-size:12px;margin-top:12px}a{color:inherit} @media(max-width:710px){main{grid-template-columns:1fr;gap:10px}svg{height:35vh}figure,article{padding:12px}#list button{font-size:13px;padding:9px 7px}button{padding:5px 10px}.summary p{font-size:14px}h1{font-size:20px}}
+</style>
+<header><h1>小爪 Mini · 首测定位</h1><small>M13　/　23.40 × 30.00 mm</small></header>
+<main><figure><aside><strong id="face"></strong><small>天线朝上　USB-C 朝下</small></aside>
+<svg aria-label="主板焊盘投影，橙色圆圈为所选位置" viewBox="-1 -1.65 25.4 33.3">
+<text x="11.7" y="-.55">↑　天线端</text>
+<rect x="0" y="0" rx=".45" width="23.4" height="30" fill="#103d42"/>
+<g id="faceB">
+<rect data-r="H3.1" x="4.95000" y="6.17500" width="1.3" height="0.8" rx="0.12"><title>H3.1 SPK_N</title></rect>
+<rect data-r="H3.2" x="4.95000" y="7.42500" width="1.3" height="0.8" rx="0.12"><title>H3.2 SPK_P</title></rect>
+<rect data-r="H3.MP" x="1.35000" y="2.97500" width="3.0" height="2.1" rx="0.13"><title>H3.MP GND</title></rect>
+<rect data-r="H3.MP" x="1.35000" y="9.32500" width="3.0" height="2.1" rx="0.13"><title>H3.MP GND</title></rect>
+<rect data-r="J1.1" x="13.50000" y="0.55000" width="1" height="5.5" rx="0.15"><title>J1.1 BAT</title></rect>
+<rect data-r="J1.2" x="11.50000" y="0.55000" width="1" height="5.5" rx="0.15"><title>J1.2 NTC</title></rect>
+<rect data-r="J1.3" x="9.50000" y="0.55000" width="1" height="5.5" rx="0.15"><title>J1.3 GND</title></rect>
+<rect data-r="J1.MP" x="15.60000" y="4.05000" width="1.6" height="3" rx="0.17"><title>J1.MP GND</title></rect>
+<rect data-r="J1.MP" x="6.80000" y="4.05000" width="1.6" height="3" rx="0.17"><title>J1.MP GND</title></rect>
+<rect data-r="C33.1" x="1.91000" y="25.37000" width="0.32" height="0.34" rx="0"><title>C33.1 GND</title></rect>
+<rect data-r="C33.2" x="1.35000" y="25.37000" width="0.32" height="0.34" rx="0"><title>C33.2 BIAS12</title></rect>
+<rect data-r="C71.1" x="1.91000" y="26.03000" width="0.32" height="0.34" rx="0"><title>C71.1 GND</title></rect>
+<rect data-r="C71.2" x="1.35000" y="26.03000" width="0.32" height="0.34" rx="0"><title>C71.2 BIAS12</title></rect>
+<rect data-r="C53.1" x="21.07000" y="26.76000" width="0.32" height="0.34" rx="0"><title>C53.1 MIC2</title></rect>
+<rect data-r="C53.2" x="20.51000" y="26.76000" width="0.32" height="0.34" rx="0"><title>C53.2 M2_P</title></rect>
+<rect data-r="C66.1" x="21.07000" y="26.02000" width="0.32" height="0.34" rx="0"><title>C66.1 GND</title></rect>
+<rect data-r="C66.2" x="20.51000" y="26.02000" width="0.32" height="0.34" rx="0"><title>C66.2 M2_N</title></rect>
+<rect data-r="C32.1" x="3.01000" y="26.53000" width="0.32" height="0.34" rx="0"><title>C32.1 MIC1</title></rect>
+<rect data-r="C32.2" x="3.57000" y="26.53000" width="0.32" height="0.34" rx="0"><title>C32.2 M1_P</title></rect>
+<rect data-r="C85.1" x="3.01000" y="25.85000" width="0.32" height="0.34" rx="0"><title>C85.1 GND</title></rect>
+<rect data-r="C85.2" x="3.57000" y="25.85000" width="0.32" height="0.34" rx="0"><title>C85.2 M1_N</title></rect>
+<rect data-r="U2.1" x="19.71500" y="2.85000" width="0.67" height="0.3" rx="0.05"><title>U2.1 V33</title></rect>
+<rect data-r="U2.8" x="21.19500" y="2.85000" width="0.67" height="0.3" rx="0.05"><title>U2.8 FB</title></rect>
+<rect data-r="U2.2" x="19.71500" y="3.35000" width="0.67" height="0.3" rx="0.05"><title>U2.2 LX2</title></rect>
+<rect data-r="U2.7" x="21.19500" y="3.35000" width="0.67" height="0.3" rx="0.05"><title>U2.7 GND</title></rect>
+<rect data-r="U2.3" x="19.71500" y="3.85000" width="0.67" height="0.3" rx="0.05"><title>U2.3 LX1</title></rect>
+<rect data-r="U2.6" x="21.19500" y="3.85000" width="0.67" height="0.3" rx="0.05"><title>U2.6 GND</title></rect>
+<rect data-r="U2.4" x="19.71500" y="4.35000" width="0.67" height="0.3" rx="0.05"><title>U2.4 SYS</title></rect>
+<rect data-r="U2.5" x="21.19500" y="4.35000" width="0.67" height="0.3" rx="0.05"><title>U2.5 SYS</title></rect>
+<rect data-r="L1.1" x="17.60000" y="2.65000" width="1.8" height="0.85" rx="0"><title>L1.1 LX2</title></rect>
+<rect data-r="L1.2" x="17.60000" y="4.00000" width="1.8" height="0.85" rx="0"><title>L1.2 LX1</title></rect>
+<rect data-r="C8.1" x="21.15000" y="1.52000" width="0.76" height="0.86" rx="0"><title>C8.1 GND</title></rect>
+<rect data-r="C8.2" x="19.67000" y="1.52000" width="0.76" height="0.86" rx="0"><title>C8.2 V33</title></rect>
+<rect data-r="C5.1" x="21.15000" y="5.12000" width="0.76" height="0.86" rx="0"><title>C5.1 GND</title></rect>
+<rect data-r="C5.2" x="19.67000" y="5.12000" width="0.76" height="0.86" rx="0"><title>C5.2 SYS</title></rect>
+<rect data-r="R9.1" x="22.33000" y="1.61000" width="0.56" height="0.5" rx="0"><title>R9.1 V33</title></rect>
+<rect data-r="R9.2" x="22.33000" y="2.51000" width="0.56" height="0.5" rx="0"><title>R9.2 FB</title></rect>
+<rect data-r="R12.1" x="22.13000" y="4.40000" width="0.34" height="0.32" rx="0"><title>R12.1 FB</title></rect>
+<rect data-r="R12.2" x="22.13000" y="4.96000" width="0.34" height="0.32" rx="0"><title>R12.2 GND</title></rect>
+<rect data-r="C7.1" x="20.84000" y="0.81000" width="0.32" height="0.34" rx="0"><title>C7.1 GND</title></rect>
+<rect data-r="C7.2" x="20.28000" y="0.81000" width="0.32" height="0.34" rx="0"><title>C7.2 V33</title></rect>
+<rect data-r="C6.1" x="20.91000" y="6.20000" width="0.32" height="0.34" rx="0"><title>C6.1 GND</title></rect>
+<rect data-r="C6.2" x="20.35000" y="6.20000" width="0.32" height="0.34" rx="0"><title>C6.2 SYS</title></rect>
+<rect data-r="U1.1" x="17.94000" y="8.60000" width="0.5" height="0.2" rx="0.05"><title>U1.1 SYS</title></rect>
+<rect data-r="U1.10" x="20.04000" y="8.60000" width="0.5" height="0.2" rx="0.05"><title>U1.10 VBUS</title></rect>
+<rect data-r="U1.2" x="17.94000" y="9.00000" width="0.5" height="0.2" rx="0.05"><title>U1.2 BAT</title></rect>
+<rect data-r="U1.9" x="20.04000" y="9.00000" width="0.5" height="0.2" rx="0.05"><title>U1.9 STAT1</title></rect>
+<rect data-r="U1.3" x="17.94000" y="9.40000" width="0.5" height="0.2" rx="0.05"><title>U1.3 STAT2</title></rect>
+<rect data-r="U1.8" x="20.04000" y="9.40000" width="0.5" height="0.2" rx="0.05"><title>U1.8 ISET</title></rect>
+<rect data-r="U1.4" x="17.94000" y="9.80000" width="0.5" height="0.2" rx="0.05"><title>U1.4 CE_N</title></rect>
+<rect data-r="U1.7" x="20.04000" y="9.80000" width="0.5" height="0.2" rx="0.05"><title>U1.7 VSET</title></rect>
+<rect data-r="U1.5" x="17.94000" y="10.20000" width="0.5" height="0.2" rx="0.05"><title>U1.5 GND</title></rect>
+<rect data-r="U1.6" x="20.04000" y="10.20000" width="0.5" height="0.2" rx="0.05"><title>U1.6 TS</title></rect>
+<rect data-r="U1.11" x="18.79000" y="8.75000" width="0.9" height="1.5" rx="0.05"><title>U1.11 GND</title></rect>
+<rect data-r="C1.1" x="21.06000" y="6.76400" width="0.86" height="0.76" rx="0"><title>C1.1 GND</title></rect>
+<rect data-r="C1.2" x="21.06000" y="8.24400" width="0.86" height="0.76" rx="0"><title>C1.2 VBUS</title></rect>
+<rect data-r="C3.1" x="19.11000" y="7.13000" width="0.76" height="0.86" rx="0"><title>C3.1 GND</title></rect>
+<rect data-r="C3.2" x="17.63000" y="7.13000" width="0.76" height="0.86" rx="0"><title>C3.2 SYS</title></rect>
+<rect data-r="C11.1" x="16.43000" y="9.94000" width="0.86" height="0.76" rx="0"><title>C11.1 GND</title></rect>
+<rect data-r="C11.2" x="16.43000" y="8.46000" width="0.86" height="0.76" rx="0"><title>C11.2 BAT</title></rect>
+<rect data-r="RT1.1" x="21.10000" y="10.63000" width="0.56" height="0.5" rx="0"><title>RT1.1 TS</title></rect>
+<rect data-r="RT1.2" x="21.10000" y="11.53000" width="0.56" height="0.5" rx="0"><title>RT1.2 GND</title></rect>
+<rect data-r="R2.1" x="21.76000" y="9.77000" width="0.32" height="0.34" rx="0"><title>R2.1 GND</title></rect>
+<rect data-r="R2.2" x="21.20000" y="9.77000" width="0.32" height="0.34" rx="0"><title>R2.2 VSET</title></rect>
+<rect data-r="R1.1" x="21.54000" y="9.22000" width="0.32" height="0.34" rx="0"><title>R1.1 GND</title></rect>
+<rect data-r="R1.2" x="20.98000" y="9.22000" width="0.32" height="0.34" rx="0"><title>R1.2 ISET</title></rect>
+<rect data-r="R5.1" x="17.66000" y="11.03000" width="0.34" height="0.32" rx="0"><title>R5.1 SYS</title></rect>
+<rect data-r="R5.2" x="17.66000" y="11.59000" width="0.34" height="0.32" rx="0"><title>R5.2 CE_N</title></rect>
+<rect data-r="Q1.1" x="18.11000" y="13.68000" width="0.8" height="0.5" rx="0"><title>Q1.1 WIN</title></rect>
+<rect data-r="Q1.2" x="18.11000" y="12.38000" width="0.8" height="0.5" rx="0"><title>Q1.2 GND</title></rect>
+<rect data-r="Q1.3" x="15.91000" y="13.03000" width="0.8" height="0.5" rx="0"><title>Q1.3 CE_N</title></rect>
+<rect data-r="U5.1" x="15.09000" y="15.51000" width="1.5" height="0.45" rx="0.05"><title>U5.1 WIN</title></rect>
+<rect data-r="U5.8" x="20.89000" y="15.51000" width="1.5" height="0.45" rx="0.05"><title>U5.8 VBUS</title></rect>
+<rect data-r="U5.2" x="15.09000" y="16.16000" width="1.5" height="0.45" rx="0.05"><title>U5.2 NTC</title></rect>
+<rect data-r="U5.7" x="20.89000" y="16.16000" width="1.5" height="0.45" rx="0.05"><title>U5.7 WIN</title></rect>
+<rect data-r="U5.3" x="15.09000" y="16.81000" width="1.5" height="0.45" rx="0.05"><title>U5.3 COLD</title></rect>
+<rect data-r="U5.6" x="20.89000" y="16.81000" width="1.5" height="0.45" rx="0.05"><title>U5.6 HOT</title></rect>
+<rect data-r="U5.4" x="15.09000" y="17.46000" width="1.5" height="0.45" rx="0.05"><title>U5.4 GND</title></rect>
+<rect data-r="U5.5" x="20.89000" y="17.46000" width="1.5" height="0.45" rx="0.05"><title>U5.5 NTC</title></rect>
+<rect data-r="C12.1" x="21.81000" y="14.08000" width="0.32" height="0.34" rx="0"><title>C12.1 GND</title></rect>
+<rect data-r="C12.2" x="21.25000" y="14.08000" width="0.32" height="0.34" rx="0"><title>C12.2 VBUS</title></rect>
+<rect data-r="R11.1" x="19.87000" y="12.98000" width="0.32" height="0.34" rx="0"><title>R11.1 VBUS</title></rect>
+<rect data-r="R11.2" x="20.43000" y="12.98000" width="0.32" height="0.34" rx="0"><title>R11.2 WIN</title></rect>
+<rect data-r="R14.1" x="19.87000" y="13.68000" width="0.32" height="0.34" rx="0"><title>R14.1 WIN</title></rect>
+<rect data-r="R14.2" x="20.43000" y="13.68000" width="0.32" height="0.34" rx="0"><title>R14.2 GND</title></rect>
+<rect data-r="R15.1" x="16.54000" y="18.62000" width="0.32" height="0.34" rx="0"><title>R15.1 VBUS</title></rect>
+<rect data-r="R15.2" x="17.10000" y="18.62000" width="0.32" height="0.34" rx="0"><title>R15.2 COLD</title></rect>
+<rect data-r="R16.1" x="18.02000" y="18.62000" width="0.32" height="0.34" rx="0"><title>R16.1 COLD</title></rect>
+<rect data-r="R16.2" x="18.58000" y="18.62000" width="0.32" height="0.34" rx="0"><title>R16.2 HOT</title></rect>
+<rect data-r="R17.1" x="19.44000" y="18.62000" width="0.32" height="0.34" rx="0"><title>R17.1 HOT</title></rect>
+<rect data-r="R17.2" x="20.00000" y="18.62000" width="0.32" height="0.34" rx="0"><title>R17.2 LAD</title></rect>
+<rect data-r="R18.1" x="20.86000" y="18.62000" width="0.32" height="0.34" rx="0"><title>R18.1 LAD</title></rect>
+<rect data-r="R18.2" x="21.42000" y="18.62000" width="0.32" height="0.34" rx="0"><title>R18.2 GND</title></rect>
+<rect data-r="R19.1" x="19.63000" y="14.59000" width="0.32" height="0.34" rx="0"><title>R19.1 VBUS</title></rect>
+<rect data-r="R19.2" x="19.07000" y="14.59000" width="0.32" height="0.34" rx="0"><title>R19.2 NTC</title></rect>
+<rect data-r="R20.1" x="18.15000" y="14.59000" width="0.32" height="0.34" rx="0"><title>R20.1 NTC</title></rect>
+<rect data-r="R20.2" x="17.59000" y="14.59000" width="0.32" height="0.34" rx="0"><title>R20.2 GND</title></rect>
+<rect data-r="U3.1" x="19.30000" y="21.79000" width="1.1" height="0.6" rx="0.05"><title>U3.1 V33</title></rect>
+<rect data-r="U3.2" x="19.30000" y="20.84000" width="1.1" height="0.6" rx="0.05"><title>U3.2 GND</title></rect>
+<rect data-r="U3.3" x="19.30000" y="19.89000" width="1.1" height="0.6" rx="0.05"><title>U3.3 V33</title></rect>
+<rect data-r="U3.4" x="16.70000" y="19.89000" width="1.1" height="0.6" rx="0.05"><title>U3.4 unconnected-(U3-NC-Pad4)</title></rect>
+<rect data-r="U3.5" x="16.70000" y="21.79000" width="1.1" height="0.6" rx="0.05"><title>U3.5 A30</title></rect>
+<rect data-r="C2.1" x="20.76000" y="21.35000" width="0.56" height="0.5" rx="0"><title>C2.1 GND</title></rect>
+<rect data-r="C2.2" x="20.76000" y="20.45000" width="0.56" height="0.5" rx="0"><title>C2.2 V33</title></rect>
+<rect data-r="C4.1" x="19.11000" y="23.27000" width="0.76" height="0.86" rx="0"><title>C4.1 GND</title></rect>
+<rect data-r="C4.2" x="17.63000" y="23.27000" width="0.76" height="0.86" rx="0"><title>C4.2 A30</title></rect>
+<rect data-r="U6.1" x="13.76000" y="13.24000" width="0.7" height="0.2" rx="0"><title>U6.1 SCL</title></rect>
+<rect data-r="U6.2" x="13.76000" y="12.84000" width="0.7" height="0.2" rx="0"><title>U6.2 MCLK</title></rect>
+<rect data-r="U6.3" x="13.76000" y="12.44000" width="0.7" height="0.2" rx="0"><title>U6.3 V33</title></rect>
+<rect data-r="U6.4" x="13.76000" y="12.04000" width="0.7" height="0.2" rx="0"><title>U6.4 V33</title></rect>
+<rect data-r="U6.5" x="13.76000" y="11.64000" width="0.7" height="0.2" rx="0"><title>U6.5 GND</title></rect>
+<rect data-r="U6.6" x="13.30000" y="10.68000" width="0.2" height="0.7" rx="0"><title>U6.6 BCLK</title></rect>
+<rect data-r="U6.7" x="12.90000" y="10.68000" width="0.2" height="0.7" rx="0"><title>U6.7 unconnected-(U6-ASDOUT-Pad7)</title></rect>
+<rect data-r="U6.8" x="12.50000" y="10.68000" width="0.2" height="0.7" rx="0"><title>U6.8 LRCK</title></rect>
+<rect data-r="U6.9" x="12.10000" y="10.68000" width="0.2" height="0.7" rx="0"><title>U6.9 I2S_TX</title></rect>
+<rect data-r="U6.10" x="11.70000" y="10.68000" width="0.2" height="0.7" rx="0"><title>U6.10 GND</title></rect>
+<rect data-r="U6.11" x="10.74000" y="11.64000" width="0.7" height="0.2" rx="0"><title>U6.11 A30</title></rect>
+<rect data-r="U6.12" x="10.74000" y="12.04000" width="0.7" height="0.2" rx="0"><title>U6.12 DAC_P</title></rect>
+<rect data-r="U6.13" x="10.74000" y="12.44000" width="0.7" height="0.2" rx="0"><title>U6.13 DAC_N</title></rect>
+<rect data-r="U6.14" x="10.74000" y="12.84000" width="0.7" height="0.2" rx="0"><title>U6.14 DAC_REF</title></rect>
+<rect data-r="U6.15" x="10.74000" y="13.24000" width="0.7" height="0.2" rx="0"><title>U6.15 ADC_REF</title></rect>
+<rect data-r="U6.16" x="11.70000" y="13.70000" width="0.2" height="0.7" rx="0"><title>U6.16 VMID</title></rect>
+<rect data-r="U6.17" x="12.10000" y="13.70000" width="0.2" height="0.7" rx="0"><title>U6.17 unconnected-(U6-MIC1N-Pad17)</title></rect>
+<rect data-r="U6.18" x="12.50000" y="13.70000" width="0.2" height="0.7" rx="0"><title>U6.18 unconnected-(U6-MIC1P-Pad18)</title></rect>
+<rect data-r="U6.19" x="12.90000" y="13.70000" width="0.2" height="0.7" rx="0"><title>U6.19 SDA</title></rect>
+<rect data-r="U6.20" x="13.30000" y="13.70000" width="0.2" height="0.7" rx="0"><title>U6.20 GND</title></rect>
+<rect data-r="U6.21" x="11.75000" y="11.69000" width="1.7" height="1.7" rx="0"><title>U6.21 GND</title></rect>
+<rect data-r="C48.1" x="15.30500" y="11.66000" width="0.32" height="0.34" rx="0"><title>C48.1 GND</title></rect>
+<rect data-r="C48.2" x="14.74500" y="11.66000" width="0.32" height="0.34" rx="0"><title>C48.2 V33</title></rect>
+<rect data-r="C49.1" x="15.30500" y="12.31000" width="0.32" height="0.34" rx="0"><title>C49.1 GND</title></rect>
+<rect data-r="C49.2" x="14.74500" y="12.31000" width="0.32" height="0.34" rx="0"><title>C49.2 V33</title></rect>
+<rect data-r="C52.1" x="9.54000" y="10.70000" width="0.32" height="0.34" rx="0"><title>C52.1 GND</title></rect>
+<rect data-r="C52.2" x="10.10000" y="10.70000" width="0.32" height="0.34" rx="0"><title>C52.2 A30</title></rect>
+<rect data-r="C38.1" x="10.09000" y="14.10000" width="0.34" height="0.32" rx="0"><title>C38.1 GND</title></rect>
+<rect data-r="C38.2" x="10.09000" y="13.54000" width="0.34" height="0.32" rx="0"><title>C38.2 DAC_REF</title></rect>
+<rect data-r="C37.1" x="10.29000" y="15.25000" width="0.34" height="0.32" rx="0"><title>C37.1 GND</title></rect>
+<rect data-r="C37.2" x="10.29000" y="14.69000" width="0.34" height="0.32" rx="0"><title>C37.2 ADC_REF</title></rect>
+<rect data-r="C36.1" x="11.15000" y="15.25000" width="0.34" height="0.32" rx="0"><title>C36.1 GND</title></rect>
+<rect data-r="C36.2" x="11.15000" y="14.69000" width="0.34" height="0.32" rx="0"><title>C36.2 VMID</title></rect>
+<rect data-r="U7.1" x="3.04000" y="18.08000" width="0.33" height="1.5" rx="0"><title>U7.1 PA_EN</title></rect>
+<rect data-r="U7.8" x="3.04000" y="13.88000" width="0.33" height="1.5" rx="0"><title>U7.8 PA_OUT_N</title></rect>
+<rect data-r="U7.2" x="3.69000" y="18.08000" width="0.33" height="1.5" rx="0"><title>U7.2 unconnected-(U7-NC-Pad2)</title></rect>
+<rect data-r="U7.7" x="3.69000" y="13.88000" width="0.33" height="1.5" rx="0"><title>U7.7 GND</title></rect>
+<rect data-r="U7.3" x="4.34000" y="18.08000" width="0.33" height="1.5" rx="0"><title>U7.3 PA_IN_P</title></rect>
+<rect data-r="U7.6" x="4.34000" y="13.88000" width="0.33" height="1.5" rx="0"><title>U7.6 SYS</title></rect>
+<rect data-r="U7.4" x="4.99000" y="18.08000" width="0.33" height="1.5" rx="0"><title>U7.4 PA_IN_N</title></rect>
+<rect data-r="U7.5" x="4.99000" y="13.88000" width="0.33" height="1.5" rx="0"><title>U7.5 PA_OUT_P</title></rect>
+<rect data-r="C46.1" x="9.70000" y="11.31000" width="0.5" height="0.56" rx="0"><title>C46.1 DAC_P</title></rect>
+<rect data-r="C46.2" x="8.80000" y="11.31000" width="0.5" height="0.56" rx="0"><title>C46.2 LINE_P</title></rect>
+<rect data-r="C44.1" x="9.70000" y="12.30000" width="0.5" height="0.56" rx="0"><title>C44.1 DAC_N</title></rect>
+<rect data-r="C44.2" x="8.80000" y="12.30000" width="0.5" height="0.56" rx="0"><title>C44.2 LINE_N</title></rect>
+<rect data-r="C40.1" x="8.24000" y="11.42000" width="0.32" height="0.34" rx="0"><title>C40.1 LINE_P</title></rect>
+<rect data-r="C40.2" x="7.68000" y="11.42000" width="0.32" height="0.34" rx="0"><title>C40.2 AC_P</title></rect>
+<rect data-r="C45.1" x="8.24000" y="12.41000" width="0.32" height="0.34" rx="0"><title>C45.1 LINE_N</title></rect>
+<rect data-r="C45.2" x="7.68000" y="12.41000" width="0.32" height="0.34" rx="0"><title>C45.2 AC_N</title></rect>
+<rect data-r="R62.1" x="5.98000" y="19.33000" width="0.32" height="0.34" rx="0"><title>R62.1 PA_IN_P</title></rect>
+<rect data-r="R62.2" x="6.54000" y="19.33000" width="0.32" height="0.34" rx="0"><title>R62.2 AC_P</title></rect>
+<rect data-r="R28.1" x="5.98000" y="18.63000" width="0.32" height="0.34" rx="0"><title>R28.1 PA_IN_N</title></rect>
+<rect data-r="R28.2" x="6.54000" y="18.63000" width="0.32" height="0.34" rx="0"><title>R28.2 AC_N</title></rect>
+<rect data-r="R31.1" x="3.97000" y="20.07000" width="0.32" height="0.34" rx="0"><title>R31.1 GND</title></rect>
+<rect data-r="R31.2" x="3.41000" y="20.07000" width="0.32" height="0.34" rx="0"><title>R31.2 PA_EN</title></rect>
+<rect data-r="R30.1" x="2.09000" y="20.07000" width="0.32" height="0.34" rx="0"><title>R30.1 PA_CMD</title></rect>
+<rect data-r="R30.2" x="2.65000" y="20.07000" width="0.32" height="0.34" rx="0"><title>R30.2 PA_EN</title></rect>
+<rect data-r="C55.1" x="3.48000" y="12.29000" width="0.5" height="0.56" rx="0"><title>C55.1 GND</title></rect>
+<rect data-r="C55.2" x="4.38000" y="12.29000" width="0.5" height="0.56" rx="0"><title>C55.2 SYS</title></rect>
+<rect data-r="C56.1" x="3.74000" y="13.17000" width="0.32" height="0.34" rx="0"><title>C56.1 GND</title></rect>
+<rect data-r="C56.2" x="4.30000" y="13.17000" width="0.32" height="0.34" rx="0"><title>C56.2 SYS</title></rect>
+<rect data-r="C57.1" x="5.73000" y="12.74000" width="0.32" height="0.34" rx="0"><title>C57.1 GND</title></rect>
+<rect data-r="C57.2" x="5.17000" y="12.74000" width="0.32" height="0.34" rx="0"><title>C57.2 SYS</title></rect>
+<rect data-r="L5.1" x="6.02000" y="14.32000" width="0.5" height="0.56" rx="0"><title>L5.1 PA_OUT_P</title></rect>
+<rect data-r="L5.2" x="6.92000" y="14.32000" width="0.5" height="0.56" rx="0"><title>L5.2 SPK_P</title></rect>
+<rect data-r="L8.1" x="1.78000" y="14.32000" width="0.5" height="0.56" rx="0"><title>L8.1 PA_OUT_N</title></rect>
+<rect data-r="L8.2" x="0.88000" y="14.32000" width="0.5" height="0.56" rx="0"><title>L8.2 SPK_N</title></rect>
+<rect data-r="C43.1" x="6.50000" y="11.96000" width="0.56" height="0.5" rx="0"><title>C43.1 SPK_P</title></rect>
+<rect data-r="C43.2" x="6.50000" y="12.86000" width="0.56" height="0.5" rx="0"><title>C43.2 GND</title></rect>
+<rect data-r="C39.1" x="1.27000" y="12.86000" width="0.56" height="0.5" rx="0"><title>C39.1 GND</title></rect>
+<rect data-r="C39.2" x="1.27000" y="11.96000" width="0.56" height="0.5" rx="0"><title>C39.2 SPK_N</title></rect>
+<rect data-r="U8.1" x="9.35000" y="19.88000" width="0.68" height="0.2" rx="0"><title>U8.1 GND</title></rect>
+<rect data-r="U8.2" x="9.35000" y="20.28000" width="0.68" height="0.2" rx="0"><title>U8.2 GND</title></rect>
+<rect data-r="U8.3" x="9.35000" y="20.68000" width="0.68" height="0.2" rx="0"><title>U8.3 SDA</title></rect>
+<rect data-r="U8.4" x="9.35000" y="21.08000" width="0.68" height="0.2" rx="0"><title>U8.4 SCL</title></rect>
+<rect data-r="U8.5" x="9.35000" y="21.48000" width="0.68" height="0.2" rx="0"><title>U8.5 MCLK</title></rect>
+<rect data-r="U8.6" x="9.35000" y="21.88000" width="0.68" height="0.2" rx="0"><title>U8.6 V33</title></rect>
+<rect data-r="U8.7" x="9.35000" y="22.28000" width="0.68" height="0.2" rx="0"><title>U8.7 V33</title></rect>
+<rect data-r="U8.8" x="9.35000" y="22.68000" width="0.68" height="0.2" rx="0"><title>U8.8 GND</title></rect>
+<rect data-r="U8.9" x="10.19000" y="23.04000" width="0.2" height="0.68" rx="0"><title>U8.9 BCLK</title></rect>
+<rect data-r="U8.10" x="10.59000" y="23.04000" width="0.2" height="0.68" rx="0"><title>U8.10 LRCK</title></rect>
+<rect data-r="U8.11" x="10.99000" y="23.04000" width="0.2" height="0.68" rx="0"><title>U8.11 SDOUT</title></rect>
+<rect data-r="U8.12" x="11.39000" y="23.04000" width="0.2" height="0.68" rx="0"><title>U8.12 unconnected-(U8-SDOUT2-Pad12)</title></rect>
+<rect data-r="U8.13" x="11.79000" y="23.04000" width="0.2" height="0.68" rx="0"><title>U8.13 unconnected-(U8-INT-Pad13)</title></rect>
+<rect data-r="U8.14" x="12.19000" y="23.04000" width="0.2" height="0.68" rx="0"><title>U8.14 unconnected-(U8-DMIC_CLK-Pad14)</title></rect>
+<rect data-r="U8.15" x="12.59000" y="23.04000" width="0.2" height="0.68" rx="0"><title>U8.15 IN1_N</title></rect>
+<rect data-r="U8.16" x="12.99000" y="23.04000" width="0.2" height="0.68" rx="0"><title>U8.16 IN1_P</title></rect>
+<rect data-r="U8.17" x="13.35000" y="22.68000" width="0.68" height="0.2" rx="0"><title>U8.17 REFP12</title></rect>
+<rect data-r="U8.18" x="13.35000" y="22.28000" width="0.68" height="0.2" rx="0"><title>U8.18 REFQ12</title></rect>
+<rect data-r="U8.19" x="13.35000" y="21.88000" width="0.68" height="0.2" rx="0"><title>U8.19 IN2_P</title></rect>
+<rect data-r="U8.20" x="13.35000" y="21.48000" width="0.68" height="0.2" rx="0"><title>U8.20 IN2_N</title></rect>
+<rect data-r="U8.21" x="13.35000" y="21.08000" width="0.68" height="0.2" rx="0"><title>U8.21 GND</title></rect>
+<rect data-r="U8.22" x="13.35000" y="20.68000" width="0.68" height="0.2" rx="0"><title>U8.22 A30</title></rect>
+<rect data-r="U8.23" x="13.35000" y="20.28000" width="0.68" height="0.2" rx="0"><title>U8.23 A30</title></rect>
+<rect data-r="U8.24" x="13.35000" y="19.88000" width="0.68" height="0.2" rx="0"><title>U8.24 BIAS12</title></rect>
+<rect data-r="U8.25" x="12.99000" y="19.04000" width="0.2" height="0.68" rx="0"><title>U8.25 REFQM</title></rect>
+<rect data-r="U8.26" x="12.59000" y="19.04000" width="0.2" height="0.68" rx="0"><title>U8.26 BIAS34</title></rect>
+<rect data-r="U8.27" x="12.19000" y="19.04000" width="0.2" height="0.68" rx="0"><title>U8.27 IN4_N</title></rect>
+<rect data-r="U8.28" x="11.79000" y="19.04000" width="0.2" height="0.68" rx="0"><title>U8.28 IN4_P</title></rect>
+<rect data-r="U8.29" x="11.39000" y="19.04000" width="0.2" height="0.68" rx="0"><title>U8.29 REFP34</title></rect>
+<rect data-r="U8.30" x="10.99000" y="19.04000" width="0.2" height="0.68" rx="0"><title>U8.30 REFQ34</title></rect>
+<rect data-r="U8.31" x="10.59000" y="19.04000" width="0.2" height="0.68" rx="0"><title>U8.31 IN3_P</title></rect>
+<rect data-r="U8.32" x="10.19000" y="19.04000" width="0.2" height="0.68" rx="0"><title>U8.32 IN3_N</title></rect>
+<rect data-r="U8.33" x="10.34000" y="20.03000" width="2.7" height="2.7" rx="0"><title>U8.33 GND</title></rect>
+<rect data-r="C95.1" x="13.46000" y="17.55500" width="0.34" height="0.32" rx="0"><title>C95.1 GND</title></rect>
+<rect data-r="C95.2" x="13.46000" y="18.11500" width="0.34" height="0.32" rx="0"><title>C95.2 REFQM</title></rect>
+<rect data-r="C96.1" x="12.91500" y="17.55500" width="0.34" height="0.32" rx="0"><title>C96.1 GND</title></rect>
+<rect data-r="C96.2" x="12.91500" y="18.11500" width="0.34" height="0.32" rx="0"><title>C96.2 BIAS34</title></rect>
+<rect data-r="C93.1" x="12.37000" y="17.55500" width="0.34" height="0.32" rx="0"><title>C93.1 GND</title></rect>
+<rect data-r="C93.2" x="12.37000" y="18.11500" width="0.34" height="0.32" rx="0"><title>C93.2 IN4_N</title></rect>
+<rect data-r="C94.1" x="11.82500" y="17.55500" width="0.34" height="0.32" rx="0"><title>C94.1 GND</title></rect>
+<rect data-r="C94.2" x="11.82500" y="18.11500" width="0.34" height="0.32" rx="0"><title>C94.2 IN4_P</title></rect>
+<rect data-r="C97.1" x="11.28000" y="17.55500" width="0.34" height="0.32" rx="0"><title>C97.1 GND</title></rect>
+<rect data-r="C97.2" x="11.28000" y="18.11500" width="0.34" height="0.32" rx="0"><title>C97.2 REFP34</title></rect>
+<rect data-r="C98.1" x="10.73500" y="17.55500" width="0.34" height="0.32" rx="0"><title>C98.1 GND</title></rect>
+<rect data-r="C98.2" x="10.73500" y="18.11500" width="0.34" height="0.32" rx="0"><title>C98.2 REFQ34</title></rect>
+<rect data-r="C101.1" x="14.92000" y="19.15000" width="0.32" height="0.34" rx="0"><title>C101.1 GND</title></rect>
+<rect data-r="C101.2" x="14.36000" y="19.15000" width="0.32" height="0.34" rx="0"><title>C101.2 BIAS12</title></rect>
+<rect data-r="C106.1" x="14.92000" y="19.78000" width="0.32" height="0.34" rx="0"><title>C106.1 GND</title></rect>
+<rect data-r="C106.2" x="14.36000" y="19.78000" width="0.32" height="0.34" rx="0"><title>C106.2 A30</title></rect>
+<rect data-r="C105.1" x="14.92000" y="20.39000" width="0.32" height="0.34" rx="0"><title>C105.1 GND</title></rect>
+<rect data-r="C105.2" x="14.36000" y="20.39000" width="0.32" height="0.34" rx="0"><title>C105.2 A30</title></rect>
+<rect data-r="C107.1" x="14.36000" y="21.26000" width="0.32" height="0.34" rx="0"><title>C107.1 IN2_N</title></rect>
+<rect data-r="C107.2" x="14.92000" y="21.26000" width="0.32" height="0.34" rx="0"><title>C107.2 M2_N</title></rect>
+<rect data-r="C104.1" x="14.36000" y="21.87000" width="0.32" height="0.34" rx="0"><title>C104.1 IN2_P</title></rect>
+<rect data-r="C104.2" x="14.92000" y="21.87000" width="0.32" height="0.34" rx="0"><title>C104.2 M2_P</title></rect>
+<rect data-r="C103.1" x="14.92000" y="22.46000" width="0.32" height="0.34" rx="0"><title>C103.1 GND</title></rect>
+<rect data-r="C103.2" x="14.36000" y="22.46000" width="0.32" height="0.34" rx="0"><title>C103.2 REFQ12</title></rect>
+<rect data-r="C102.1" x="14.92000" y="23.06000" width="0.32" height="0.34" rx="0"><title>C102.1 GND</title></rect>
+<rect data-r="C102.2" x="14.36000" y="23.06000" width="0.32" height="0.34" rx="0"><title>C102.2 REFP12</title></rect>
+<rect data-r="C69.1" x="8.14000" y="21.93000" width="0.32" height="0.34" rx="0"><title>C69.1 GND</title></rect>
+<rect data-r="C69.2" x="8.70000" y="21.93000" width="0.32" height="0.34" rx="0"><title>C69.2 V33</title></rect>
+<rect data-r="C70.1" x="8.14000" y="22.58500" width="0.32" height="0.34" rx="0"><title>C70.1 GND</title></rect>
+<rect data-r="C70.2" x="8.70000" y="22.58500" width="0.32" height="0.34" rx="0"><title>C70.2 V33</title></rect>
+<rect data-r="C74.1" x="8.14000" y="23.24000" width="0.32" height="0.34" rx="0"><title>C74.1 GND</title></rect>
+<rect data-r="C74.2" x="8.70000" y="23.24000" width="0.32" height="0.34" rx="0"><title>C74.2 V33</title></rect>
+<rect data-r="C99.1" x="11.99000" y="24.47000" width="0.34" height="0.32" rx="0"><title>C99.1 IN1_N</title></rect>
+<rect data-r="C99.2" x="11.99000" y="25.03000" width="0.34" height="0.32" rx="0"><title>C99.2 M1_N</title></rect>
+<rect data-r="C100.1" x="12.67000" y="24.47000" width="0.34" height="0.32" rx="0"><title>C100.1 IN1_P</title></rect>
+<rect data-r="C100.2" x="12.67000" y="25.03000" width="0.34" height="0.32" rx="0"><title>C100.2 M1_P</title></rect>
+<rect data-r="R47.1" x="11.33000" y="24.90000" width="0.34" height="0.32" rx="0"><title>R47.1 I2S_RX</title></rect>
+<rect data-r="R47.2" x="11.33000" y="24.34000" width="0.34" height="0.32" rx="0"><title>R47.2 SDOUT</title></rect>
+<rect data-r="R22.1" x="12.48000" y="16.70000" width="0.34" height="0.32" rx="0"><title>R22.1 MCLK_SRC</title></rect>
+<rect data-r="R22.2" x="12.48000" y="16.14000" width="0.34" height="0.32" rx="0"><title>R22.2 MCLK</title></rect>
+<rect data-r="R35.1" x="11.66000" y="16.14000" width="0.34" height="0.32" rx="0"><title>R35.1 BCLK_SRC</title></rect>
+<rect data-r="R35.2" x="11.66000" y="16.70000" width="0.34" height="0.32" rx="0"><title>R35.2 BCLK</title></rect>
+<rect data-r="R23.1" x="14.92000" y="14.55000" width="0.34" height="0.32" rx="0"><title>R23.1 V33</title></rect>
+<rect data-r="R23.2" x="14.92000" y="13.99000" width="0.34" height="0.32" rx="0"><title>R23.2 SCL</title></rect>
+<rect data-r="R61.1" x="14.14000" y="15.19000" width="0.34" height="0.32" rx="0"><title>R61.1 V33</title></rect>
+<rect data-r="R61.2" x="14.14000" y="15.75000" width="0.34" height="0.32" rx="0"><title>R61.2 SDA</title></rect>
+<rect data-r="R37.1" x="9.52000" y="13.11000" width="0.32" height="0.34" rx="0"><title>R37.1 AX_P</title></rect>
+<rect data-r="R37.2" x="8.96000" y="13.11000" width="0.32" height="0.34" rx="0"><title>R37.2 LINE_P</title></rect>
+<rect data-r="R75.1" x="7.72000" y="13.11000" width="0.32" height="0.34" rx="0"><title>R75.1 AX_N</title></rect>
+<rect data-r="R75.2" x="8.28000" y="13.11000" width="0.32" height="0.34" rx="0"><title>R75.2 LINE_N</title></rect>
+<rect data-r="C75.1" x="8.96000" y="14.23000" width="0.32" height="0.34" rx="0"><title>C75.1 AX_P</title></rect>
+<rect data-r="C75.2" x="9.52000" y="14.23000" width="0.32" height="0.34" rx="0"><title>C75.2 AY_P</title></rect>
+<rect data-r="C82.1" x="8.28000" y="14.23000" width="0.32" height="0.34" rx="0"><title>C82.1 AX_N</title></rect>
+<rect data-r="C82.2" x="7.72000" y="14.23000" width="0.32" height="0.34" rx="0"><title>C82.2 AY_N</title></rect>
+<rect data-r="R38.1" x="9.52000" y="14.79000" width="0.32" height="0.34" rx="0"><title>R38.1 AY_P</title></rect>
+<rect data-r="R38.2" x="8.96000" y="14.79000" width="0.32" height="0.34" rx="0"><title>R38.2 AZ_P</title></rect>
+<rect data-r="R45.1" x="8.28000" y="14.79000" width="0.32" height="0.34" rx="0"><title>R45.1 AZ_N</title></rect>
+<rect data-r="R45.2" x="7.72000" y="14.79000" width="0.32" height="0.34" rx="0"><title>R45.2 AY_N</title></rect>
+<rect data-r="R39.1" x="8.96000" y="15.91000" width="0.32" height="0.34" rx="0"><title>R39.1 AW_P</title></rect>
+<rect data-r="R39.2" x="9.52000" y="15.91000" width="0.32" height="0.34" rx="0"><title>R39.2 AZ_P</title></rect>
+<rect data-r="R46.1" x="8.28000" y="15.91000" width="0.32" height="0.34" rx="0"><title>R46.1 AW_N</title></rect>
+<rect data-r="R46.2" x="7.72000" y="15.91000" width="0.32" height="0.34" rx="0"><title>R46.2 AZ_N</title></rect>
+<rect data-r="C76.1" x="9.94000" y="17.80000" width="0.32" height="0.34" rx="0"><title>C76.1 AW_P</title></rect>
+<rect data-r="C76.2" x="9.38000" y="17.80000" width="0.32" height="0.34" rx="0"><title>C76.2 M3_P</title></rect>
+<rect data-r="C83.1" x="8.14000" y="17.80000" width="0.32" height="0.34" rx="0"><title>C83.1 AW_N</title></rect>
+<rect data-r="C83.2" x="8.70000" y="17.80000" width="0.32" height="0.34" rx="0"><title>C83.2 M3_N</title></rect>
+<rect data-r="C89.1" x="9.65000" y="18.37000" width="0.32" height="0.34" rx="0"><title>C89.1 M3_P</title></rect>
+<rect data-r="C89.2" x="10.21000" y="18.37000" width="0.32" height="0.34" rx="0"><title>C89.2 IN3_P</title></rect>
+<rect data-r="C88.1" x="8.41000" y="18.37000" width="0.32" height="0.34" rx="0"><title>C88.1 M3_N</title></rect>
+<rect data-r="C88.2" x="8.97000" y="18.37000" width="0.32" height="0.34" rx="0"><title>C88.2 IN3_N</title></rect>
+<rect data-r="C79.1" x="8.90000" y="13.67000" width="0.32" height="0.34" rx="0"><title>C79.1 AX_P</title></rect>
+<rect data-r="C79.2" x="8.34000" y="13.67000" width="0.32" height="0.34" rx="0"><title>C79.2 AX_N</title></rect>
+<rect data-r="C81.1" x="8.90000" y="15.35000" width="0.32" height="0.34" rx="0"><title>C81.1 AZ_P</title></rect>
+<rect data-r="C81.2" x="8.34000" y="15.35000" width="0.32" height="0.34" rx="0"><title>C81.2 AZ_N</title></rect>
+<rect data-r="R40.1" x="8.98000" y="16.46000" width="0.5" height="0.56" rx="0"><title>R40.1 AW_P</title></rect>
+<rect data-r="R40.2" x="8.08000" y="16.46000" width="0.5" height="0.56" rx="0"><title>R40.2 AW_N</title></rect>
+<rect data-r="C80.1" x="8.34000" y="17.23000" width="0.32" height="0.34" rx="0"><title>C80.1 AW_N</title></rect>
+<rect data-r="C80.2" x="8.90000" y="17.23000" width="0.32" height="0.34" rx="0"><title>C80.2 AW_P</title></rect>
+</g>
+<g id="faceF">
+<rect data-r="U4.1" x="2.20000" y="0.64000" width="1.5" height="0.9" rx="0"><title>U4.1 GND</title></rect>
+<rect data-r="U4.2" x="2.20000" y="1.91000" width="1.5" height="0.9" rx="0"><title>U4.2 V33</title></rect>
+<rect data-r="U4.3" x="2.20000" y="3.18000" width="1.5" height="0.9" rx="0"><title>U4.3 EN</title></rect>
+<rect data-r="U4.4" x="2.20000" y="4.45000" width="1.5" height="0.9" rx="0"><title>U4.4 PA_CMD</title></rect>
+<rect data-r="U4.5" x="2.20000" y="5.72000" width="1.5" height="0.9" rx="0"><title>U4.5 STAT1</title></rect>
+<rect data-r="U4.6" x="2.20000" y="6.99000" width="1.5" height="0.9" rx="0"><title>U4.6 STAT2</title></rect>
+<rect data-r="U4.7" x="2.20000" y="8.26000" width="1.5" height="0.9" rx="0"><title>U4.7 unconnected-(U4-IO7-Pad7)</title></rect>
+<rect data-r="U4.8" x="2.20000" y="9.53000" width="1.5" height="0.9" rx="0"><title>U4.8 I2S_RX</title></rect>
+<rect data-r="U4.9" x="2.20000" y="10.80000" width="1.5" height="0.9" rx="0"><title>U4.9 I2S_TX</title></rect>
+<rect data-r="U4.10" x="2.20000" y="12.07000" width="1.5" height="0.9" rx="0"><title>U4.10 unconnected-(U4-IO17-Pad10)</title></rect>
+<rect data-r="U4.11" x="2.20000" y="13.34000" width="1.5" height="0.9" rx="0"><title>U4.11 unconnected-(U4-IO18-Pad11)</title></rect>
+<rect data-r="U4.12" x="2.20000" y="14.61000" width="1.5" height="0.9" rx="0"><title>U4.12 unconnected-(U4-IO8-Pad12)</title></rect>
+<rect data-r="U4.13" x="2.20000" y="15.88000" width="1.5" height="0.9" rx="0"><title>U4.13 USB_N</title></rect>
+<rect data-r="U4.14" x="2.20000" y="17.15000" width="1.5" height="0.9" rx="0"><title>U4.14 USB_P</title></rect>
+<rect data-r="U4.15" x="4.26500" y="18.10000" width="0.9" height="1.5" rx="0"><title>U4.15 unconnected-(U4-IO3-Pad15)</title></rect>
+<rect data-r="U4.16" x="5.53500" y="18.10000" width="0.9" height="1.5" rx="0"><title>U4.16 IO46</title></rect>
+<rect data-r="U4.17" x="6.80500" y="18.10000" width="0.9" height="1.5" rx="0"><title>U4.17 unconnected-(U4-IO9-Pad17)</title></rect>
+<rect data-r="U4.18" x="8.07500" y="18.10000" width="0.9" height="1.5" rx="0"><title>U4.18 SCL</title></rect>
+<rect data-r="U4.19" x="9.34500" y="18.10000" width="0.9" height="1.5" rx="0"><title>U4.19 SDA</title></rect>
+<rect data-r="U4.20" x="10.61500" y="18.10000" width="0.9" height="1.5" rx="0"><title>U4.20 MCLK_SRC</title></rect>
+<rect data-r="U4.21" x="11.88500" y="18.10000" width="0.9" height="1.5" rx="0"><title>U4.21 BCLK_SRC</title></rect>
+<rect data-r="U4.22" x="13.15500" y="18.10000" width="0.9" height="1.5" rx="0"><title>U4.22 LRCK</title></rect>
+<rect data-r="U4.23" x="14.42500" y="18.10000" width="0.9" height="1.5" rx="0"><title>U4.23 unconnected-(U4-IO21-Pad23)</title></rect>
+<rect data-r="U4.24" x="15.69500" y="18.10000" width="0.9" height="1.5" rx="0"><title>U4.24 unconnected-(U4-IO47-Pad24)</title></rect>
+<rect data-r="U4.25" x="16.96500" y="18.10000" width="0.9" height="1.5" rx="0"><title>U4.25 unconnected-(U4-IO48-Pad25)</title></rect>
+<rect data-r="U4.26" x="18.23500" y="18.10000" width="0.9" height="1.5" rx="0"><title>U4.26 IO45</title></rect>
+<rect data-r="U4.27" x="19.70000" y="17.15000" width="1.5" height="0.9" rx="0"><title>U4.27 BOOT</title></rect>
+<rect data-r="U4.28" x="19.70000" y="15.88000" width="1.5" height="0.9" rx="0"><title>U4.28 unconnected-(U4-IO35-Pad28)</title></rect>
+<rect data-r="U4.29" x="19.70000" y="14.61000" width="1.5" height="0.9" rx="0"><title>U4.29 unconnected-(U4-IO36-Pad29)</title></rect>
+<rect data-r="U4.30" x="19.70000" y="13.34000" width="1.5" height="0.9" rx="0"><title>U4.30 unconnected-(U4-IO37-Pad30)</title></rect>
+<rect data-r="U4.31" x="19.70000" y="12.07000" width="1.5" height="0.9" rx="0"><title>U4.31 STATUS</title></rect>
+<rect data-r="U4.32" x="19.70000" y="10.80000" width="1.5" height="0.9" rx="0"><title>U4.32 unconnected-(U4-IO39-Pad32)</title></rect>
+<rect data-r="U4.33" x="19.70000" y="9.53000" width="1.5" height="0.9" rx="0"><title>U4.33 unconnected-(U4-IO40-Pad33)</title></rect>
+<rect data-r="U4.34" x="19.70000" y="8.26000" width="1.5" height="0.9" rx="0"><title>U4.34 unconnected-(U4-IO41-Pad34)</title></rect>
+<rect data-r="U4.35" x="19.70000" y="6.99000" width="1.5" height="0.9" rx="0"><title>U4.35 unconnected-(U4-IO42-Pad35)</title></rect>
+<rect data-r="U4.36" x="19.70000" y="5.72000" width="1.5" height="0.9" rx="0"><title>U4.36 unconnected-(U4-RXD0-Pad36)</title></rect>
+<rect data-r="U4.37" x="19.70000" y="4.45000" width="1.5" height="0.9" rx="0"><title>U4.37 unconnected-(U4-TXD0-Pad37)</title></rect>
+<rect data-r="U4.38" x="19.70000" y="3.18000" width="1.5" height="0.9" rx="0"><title>U4.38 AD_USB</title></rect>
+<rect data-r="U4.39" x="19.70000" y="1.91000" width="1.5" height="0.9" rx="0"><title>U4.39 AD_SYS</title></rect>
+<rect data-r="U4.40" x="19.70000" y="0.64000" width="1.5" height="0.9" rx="0"><title>U4.40 GND</title></rect>
+<rect data-r="U4.41" x="8.35000" y="6.96000" width="0.9" height="0.9" rx="0"><title>U4.41 GND</title></rect>
+<rect data-r="U4.41" x="9.75000" y="6.96000" width="0.9" height="0.9" rx="0"><title>U4.41 GND</title></rect>
+<rect data-r="U4.41" x="11.15000" y="6.96000" width="0.9" height="0.9" rx="0"><title>U4.41 GND</title></rect>
+<rect data-r="U4.41" x="8.35000" y="8.36000" width="0.9" height="0.9" rx="0"><title>U4.41 GND</title></rect>
+<rect data-r="U4.41" x="9.75000" y="8.36000" width="0.9" height="0.9" rx="0"><title>U4.41 GND</title></rect>
+<rect data-r="U4.41" x="11.15000" y="8.36000" width="0.9" height="0.9" rx="0"><title>U4.41 GND</title></rect>
+<rect data-r="U4.41" x="8.35000" y="9.76000" width="0.9" height="0.9" rx="0"><title>U4.41 GND</title></rect>
+<rect data-r="U4.41" x="9.75000" y="9.76000" width="0.9" height="0.9" rx="0"><title>U4.41 GND</title></rect>
+<rect data-r="U4.41" x="11.15000" y="9.76000" width="0.9" height="0.9" rx="0"><title>U4.41 GND</title></rect>
+<rect data-r="J2.A12/B1" x="14.63000" y="22.45000" width="0.54" height="1.32" rx="0"><title>J2.A12/B1 GND</title></rect>
+<rect data-r="J2.A9/B4" x="13.83000" y="22.45000" width="0.54" height="1.32" rx="0"><title>J2.A9/B4 VBUS</title></rect>
+<rect data-r="J2.B5" x="13.30000" y="22.45000" width="0.3" height="1.43" rx="0"><title>J2.B5 CC2</title></rect>
+<rect data-r="J2.A8" x="12.80000" y="22.45000" width="0.3" height="1.43" rx="0"><title>J2.A8 unconnected-(J2-SBU-PadA8)</title></rect>
+<rect data-r="J2.B6" x="12.30000" y="22.45000" width="0.3" height="1.43" rx="0"><title>J2.B6 D_P</title></rect>
+<rect data-r="J2.A7" x="11.80000" y="22.45000" width="0.3" height="1.43" rx="0"><title>J2.A7 D_N</title></rect>
+<rect data-r="J2.A6" x="11.30000" y="22.45000" width="0.3" height="1.43" rx="0"><title>J2.A6 D_P</title></rect>
+<rect data-r="J2.B7" x="10.80000" y="22.45000" width="0.3" height="1.43" rx="0"><title>J2.B7 D_N</title></rect>
+<rect data-r="J2.A5" x="10.30000" y="22.45000" width="0.3" height="1.43" rx="0"><title>J2.A5 CC1</title></rect>
+<rect data-r="J2.B8" x="9.80000" y="22.45000" width="0.3" height="1.43" rx="0"><title>J2.B8 unconnected-(J2-SBU-PadB8)</title></rect>
+<rect data-r="J2.A4/B9" x="9.03000" y="22.45000" width="0.54" height="1.32" rx="0"><title>J2.A4/B9 VBUS</title></rect>
+<rect data-r="J2.A1/B12" x="8.23000" y="22.45000" width="0.54" height="1.32" rx="0"><title>J2.A1/B12 GND</title></rect>
+<rect data-r="J2." x="14.21000" y="23.99000" width="0.76" height="0.76" rx="0.38"><title>J2. </title></rect>
+<rect data-r="J2.MTB" x="15.50500" y="27.04000" width="1.04" height="2.02" rx="0.52"><title>J2.MTB GND</title></rect>
+<rect data-r="J2.MTB" x="15.50500" y="22.70000" width="1.04" height="2.14" rx="0.52"><title>J2.MTB GND</title></rect>
+<rect data-r="J2." x="8.43000" y="23.99000" width="0.76" height="0.76" rx="0.38"><title>J2. </title></rect>
+<rect data-r="J2.MTB" x="6.85500" y="27.04000" width="1.04" height="2.02" rx="0.52"><title>J2.MTB GND</title></rect>
+<rect data-r="J2.MTB" x="6.85500" y="22.70000" width="1.04" height="2.14" rx="0.52"><title>J2.MTB GND</title></rect>
+<rect data-r="Key4." x="21.70000" y="21.05000" width="0.7" height="0.7" rx="0.35"><title>Key4. </title></rect>
+<rect data-r="Key4." x="21.70000" y="22.75000" width="0.7" height="0.7" rx="0.35"><title>Key4. </title></rect>
+<rect data-r="Key4.1" x="21.45000" y="19.50000" width="1.2" height="0.9" rx="0"><title>Key4.1 GND</title></rect>
+<rect data-r="Key4.1" x="21.45000" y="24.10000" width="1.2" height="0.9" rx="0"><title>Key4.1 GND</title></rect>
+<rect data-r="Key4.1" x="19.85000" y="23.35000" width="1.3" height="1.15" rx="0"><title>Key4.1 GND</title></rect>
+<rect data-r="Key4.2" x="19.85000" y="20.00000" width="1.3" height="1.15" rx="0"><title>Key4.2 BOOT</title></rect>
+<rect data-r="Key5." x="1.00000" y="22.75000" width="0.7" height="0.7" rx="0.35"><title>Key5. </title></rect>
+<rect data-r="Key5." x="1.00000" y="21.05000" width="0.7" height="0.7" rx="0.35"><title>Key5. </title></rect>
+<rect data-r="Key5.1" x="0.75000" y="24.10000" width="1.2" height="0.9" rx="0"><title>Key5.1 GND</title></rect>
+<rect data-r="Key5.1" x="0.75000" y="19.50000" width="1.2" height="0.9" rx="0"><title>Key5.1 GND</title></rect>
+<rect data-r="Key5.1" x="2.25000" y="20.00000" width="1.3" height="1.15" rx="0"><title>Key5.1 GND</title></rect>
+<rect data-r="Key5.2" x="2.25000" y="23.35000" width="1.3" height="1.15" rx="0"><title>Key5.2 EN</title></rect>
+<rect data-r="MIC2.1" x="2.70000" y="25.87000" width="0.8" height="0.8" rx="0.4"><title>MIC2.1 BIAS12</title></rect>
+<rect data-r="MIC2.2" x="2.70000" y="28.33000" width="0.8" height="0.8" rx="0.4"><title>MIC2.2 GND</title></rect>
+<rect data-r="MIC2.3" x="1.00000" y="28.33000" width="0.8" height="0.8" rx="0.4"><title>MIC2.3 GND</title></rect>
+<rect data-r="MIC2.4" x="1.00000" y="25.87000" width="0.8" height="0.8" rx="0.4"><title>MIC2.4 MIC2</title></rect>
+<rect data-r="MIC1.1" x="21.60000" y="25.87000" width="0.8" height="0.8" rx="0.4"><title>MIC1.1 BIAS12</title></rect>
+<rect data-r="MIC1.2" x="21.60000" y="28.33000" width="0.8" height="0.8" rx="0.4"><title>MIC1.2 GND</title></rect>
+<rect data-r="MIC1.3" x="19.90000" y="28.33000" width="0.8" height="0.8" rx="0.4"><title>MIC1.3 GND</title></rect>
+<rect data-r="MIC1.4" x="19.90000" y="25.87000" width="0.8" height="0.8" rx="0.4"><title>MIC1.4 MIC1</title></rect>
+<rect data-r="LED1.1" x="21.80000" y="12.87000" width="0.8" height="0.8" rx="0"><title>LED1.1 LED_A</title></rect>
+<rect data-r="LED1.2" x="21.80000" y="11.37000" width="0.8" height="0.8" rx="0"><title>LED1.2 GND</title></rect>
+<rect data-r="R24.1" x="0.97000" y="16.92000" width="0.34" height="0.32" rx="0"><title>R24.1 USB_N</title></rect>
+<rect data-r="R24.2" x="0.97000" y="17.48000" width="0.34" height="0.32" rx="0"><title>R24.2 D_N</title></rect>
+<rect data-r="R29.1" x="1.55000" y="17.50000" width="0.34" height="0.32" rx="0"><title>R29.1 USB_P</title></rect>
+<rect data-r="R29.2" x="1.55000" y="18.06000" width="0.34" height="0.32" rx="0"><title>R29.2 D_P</title></rect>
+<rect data-r="D1.1" x="5.53500" y="20.19000" width="0.67" height="0.3" rx="0.05"><title>D1.1 unconnected-(D1-NC1-Pad1)</title></rect>
+<rect data-r="D1.2" x="5.53500" y="20.69000" width="0.67" height="0.3" rx="0.05"><title>D1.2 D_P</title></rect>
+<rect data-r="D1.3" x="5.53500" y="21.19000" width="0.67" height="0.3" rx="0.05"><title>D1.3 D_N</title></rect>
+<rect data-r="D1.4" x="7.01500" y="21.19000" width="0.67" height="0.3" rx="0.05"><title>D1.4 GND</title></rect>
+<rect data-r="D1.5" x="7.01500" y="20.19000" width="0.67" height="0.3" rx="0.05"><title>D1.5 D_P</title></rect>
+<rect data-r="R13.1" x="5.96000" y="21.94000" width="0.32" height="0.34" rx="0"><title>R13.1 CC1</title></rect>
+<rect data-r="R13.2" x="5.40000" y="21.94000" width="0.32" height="0.34" rx="0"><title>R13.2 GND</title></rect>
+<rect data-r="R8.1" x="17.04000" y="21.88000" width="0.32" height="0.34" rx="0"><title>R8.1 CC2</title></rect>
+<rect data-r="R8.2" x="17.60000" y="21.88000" width="0.32" height="0.34" rx="0"><title>R8.2 GND</title></rect>
+<rect data-r="R76.1" x="11.06000" y="19.88000" width="0.32" height="0.34" rx="0"><title>R76.1 GND</title></rect>
+<rect data-r="R76.2" x="10.50000" y="19.88000" width="0.32" height="0.34" rx="0"><title>R76.2 IO46</title></rect>
+<rect data-r="R86.1" x="18.01000" y="20.14000" width="0.32" height="0.34" rx="0"><title>R86.1 GND</title></rect>
+<rect data-r="R86.2" x="18.57000" y="20.14000" width="0.32" height="0.34" rx="0"><title>R86.2 IO45</title></rect>
+<rect data-r="R7.1" x="21.96000" y="17.51000" width="0.34" height="0.32" rx="0"><title>R7.1 V33</title></rect>
+<rect data-r="R7.2" x="21.96000" y="18.07000" width="0.34" height="0.32" rx="0"><title>R7.2 BOOT</title></rect>
+<rect data-r="R21.1" x="22.03000" y="14.58000" width="0.34" height="0.32" rx="0"><title>R21.1 STATUS</title></rect>
+<rect data-r="R21.2" x="22.03000" y="14.02000" width="0.34" height="0.32" rx="0"><title>R21.2 LED_A</title></rect>
+<rect data-r="C22.1" x="0.61000" y="0.67000" width="0.86" height="0.76" rx="0"><title>C22.1 GND</title></rect>
+<rect data-r="C22.2" x="0.61000" y="2.15000" width="0.86" height="0.76" rx="0"><title>C22.2 V33</title></rect>
+<rect data-r="C23.1" x="1.31000" y="3.21000" width="0.32" height="0.34" rx="0"><title>C23.1 GND</title></rect>
+<rect data-r="C23.2" x="0.75000" y="3.21000" width="0.32" height="0.34" rx="0"><title>C23.2 V33</title></rect>
+<rect data-r="R34.1" x="1.23000" y="4.46000" width="0.34" height="0.32" rx="0"><title>R34.1 V33</title></rect>
+<rect data-r="R34.2" x="1.23000" y="5.02000" width="0.34" height="0.32" rx="0"><title>R34.2 EN</title></rect>
+<rect data-r="C25.1" x="1.23000" y="6.33000" width="0.34" height="0.32" rx="0"><title>C25.1 GND</title></rect>
+<rect data-r="C25.2" x="1.23000" y="5.77000" width="0.34" height="0.32" rx="0"><title>C25.2 EN</title></rect>
+<rect data-r="R25.1" x="21.96000" y="0.59000" width="0.34" height="0.32" rx="0"><title>R25.1 SYS</title></rect>
+<rect data-r="R25.2" x="21.96000" y="1.15000" width="0.34" height="0.32" rx="0"><title>R25.2 AD_SYS</title></rect>
+<rect data-r="C13.1" x="21.96000" y="2.31000" width="0.34" height="0.32" rx="0"><title>C13.1 GND</title></rect>
+<rect data-r="C13.2" x="21.96000" y="1.75000" width="0.34" height="0.32" rx="0"><title>C13.2 AD_SYS</title></rect>
+<rect data-r="R26.1" x="21.96000" y="3.47000" width="0.34" height="0.32" rx="0"><title>R26.1 AD_SYS</title></rect>
+<rect data-r="R26.2" x="21.96000" y="2.91000" width="0.34" height="0.32" rx="0"><title>R26.2 GND</title></rect>
+<rect data-r="R27.1" x="21.96000" y="4.24000" width="0.34" height="0.32" rx="0"><title>R27.1 VBUS</title></rect>
+<rect data-r="R27.2" x="21.96000" y="4.80000" width="0.34" height="0.32" rx="0"><title>R27.2 AD_USB</title></rect>
+<rect data-r="C14.1" x="21.96000" y="5.96000" width="0.34" height="0.32" rx="0"><title>C14.1 GND</title></rect>
+<rect data-r="C14.2" x="21.96000" y="5.40000" width="0.34" height="0.32" rx="0"><title>C14.2 AD_USB</title></rect>
+<rect data-r="R32.1" x="21.96000" y="7.12000" width="0.34" height="0.32" rx="0"><title>R32.1 AD_USB</title></rect>
+<rect data-r="R32.2" x="21.96000" y="6.56000" width="0.34" height="0.32" rx="0"><title>R32.2 GND</title></rect>
+<rect data-r="C54.1" x="4.55000" y="26.08000" width="0.32" height="0.34" rx="0"><title>C54.1 GND</title></rect>
+<rect data-r="C54.2" x="3.99000" y="26.08000" width="0.32" height="0.34" rx="0"><title>C54.2 BIAS12</title></rect>
+<rect data-r="C58.1" x="4.55000" y="26.77000" width="0.32" height="0.34" rx="0"><title>C58.1 GND</title></rect>
+<rect data-r="C58.2" x="3.99000" y="26.77000" width="0.32" height="0.34" rx="0"><title>C58.2 BIAS12</title></rect>
+<rect data-r="R6.1" x="0.81000" y="8.45000" width="0.32" height="0.34" rx="0"><title>R6.1 V33</title></rect>
+<rect data-r="R6.2" x="1.37000" y="8.45000" width="0.32" height="0.34" rx="0"><title>R6.2 STAT1</title></rect>
+<rect data-r="R10.1" x="0.81000" y="9.12000" width="0.32" height="0.34" rx="0"><title>R10.1 V33</title></rect>
+<rect data-r="R10.2" x="1.37000" y="9.12000" width="0.32" height="0.34" rx="0"><title>R10.2 STAT2</title></rect>
+</g>
+<circle id="marker" cx="0" cy="0" r=".75"/>
+<text x="11.7" y="31.1">USB-C　↓</text></svg>
+<figcaption>以单板左上角为零点，向右为 X，向下为 Y。实看背面时左右翻转。只画本面焊盘，未画器件实体和走线。<a href="首测定位.csv">查看坐标表</a></figcaption></figure>
+<article><nav aria-label="分组"></nav><div class="summary" aria-live="polite"><h2></h2><p id="pos"></p><p id="ref"></p><p id="note"></p></div><div id="list"></div></article></main>
+<p class="alert">图中坐标指焊盘中心，器件本体可能覆盖此处。请由受训工位在断电时固定防短路夹具，确认接触和绝缘后再上电。禁止带电手持探针跨脚，H3 两端均不可接地。首次上电保持 J1 悬空。</p>
+<footer>仅供 M13 工位查找器件。测量顺序和验收条件见同目录第 02、04 份说明。定位表不用于贴片或加工。</footer>
+<script>
+"use strict";
+const data=[["供电", "C1.2", "VBUS", "B", 1.91, 8.624, 21.49, 0.86, 0.76, "U1 附近输入。稳定 5 V 供电，与 J2 端同步测压降。"], ["供电", "C1.1", "GND", "B", 1.91, 7.144, 21.49, 0.86, 0.76, "输入侧局部地。地线和接触压降另记。"], ["供电", "C3.2", "SYS", "B", 5.39, 7.56, 18.01, 0.76, 0.86, "5 V 输入、无电池轻载约 4.50 V。"], ["供电", "C8.2", "V33", "B", 3.35, 1.95, 20.05, 0.76, 0.86, "U2 输出约 3.30 V。比较模组端瞬降。"], ["供电", "C22.2", "V33", "F", 1.04, 2.53, 1.04, 0.86, 0.76, "模组侧去耦。正常工作关注 3.0–3.6 V 及启动波形。"], ["供电", "C4.2", "A30", "B", 5.39, 23.7, 18.01, 0.76, 0.86, "U3 模拟电源约 3.00 V。"], ["供电", "C11.2", "BAT", "B", 6.54, 8.84, 16.86, 0.86, 0.76, "电池正端。仅模拟器或已签认保护包，切勿直接馈电。"], ["供电", "C55.2", "SYS", "B", 18.77, 12.57, 4.63, 0.5, 0.56, "功放侧供电。对比 C3.2，记录播放峰值压降。"], ["温感", "U5.4", "GND", "B", 7.56, 17.685, 15.84, 1.5, 0.45, "窗口比较器局部地。使用差分测量，避免短接不同地端。"], ["温感", "R15.1", "VBUS", "B", 6.7, 18.79, 16.7, 0.32, 0.34, "门槛分压上端。和 R19.1 同步测。"], ["温感", "R19.1", "VBUS", "B", 3.61, 14.76, 19.79, 0.32, 0.34, "电池温感上拉端。和 R15.1 不完全等电位。"], ["温感", "R15.2", "COLD", "B", 6.14, 18.79, 17.26, 0.32, 0.34, "局部供电 5 V 时约 1.644 V。"], ["温感", "R16.2", "HOT", "B", 4.66, 18.79, 18.74, 0.32, 0.34, "局部供电 5 V 时约 0.906 V。"], ["温感", "R19.2", "NTC", "B", 4.17, 14.76, 19.23, 0.32, 0.34, "T 开路时约 2.50 V，模拟 10 kΩ 时约 1.25 V。"], ["温感", "Q1.1", "WIN", "B", 4.89, 13.93, 18.51, 0.8, 0.5, "温感开路、过冷或过热时应为低，窗口内拉高。"], ["温感", "Q1.3", "CE_N", "B", 7.09, 13.28, 16.31, 0.8, 0.5, "J1 悬空禁充。检查高于 1.3 V，低于 0.4 V 为允许。"], ["温感", "RT1.1", "TS", "B", 2.02, 10.88, 21.38, 0.56, 0.5, "U1 板温通道，与 J1.2 的贴芯温感分开判断。"], ["启动", "C25.2", "EN", "F", 1.4, 5.93, 1.4, 0.34, 0.32, "复位时拉低，电源稳定后再释放。"], ["启动", "R7.2", "BOOT", "F", 22.13, 18.23, 22.13, 0.34, 0.32, "正常启动为高，按下 Key4 后为低。"], ["启动", "R25.2", "AD_SYS", "F", 22.13, 1.31, 22.13, 0.34, 0.32, "SYS 约一半。高阻节点，评估探头负载。"], ["启动", "R27.2", "AD_USB", "F", 22.13, 4.96, 22.13, 0.34, 0.32, "VBUS 约一半。高阻节点，评估探头负载。"], ["启动", "R6.2", "STAT1", "F", 1.53, 8.62, 1.53, 0.32, 0.34, "GPIO5，与 STAT2 和实际充电电流一起记录。"], ["启动", "R10.2", "STAT2", "F", 1.53, 9.29, 1.53, 0.32, 0.34, "GPIO6，双高本身不足以判定满电。"], ["音频", "R30.2", "PA_EN", "B", 20.59, 20.24, 2.81, 0.32, 0.34, "复位和静音不高于 0.4 V，主动短音时应达高电平。"], ["音频", "R23.2", "SCL", "B", 8.31, 14.15, 15.09, 0.34, 0.32, "GPIO10。总线应答使用 7 位地址 0x18 和 0x40。"], ["音频", "R61.2", "SDA", "B", 9.09, 15.91, 14.31, 0.34, 0.32, "GPIO11。与 SCL 配合解码。"], ["音频", "R22.2", "MCLK", "B", 10.75, 16.3, 12.65, 0.34, 0.32, "工装工作时约 4.096 MHz，用低电容探头。"], ["音频", "R35.2", "BCLK", "B", 11.57, 16.86, 11.83, 0.34, 0.32, "约 1.024 MHz。每帧两个 32 位字。"], ["音频", "R47.1", "I2S_RX", "B", 11.9, 25.06, 11.5, 0.34, 0.32, "GPIO15 接收。结合时钟和日志判断。"], ["音频", "H3.1", "SPK_N", "B", 17.8, 6.575, 5.6, 1.3, 0.8, "黑线。桥输出，禁止接地或接普通示波器地夹。"], ["音频", "H3.2", "SPK_P", "B", 17.8, 7.825, 5.6, 1.3, 0.8, "红线。桥输出，仅允许合适的差分测量。"]];
+const pick=s=>document.querySelector(s);
+const set=(s,t)=>{pick(s).textContent=t};
+function choose(d){
+const [cat,r,net,side,x,y,v,w,h,note]=d;
+const b=side==="B";
+set("#face",b?"背面实看 · B":"正面实看 · F");
+pick("#faceB").style.display=b?"":"none";
+pick("#faceF").style.display=b?"none":"";
+pick("h2").textContent=r+"　";const t=document.createElement("span");t.textContent=net;pick("h2").append(t);
+for(const q of document.querySelectorAll("svg g rect"))q.classList.toggle("selected",q.dataset.r===r);
+const m=pick("#marker");m.setAttribute("cx",v);m.setAttribute("cy",y);m.setAttribute("r",Math.max(.68, Math.hypot(w,h)/2+.14));
+set("#pos","本面实看　X "+v.toFixed(3)+"　Y "+y.toFixed(3)+" mm");
+set("#ref","正面基准　X "+x.toFixed(3)+"　Y "+y.toFixed(3)+" mm");
+set("#note",note);
+for(const bt of document.querySelectorAll("#list button"))bt.setAttribute("aria-pressed",bt.dataset.r===r);
+}
+function group(cat){
+for(const q of document.querySelectorAll("nav button"))q.setAttribute("aria-pressed",q.textContent===cat);
+pick("#list").replaceChildren();
+const items=data.filter(d=>d[0]===cat);
+for(const d of items){
+const bt=document.createElement("button");bt.dataset.r=d[1];bt.onclick=()=>choose(d);
+bt.textContent=d[1];const b=document.createElement("b");b.textContent=d[2];bt.append(b);pick("#list").append(bt)
+}
+choose(items[0])
+}
+for(const cat of new Set(data.map(d=>d[0]))){
+const bt=document.createElement("button");bt.textContent=cat;bt.onclick=()=>group(cat);pick("nav").append(bt)
+}
+group("供电")
+</script></html>

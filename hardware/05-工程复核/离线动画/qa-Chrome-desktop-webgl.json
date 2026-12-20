@@ -1,0 +1,81 @@
+{
+  "file": "小爪Mini-M13-装配动画.html",
+  "sha256": "522fde7577403b5b95e20caf31e3e4a066d10f0afcfef267eb2c2a4db48b7136",
+  "test": "Chrome-desktop-webgl",
+  "engine": "159.0.8154.110",
+  "cases": [
+    {
+      "model": "battery",
+      "seek": [
+        "inspect",
+        "gauge",
+        "cradle",
+        "gasket",
+        "h3",
+        "seat",
+        "mics",
+        "keys",
+        "cover",
+        "batt",
+        "j1",
+        "shut",
+        "done"
+      ],
+      "scrub": "653",
+      "steps": 13,
+      "played": [
+        "inspect",
+        "gauge",
+        "cradle",
+        "gasket",
+        "h3",
+        "seat",
+        "mics",
+        "keys",
+        "cover",
+        "batt",
+        "j1",
+        "shut",
+        "done"
+      ],
+      "elapsed_s": 54.2
+    },
+    {
+      "model": "thin",
+      "seek": [
+        "inspect",
+        "thin",
+        "gasket",
+        "h3",
+        "seat",
+        "mics",
+        "keys",
+        "cover",
+        "stand",
+        "done"
+      ],
+      "scrub": "653",
+      "steps": 10,
+      "played": [
+        "inspect",
+        "thin",
+        "gasket",
+        "h3",
+        "seat",
+        "mics",
+        "keys",
+        "cover",
+        "stand",
+        "done"
+      ],
+      "elapsed_s": 38.0
+    }
+  ],
+  "viewport": {
+    "width": 1280,
+    "height": 797
+  },
+  "network": [],
+  "unexpected": [],
+  "diagnostics_software_gpu_readpixels": 4
+}

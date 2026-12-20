@@ -1,0 +1,62 @@
+{
+  "dimensions_mm": [
+    32.0,
+    39.0,
+    12.52
+  ],
+  "solid_volume_mm3": 10113.796,
+  "triangles": 2712,
+  "closed_manifold": true,
+  "step_roundtrip": true,
+  "stl_sha256": "32304eb3d820fb1bf647afd6ae7664e7bbb5362060cabfd84d199b8a5140a027",
+  "fitted": {
+    "04_Carrier": {
+      "intersection_mm3": 0,
+      "distance_mm": 4.53
+    },
+    "05_VentDeck": {
+      "intersection_mm3": 0,
+      "distance_mm": 1.28
+    },
+    "06_Bay": {
+      "intersection_mm3": 0,
+      "distance_mm": 0.0
+    }
+  },
+  "slicer": {
+    "layers": 89,
+    "z_base_mm": 12.1,
+    "z_end_mm": 12.52,
+    "arguments": [
+      "--no-binary-gcode",
+      "--export-gcode",
+      "--threads",
+      "2",
+      "--center",
+      "100,100",
+      "--nozzle-diameter",
+      ".4",
+      "--filament-diameter",
+      "1.75",
+      "--layer-height",
+      ".14",
+      "--first-layer-height",
+      ".20",
+      "--perimeter-generator",
+      "arachne",
+      "--perimeters",
+      "3",
+      "--top-solid-layers",
+      "5",
+      "--bottom-solid-layers",
+      "5",
+      "--skirts",
+      "0",
+      "--fill-density",
+      "18%",
+      "--fill-pattern",
+      "rectilinear",
+      "--no-support-material"
+    ]
+  }
+}

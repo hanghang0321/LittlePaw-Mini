@@ -1,0 +1,500 @@
+{
+  "project": "LittlePaw Mini M1 / M12",
+  "stl_sha256": {
+    "01_UI": "bea4e69a779eb676be50299804cd782412f1abbd67b813004e2484f5de806814",
+    "02_Thin": "bbfdc3886b1f672635cc0c30a5cfe52c5f42d338aa12680d0db4e959337fad85",
+    "03_Key": "20574b721e418622520f5591f4b4e11257ba395216b8d53cbc117fb072ed386a",
+    "04_Carrier": "67e8771c274ba724c478c54f9d2bbba77586cdd7eff1376da31cf49d1538a6d1",
+    "05_VentDeck": "6bded42c01c2660648fd7645bf92a41b7a85143be5abca306b7f1bb7dcb12bc4",
+    "06_Bay": "6a259e52ede35f6c5dce8adf91c95cdcea40985cf3ff6c505743697fbf7c4827"
+  },
+  "unit": "mm",
+  "bounds_order": "xmin,ymin,zmin,xmax,ymax,zmax",
+  "geometry": "Per-instance exact STL vertex coordinates and triangle index stream. Only XY translations. One build item and one mesh per printed part.",
+  "plates": {
+    "Thin_M12.3mf": {
+      "sha256": "514a655ad88bb4e2d5440f863c7628c64856957d6c376b29168153f4cee7c975",
+      "independent_objects": 4,
+      "faces": 60850,
+      "bounds_mm": [
+        49.75,
+        69.5,
+        0.0,
+        130.25,
+        110.5,
+        17.450001
+      ],
+      "spans_mm": [
+        80.5,
+        41.0,
+        17.45
+      ],
+      "minimum_box_gap_mm": 10.2,
+      "minimum_edge_to_180mm_bed_mm": 49.75,
+      "parts": [
+        {
+          "name": "01_UI",
+          "source": "01_UI.stl",
+          "faces": 24094,
+          "vertices": 12043,
+          "volume_mm3": 2558.97534,
+          "bounds_mm": [
+            49.75,
+            69.5,
+            0.0,
+            78.25,
+            110.5,
+            6.7
+          ],
+          "dimensions_mm": [
+            28.5,
+            41.0,
+            6.7
+          ],
+          "translation_mm": [
+            64,
+            90,
+            0
+          ],
+          "exact_mesh_and_winding": true,
+          "single_closed_shell": true
+        },
+        {
+          "name": "02_Thin",
+          "source": "02_Thin.stl",
+          "faces": 17756,
+          "vertices": 8860,
+          "volume_mm3": 4757.64625,
+          "bounds_mm": [
+            101.75,
+            69.5,
+            0.0,
+            130.25,
+            110.5,
+            17.450001
+          ],
+          "dimensions_mm": [
+            28.5,
+            41.0,
+            17.45
+          ],
+          "translation_mm": [
+            116,
+            90,
+            0
+          ],
+          "exact_mesh_and_winding": true,
+          "single_closed_shell": true
+        },
+        {
+          "name": "03_Key_A",
+          "source": "03_Key.stl",
+          "faces": 9500,
+          "vertices": 4752,
+          "volume_mm3": 25.62623,
+          "bounds_mm": [
+            88.45,
+            75.09,
+            -0.0,
+            91.55,
+            80.91,
+            2.16
+          ],
+          "dimensions_mm": [
+            3.1,
+            5.82,
+            2.16
+          ],
+          "translation_mm": [
+            90,
+            78,
+            0
+          ],
+          "exact_mesh_and_winding": true,
+          "single_closed_shell": true
+        },
+        {
+          "name": "03_Key_B",
+          "source": "03_Key.stl",
+          "faces": 9500,
+          "vertices": 4752,
+          "volume_mm3": 25.62623,
+          "bounds_mm": [
+            88.45,
+            99.09,
+            -0.0,
+            91.55,
+            104.91,
+            2.16
+          ],
+          "dimensions_mm": [
+            3.1,
+            5.82,
+            2.16
+          ],
+          "translation_mm": [
+            90,
+            102,
+            0
+          ],
+          "exact_mesh_and_winding": true,
+          "single_closed_shell": true
+        }
+      ],
+      "independent_check": {
+        "reader": "trimesh 5.2.5",
+        "objects": {
+          "01_UI": {
+            "triangle_count": 24094,
+            "maximum_triangle_coord_delta_mm": 0,
+            "translation_only": true,
+            "watertight": true,
+            "single_body": true,
+            "winding_consistent": true
+          },
+          "02_Thin": {
+            "triangle_count": 17756,
+            "maximum_triangle_coord_delta_mm": 0,
+            "translation_only": true,
+            "watertight": true,
+            "single_body": true,
+            "winding_consistent": true
+          },
+          "03_Key_A": {
+            "triangle_count": 9500,
+            "maximum_triangle_coord_delta_mm": 0,
+            "translation_only": true,
+            "watertight": true,
+            "single_body": true,
+            "winding_consistent": true
+          },
+          "03_Key_B": {
+            "triangle_count": 9500,
+            "maximum_triangle_coord_delta_mm": 0,
+            "translation_only": true,
+            "watertight": true,
+            "single_body": true,
+            "winding_consistent": true
+          }
+        }
+      },
+      "slicing": {
+        "layer_count": 145,
+        "final_z_mm": 17.48,
+        "active_layers": {
+          "01_UI": 55,
+          "02_Thin": 145,
+          "03_Key_A": 17,
+          "03_Key_B": 17
+        },
+        "filament_mm": 3075.94,
+        "peak_height_delta_mm": 0.04,
+        "bridge_infill_layer_ids": [
+          3
+        ],
+        "min_extrusion_moves": 16,
+        "warnings": [],
+        "new_disconnected_islands": [],
+        "outside_expected_part_moves": 0,
+        "support_material": false
+      }
+    },
+    "Battery_M12.3mf": {
+      "sha256": "e9eb8ea5c2da81b096c7aa79d8a6183f9b9865ca79b3e4353a4f0dcd933571a7",
+      "independent_objects": 6,
+      "faces": 71526,
+      "bounds_mm": [
+        38.700001,
+        39.5,
+        0.0,
+        141.299999,
+        140.5,
+        17.690001
+      ],
+      "spans_mm": [
+        102.6,
+        101.0,
+        17.69
+      ],
+      "minimum_box_gap_mm": 10.5,
+      "minimum_edge_to_180mm_bed_mm": 38.7,
+      "parts": [
+        {
+          "name": "01_UI",
+          "source": "01_UI.stl",
+          "faces": 24094,
+          "vertices": 12043,
+          "volume_mm3": 2558.97534,
+          "bounds_mm": [
+            43.75,
+            39.5,
+            0.0,
+            72.25,
+            80.5,
+            6.7
+          ],
+          "dimensions_mm": [
+            28.5,
+            41.0,
+            6.7
+          ],
+          "translation_mm": [
+            58,
+            60,
+            0
+          ],
+          "exact_mesh_and_winding": true,
+          "single_closed_shell": true
+        },
+        {
+          "name": "04_Carrier",
+          "source": "04_Carrier.stl",
+          "faces": 6572,
+          "vertices": 3280,
+          "volume_mm3": 3878.18068,
+          "bounds_mm": [
+            107.75,
+            39.5,
+            0.0,
+            136.25,
+            80.5,
+            16.85
+          ],
+          "dimensions_mm": [
+            28.5,
+            41.0,
+            16.85
+          ],
+          "translation_mm": [
+            122,
+            60,
+            0
+          ],
+          "exact_mesh_and_winding": true,
+          "single_closed_shell": true
+        },
+        {
+          "name": "05_VentDeck",
+          "source": "05_VentDeck.stl",
+          "faces": 12184,
+          "vertices": 6092,
+          "volume_mm3": 3203.51819,
+          "bounds_mm": [
+            38.700001,
+            91.0,
+            0.0,
+            77.299999,
+            140.5,
+            12.98
+          ],
+          "dimensions_mm": [
+            38.6,
+            49.5,
+            12.98
+          ],
+          "translation_mm": [
+            58,
+            115.75,
+            0
+          ],
+          "exact_mesh_and_winding": true,
+          "single_closed_shell": true
+        },
+        {
+          "name": "06_Bay",
+          "source": "06_Bay.stl",
+          "faces": 9676,
+          "vertices": 4840,
+          "volume_mm3": 6352.99524,
+          "bounds_mm": [
+            102.700001,
+            91.0,
+            0.0,
+            141.299999,
+            140.5,
+            17.690001
+          ],
+          "dimensions_mm": [
+            38.6,
+            49.5,
+            17.69
+          ],
+          "translation_mm": [
+            122,
+            115.75,
+            0
+          ],
+          "exact_mesh_and_winding": true,
+          "single_closed_shell": true
+        },
+        {
+          "name": "03_Key_A",
+          "source": "03_Key.stl",
+          "faces": 9500,
+          "vertices": 4752,
+          "volume_mm3": 25.62623,
+          "bounds_mm": [
+            88.45,
+            74.09,
+            -0.0,
+            91.55,
+            79.91,
+            2.16
+          ],
+          "dimensions_mm": [
+            3.1,
+            5.82,
+            2.16
+          ],
+          "translation_mm": [
+            90,
+            77,
+            0
+          ],
+          "exact_mesh_and_winding": true,
+          "single_closed_shell": true
+        },
+        {
+          "name": "03_Key_B",
+          "source": "03_Key.stl",
+          "faces": 9500,
+          "vertices": 4752,
+          "volume_mm3": 25.62623,
+          "bounds_mm": [
+            88.45,
+            100.09,
+            -0.0,
+            91.55,
+            105.91,
+            2.16
+          ],
+          "dimensions_mm": [
+            3.1,
+            5.82,
+            2.16
+          ],
+          "translation_mm": [
+            90,
+            103,
+            0
+          ],
+          "exact_mesh_and_winding": true,
+          "single_closed_shell": true
+        }
+      ],
+      "independent_check": {
+        "reader": "trimesh 5.2.5",
+        "objects": {
+          "01_UI": {
+            "triangle_count": 24094,
+            "maximum_triangle_coord_delta_mm": 0,
+            "translation_only": true,
+            "watertight": true,
+            "single_body": true,
+            "winding_consistent": true
+          },
+          "04_Carrier": {
+            "triangle_count": 6572,
+            "maximum_triangle_coord_delta_mm": 0,
+            "translation_only": true,
+            "watertight": true,
+            "single_body": true,
+            "winding_consistent": true
+          },
+          "05_VentDeck": {
+            "triangle_count": 12184,
+            "maximum_triangle_coord_delta_mm": 0,
+            "translation_only": true,
+            "watertight": true,
+            "single_body": true,
+            "winding_consistent": true
+          },
+          "06_Bay": {
+            "triangle_count": 9676,
+            "maximum_triangle_coord_delta_mm": 0,
+            "translation_only": true,
+            "watertight": true,
+            "single_body": true,
+            "winding_consistent": true
+          },
+          "03_Key_A": {
+            "triangle_count": 9500,
+            "maximum_triangle_coord_delta_mm": 0,
+            "translation_only": true,
+            "watertight": true,
+            "single_body": true,
+            "winding_consistent": true
+          },
+          "03_Key_B": {
+            "triangle_count": 9500,
+            "maximum_triangle_coord_delta_mm": 0,
+            "translation_only": true,
+            "watertight": true,
+            "single_body": true,
+            "winding_consistent": true
+          }
+        }
+      },
+      "slicing": {
+        "layer_count": 147,
+        "final_z_mm": 17.72,
+        "active_layers": {
+          "01_UI": 55,
+          "04_Carrier": 140,
+          "05_VentDeck": 107,
+          "06_Bay": 147,
+          "03_Key_A": 17,
+          "03_Key_B": 17
+        },
+        "filament_mm": 6603.98,
+        "peak_height_delta_mm": 0.06,
+        "bridge_infill_layer_ids": [
+          3,
+          20
+        ],
+        "min_extrusion_moves": 16,
+        "warnings": [],
+        "new_disconnected_islands": [],
+        "outside_expected_part_moves": 0,
+        "support_material": false
+      }
+    }
+  },
+  "slicer": "PrusaSlicer 2.9.8",
+  "external_slice_args": [
+    "--no-binary-gcode",
+    "--export-gcode",
+    "--threads",
+    "2",
+    "--dont-arrange",
+    "--center",
+    "90,90",
+    "--bed-shape",
+    "0x0,180x0,180x180,0x180",
+    "--nozzle-diameter",
+    "0.4",
+    "--filament-diameter",
+    "1.75",
+    "--layer-height",
+    "0.12",
+    "--first-layer-height",
+    "0.20",
+    "--perimeter-generator",
+    "arachne",
+    "--perimeters",
+    "3",
+    "--top-solid-layers",
+    "7",
+    "--bottom-solid-layers",
+    "7",
+    "--skirts",
+    "0",
+    "--fill-density",
+    "30%",
+    "--fill-pattern",
+    "rectilinear",
+    "--no-support-material",
+    "--use-relative-e-distances"
+  ],
+  "test_scope": "Every extrusion segment assigned by XY bounds. Layer occupancy by object. 0.0625 mm grid with 3 px line radius and 1 px connection tolerance screens whole floating islands only. Not a physical print."
+}

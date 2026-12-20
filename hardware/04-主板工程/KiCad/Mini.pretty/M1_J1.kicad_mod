@@ -1,0 +1,202 @@
+(footprint "M1_J1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "J1"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "ef8e2369-37c3-4c93-bea4-47e50053e10f")
+		(effects
+			(font
+				(size 0.41 0.41)
+				(thickness 0.0574)
+			)
+		)
+	)
+	(property "Value" "BAT 1+/2T/3-"
+		(at 0 0.6 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8f64a66e-2f9e-41ba-af68-5d3d378f6c12")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "Datasheet" "https://jlcpcb.com/partdetail/C160353"
+		(at 0 0.6 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f17e3fcf-e2b4-4455-8348-198590345ec8")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0.6 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "03b631c6-e7a8-47ab-ab0a-cede6880fe23")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "MPN" "B3B-PH-SM4-TB(LF)(SN)"
+		(at 0 0.6 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7c0ad393-13ab-54b9-bc58-dda9df079e42")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "LCSC" "C160353"
+		(at 0 0.6 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c0396b00-e753-5736-9fd4-50dbb5fee7ac")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "Package" "PH-V-3"
+		(at 0 0.6 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a2b361a3-5bf8-5461-98c3-54450221327e")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(sheetname "01 USB and charge")
+	(sheetfile "01_Input.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.36 -4.41)
+		(end -5.36 3.41)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "aff1bbf2-34ab-5751-966e-443466fa3cfb")
+	)
+	(fp_line
+		(start -5.36 3.41)
+		(end 5.36 3.41)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "db0c0617-7226-5d24-a5a5-717f2e568807")
+	)
+	(fp_line
+		(start 5.36 -4.41)
+		(end -5.36 -4.41)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cf2a8157-67d4-5874-b588-5d57ebb1abab")
+	)
+	(fp_line
+		(start 5.36 3.41)
+		(end 5.36 -4.41)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d42e2839-9322-5d5e-9a76-7062be6261ff")
+	)
+	(fp_rect
+		(start -4.975 -4.25)
+		(end 4.975 0.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ed8bcd54-4937-577a-8ae8-044ab234a4f4")
+	)
+	(fp_circle
+		(center -4.795 0.57)
+		(end -4.705 0.57)
+		(stroke
+			(width 0.04)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "1e709009-140f-51d5-8fab-4fce6b551e82")
+	)
+	(pad "1" smd roundrect
+		(at -2 0.5)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "a935946f-e4f2-5769-9e86-40915f7b4806")
+	)
+	(pad "2" smd roundrect
+		(at 0 0.5)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "643d5e17-0b76-5530-92dc-a7fe104f8a75")
+	)
+	(pad "3" smd roundrect
+		(at 2 0.5)
+		(size 1 5.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "3c68f34b-8a27-582b-bd9f-2cb1789ea70e")
+	)
+	(pad "MP" smd roundrect
+		(at -4.4 -1.75)
+		(size 1.6 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.10625)
+		(uuid "e79970d2-5a9b-59a5-9a78-f7c55b062e5a")
+	)
+	(pad "MP" smd roundrect
+		(at 4.4 -1.75)
+		(size 1.6 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.10625)
+		(uuid "16d3d767-5986-5535-bc5a-e17e7c4b39ef")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D/J1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

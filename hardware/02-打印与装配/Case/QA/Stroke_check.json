@@ -1,0 +1,105 @@
+{
+  "board": "a79ca7c45cdb80312a83e788a384092269561d61bfc4dbe52b914517bef1db4a",
+  "pcb_bands": 49,
+  "axes": "mm, PCB top left; x towards BOOT, y towards USB, z toward UI",
+  "scope": "Triangle vs swept body AABBs by the separating axes method, nominal installed centre. Flex clips, insertion angles, seal compression, tool force, hard tolerances and wall deformation excluded. Native offset is a sensitivity check, not a process guarantee.",
+  "beam_exit": {
+    "MIC2": {
+      "xy": [
+        2.25,
+        26.8
+      ],
+      "cover_clear_diam_mm": 1.9532,
+      "gasket_clear_diam_mm": 1.1995,
+      "cover_vs_seal_radial_reserve_mm": 0.3768
+    },
+    "MIC1": {
+      "xy": [
+        21.15,
+        26.8
+      ],
+      "cover_clear_diam_mm": 1.9532,
+      "gasket_clear_diam_mm": 1.1995,
+      "cover_vs_seal_radial_reserve_mm": 0.3768
+    },
+    "LED1": {
+      "xy": [
+        22.2,
+        12.52
+      ],
+      "cover_clear_diam_mm": 1.6188
+    }
+  },
+  "rigid": {
+    "drop_thin_nominal": {
+      "shell": "02_Thin",
+      "count": 133,
+      "collisions": {}
+    },
+    "drop_thin_native": {
+      "shell": "02_Thin",
+      "count": 133,
+      "collisions": {}
+    },
+    "drop_carrier_nominal": {
+      "shell": "04_Carrier",
+      "count": 133,
+      "collisions": {}
+    },
+    "drop_carrier_native": {
+      "shell": "04_Carrier",
+      "count": 133,
+      "collisions": {}
+    },
+    "drop_deck_nominal": {
+      "shell": "05_VentDeck",
+      "count": 133,
+      "collisions": {}
+    },
+    "drop_deck_native": {
+      "shell": "05_VentDeck",
+      "count": 133,
+      "collisions": {}
+    },
+    "close_front_nominal": {
+      "shell": "01_UI",
+      "count": 133,
+      "collisions": {}
+    },
+    "close_front_native": {
+      "shell": "01_UI",
+      "count": 133,
+      "collisions": {}
+    },
+    "close_boot_nominal": {
+      "shell": "03_Key",
+      "count": 133,
+      "collisions": {}
+    },
+    "close_boot_native": {
+      "shell": "03_Key",
+      "count": 133,
+      "collisions": {}
+    },
+    "close_rst_nominal": {
+      "shell": "KeyL",
+      "count": 133,
+      "collisions": {}
+    },
+    "close_rst_native": {
+      "shell": "KeyL",
+      "count": 133,
+      "collisions": {}
+    }
+  },
+  "mesh": {
+    "01_UI": "1f875a0d8731a988c64c9ec084a4b5887f366f687702e9e553258f7bc7064cbd",
+    "02_Thin": "ccd038657da7107d3ef012df166c118805674a18e20ee1f191fbb7122e1b8ea0",
+    "04_Carrier": "9da717e3f1f020393f4875e56a5eadf6e0cf330c94624e10c8bed3fd6eab9c31",
+    "05_VentDeck": "407f157ff2d9ea807a2aa407d2cdb214f87d17603d18993d5272e018eae9713c",
+    "03_Key": "c941ce3d0f9fe356b8de3dad2cfb1fd389a7e12756b1eea75872fdbc0d7b40d4",
+    "KeyL": "e97b4a625e45980fc2708a0e8d0071e5165299d60e184e81174e2d22b51d5d4b",
+    "Seal_MIC1": "eb902382170ef2cf43fec84f425f0b2688e198a2e05c00c7464ec23de1802d1b",
+    "Seal_MIC2": "acd4178e70d58e0e5c0fd1227a1ae31254812d95b773c56940d0c9342701a6e0"
+  }
+}

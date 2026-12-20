@@ -1,0 +1,278 @@
+{
+  "Bwhole": {
+    "tags": [
+      "双麦克风",
+      "USB-C",
+      "侧出声窗",
+      "BOOT 右键",
+      "电池托"
+    ],
+    "sidetrack": 0,
+    "parts": 23
+  },
+  "Bexplode": {
+    "tags": [
+      "01 面盖",
+      "主板",
+      "扬声器",
+      "04 托架",
+      "成品电池",
+      "05 出声隔板",
+      "06 电池托"
+    ],
+    "sidetrack": 0,
+    "parts": 23
+  },
+  "Bpcb": {
+    "tags": [
+      "RST",
+      "双麦克风",
+      "USB-C",
+      "ESP32-S3",
+      "BOOT"
+    ],
+    "sidetrack": 0,
+    "parts": 1
+  },
+  "Binspect": {
+    "tags": [
+      "H3 喇叭座",
+      "D 类功放",
+      "USB-C",
+      "J1 电池座",
+      "音频 ADC"
+    ],
+    "sidetrack": 0,
+    "parts": 1
+  },
+  "Bgauge": {
+    "tags": [
+      "09 无电试装规",
+      "06 电池仓"
+    ],
+    "sidetrack": 0,
+    "parts": 2
+  },
+  "Bcradle": {
+    "tags": [
+      "穿线孔",
+      "05 隔板",
+      "04 托架"
+    ],
+    "sidetrack": 0,
+    "parts": 2
+  },
+  "Bgasket": {
+    "tags": [
+      "胶框",
+      "出声口"
+    ],
+    "sidetrack": 0,
+    "parts": 3
+  },
+  "Bh3": {
+    "tags": [
+      "2P 插头",
+      "H3",
+      "带腔扬声器"
+    ],
+    "sidetrack": 0,
+    "parts": 5
+  },
+  "Bseat": {
+    "tags": [
+      "主板",
+      "USB-C",
+      "音腔"
+    ],
+    "sidetrack": 0,
+    "parts": 8
+  },
+  "Bmics": {
+    "tags": [
+      "左 MIC2",
+      "USB-C",
+      "右 MIC1"
+    ],
+    "sidetrack": 0,
+    "parts": 12
+  },
+  "Bkeys": {
+    "tags": [
+      "面盖内侧",
+      "BOOT 键帽",
+      "RST 键帽"
+    ],
+    "sidetrack": 0,
+    "parts": 3
+  },
+  "Bcover": {
+    "tags": [
+      "面盖",
+      "USB-C",
+      "右侧键帽"
+    ],
+    "sidetrack": 0,
+    "parts": 15
+  },
+  "Bbatt": {
+    "tags": [
+      "PHR-3",
+      "103035",
+      "06 托盘"
+    ],
+    "sidetrack": 0,
+    "parts": 8
+  },
+  "Bj1": {
+    "tags": [
+      "PHR-3",
+      "J1 电池座",
+      "竖起托盘"
+    ],
+    "sidetrack": 0,
+    "parts": 20
+  },
+  "Bshut": {
+    "tags": [
+      "出声隔板",
+      "电池托"
+    ],
+    "sidetrack": 0,
+    "parts": 20
+  },
+  "Bdone": {
+    "tags": [
+      "双麦克风",
+      "USB-C",
+      "侧出声窗",
+      "BOOT 右键",
+      "电池托"
+    ],
+    "sidetrack": 0,
+    "parts": 23
+  },
+  "Twhole": {
+    "tags": [
+      "双麦克风",
+      "USB-C",
+      "BOOT 右键"
+    ],
+    "sidetrack": 0,
+    "parts": 14
+  },
+  "Texplode": {
+    "tags": [
+      "01 面盖",
+      "03 键帽",
+      "麦克风垫",
+      "主板",
+      "扬声器",
+      "02 后壳"
+    ],
+    "sidetrack": 0,
+    "parts": 14
+  },
+  "Tpcb": {
+    "tags": [
+      "RST",
+      "双麦克风",
+      "USB-C",
+      "ESP32-S3",
+      "BOOT"
+    ],
+    "sidetrack": 0,
+    "parts": 1
+  },
+  "Tinspect": {
+    "tags": [
+      "H3 喇叭座",
+      "D 类功放",
+      "USB-C",
+      "J1 电池座",
+      "音频 ADC"
+    ],
+    "sidetrack": 0,
+    "parts": 1
+  },
+  "Tthin": {
+    "tags": [
+      "出声格栅",
+      "USB-C 槽",
+      "支肩"
+    ],
+    "sidetrack": 0,
+    "parts": 1
+  },
+  "Tgasket": {
+    "tags": [
+      "胶框",
+      "出声口"
+    ],
+    "sidetrack": 0,
+    "parts": 2
+  },
+  "Th3": {
+    "tags": [
+      "2P 插头",
+      "H3",
+      "带腔扬声器"
+    ],
+    "sidetrack": 0,
+    "parts": 5
+  },
+  "Tseat": {
+    "tags": [
+      "主板",
+      "USB-C",
+      "音腔"
+    ],
+    "sidetrack": 0,
+    "parts": 7
+  },
+  "Tmics": {
+    "tags": [
+      "左 MIC2",
+      "USB-C",
+      "右 MIC1"
+    ],
+    "sidetrack": 0,
+    "parts": 11
+  },
+  "Tkeys": {
+    "tags": [
+      "面盖内侧",
+      "BOOT 键帽",
+      "RST 键帽"
+    ],
+    "sidetrack": 0,
+    "parts": 3
+  },
+  "Tcover": {
+    "tags": [
+      "面盖",
+      "USB-C",
+      "右侧键帽"
+    ],
+    "sidetrack": 0,
+    "parts": 14
+  },
+  "Tstand": {
+    "tags": [
+      "侧立底托",
+      "避开 RST",
+      "USB-C"
+    ],
+    "sidetrack": 0,
+    "parts": 15
+  },
+  "Tdone": {
+    "tags": [
+      "双麦克风",
+      "USB-C",
+      "BOOT 右键"
+    ],
+    "sidetrack": 0,
+    "parts": 15
+  }
+}

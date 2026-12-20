@@ -1,0 +1,2738 @@
+{
+  "C52923": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C52923",
+      "when": "2026-12-19T18:50:15+08:00",
+      "sha256": "5cef79e04ba7340bd97f4ac99f1ef0677f064eedf0d5188d271d7ef549d4dcd8",
+      "mpn": "CL05A105KA5NQNC",
+      "brand": "Samsung Electro-Mechanics",
+      "qty": "11809371",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "0402",
+      "msl": "MSL 1",
+      "lib": "base",
+      "minnum": "20",
+      "loss": "12",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          999,
+          "0.0043"
+        ],
+        [
+          1000,
+          2999,
+          "0.0034"
+        ],
+        [
+          3000,
+          9999,
+          "0.003"
+        ],
+        [
+          10000,
+          49999,
+          "0.0027"
+        ],
+        [
+          50000,
+          99999,
+          "0.0025"
+        ]
+      ],
+      "usd": "0.0043"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/53938.html",
+      "when": "2026-12-19T18:51:26+08:00",
+      "sha256": "9bb57a02da392949efa52b3a4937d7fae9a657a9b0aafe5d9247b47805639cca",
+      "mpn": "CL05A105KA5NQNC",
+      "qty": "2914835",
+      "smt": "11814049",
+      "smttype": "SMT基础库",
+      "cny": 0.0148
+    }
+  },
+  "C69335": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/70449-CL10A475KA8NQNC/C69335",
+      "when": "2026-12-19T18:28:55+08:00",
+      "sha256": "6c089b47671008b0fbd69d096019c8fa1388052dcdd68794720be1d9c8fb6a80",
+      "mpn": "CL10A475KA8NQNC",
+      "brand": "Samsung Electro-Mechanics",
+      "qty": "456094",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "0603",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "8",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          99,
+          "0.0298"
+        ],
+        [
+          100,
+          299,
+          "0.0222"
+        ],
+        [
+          300,
+          999,
+          "0.0183"
+        ],
+        [
+          1000,
+          3999,
+          "0.015"
+        ],
+        [
+          4000,
+          7999,
+          "0.0139"
+        ]
+      ],
+      "usd": "0.0298"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/70449.html",
+      "when": "2026-12-19T18:41:11+08:00",
+      "sha256": "ec5375aa3982aa232875efc0a3c8f92f8d5605c7b247b5a24c430f28d4dc0f87",
+      "mpn": "CL10A475KA8NQNC",
+      "qty": "335725",
+      "smt": "",
+      "smttype": "SMT扩展库",
+      "cny": 0.0802
+    }
+  },
+  "C76917": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/MurataElectronics-GRM0335C1E101JA01D/C76917",
+      "when": "2026-12-19T18:27:34+08:00",
+      "sha256": "dd4502eacb9fb891c49179e25496ebfb12e5173d74fcac74a2694001292ef45c",
+      "mpn": "GRM0335C1E101JA01D",
+      "brand": "Murata Electronics",
+      "qty": "1113",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "10",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          999,
+          "0.0041"
+        ],
+        [
+          1000,
+          2999,
+          "0.0032"
+        ],
+        [
+          3000,
+          14999,
+          "0.0027"
+        ],
+        [
+          15000,
+          44999,
+          "0.0023"
+        ],
+        [
+          45000,
+          45199,
+          "0.002"
+        ]
+      ],
+      "usd": "0.0041"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/78044.html",
+      "when": "2026-12-19T18:41:08+08:00",
+      "sha256": "7ed5832a0320d5f0235179cee00fcc1f5c1255ff40580a1fefee0e47346c5caa",
+      "mpn": "GRM0335C1E101JA01D",
+      "qty": "1113",
+      "smt": "1113",
+      "smttype": "SMT扩展库",
+      "cny": 0.0161
+    }
+  },
+  "C77131": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/MurataElectronics-NCP15XH103F03RC/C77131",
+      "when": "2026-12-19T18:22:20+08:00",
+      "sha256": "195115df15e2ec5f1bae63093544e4074ed860682d697385bfdae69f55e9859a",
+      "mpn": "NCP15XH103F03RC",
+      "brand": "Murata Electronics",
+      "qty": "1538307",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "0402",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "12",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          499,
+          "0.0165"
+        ],
+        [
+          500,
+          1499,
+          "0.0126"
+        ],
+        [
+          1500,
+          9999,
+          "0.0108"
+        ],
+        [
+          10000,
+          19999,
+          "0.0088"
+        ],
+        [
+          20000,
+          49999,
+          "0.0083"
+        ]
+      ],
+      "usd": "0.0165"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/78258.html",
+      "when": "2026-12-19T18:34:47+08:00",
+      "sha256": "05cf9ef988b72d43b22ff102b71ed06a046f20548e052cc0f27d0450a865976f",
+      "mpn": "NCP15XH103F03RC",
+      "qty": "1538497",
+      "smt": "1538497",
+      "smttype": "SMT扩展库",
+      "cny": 0.0484
+    }
+  },
+  "C77762": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C77762",
+      "when": "2026-12-19T18:19:05+08:00",
+      "sha256": "ed05abdcce26c57ff1aecee4a268913a854920871e2c5fa1b10d1efe24e9606a",
+      "mpn": "CL03A225MQ3CRNC",
+      "brand": "Samsung Electro-Mechanics",
+      "qty": "522568",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "10",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          499,
+          "0.0138"
+        ],
+        [
+          500,
+          1499,
+          "0.0107"
+        ],
+        [
+          1500,
+          9999,
+          "0.0093"
+        ],
+        [
+          10000,
+          19999,
+          "0.0079"
+        ],
+        [
+          20000,
+          49999,
+          "0.0075"
+        ]
+      ],
+      "usd": "0.0138"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/78892.html",
+      "when": "2026-12-19T18:36:38+08:00",
+      "sha256": "473e6c36b77170b763a3c8adc7d11d8e78c697adce8730614989d9c78dd11265",
+      "mpn": "CL03A225MQ3CRNC",
+      "qty": "458759",
+      "smt": "522538",
+      "smttype": "SMT扩展库",
+      "cny": 0.044
+    }
+  },
+  "C106224": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C106224",
+      "when": "2026-12-19T18:18:11+08:00",
+      "sha256": "1c0df1c99036228b90a967d69f1696849610b72e688ef21b3478e902a31306e0",
+      "mpn": "RC0201FR-07100KL",
+      "brand": "YAGEO",
+      "qty": "995973",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "12",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          999,
+          "0.0017"
+        ],
+        [
+          1000,
+          2999,
+          "0.0013"
+        ],
+        [
+          3000,
+          9999,
+          "0.0011"
+        ],
+        [
+          10000,
+          49999,
+          "0.001"
+        ],
+        [
+          50000,
+          50199,
+          "0.0009"
+        ]
+      ],
+      "usd": "0.0017"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/107439.html",
+      "when": "2026-12-19T18:35:40+08:00",
+      "sha256": "f95d6fbfde94a1ecce24e72635dbdb5df7699bb480b76180a41fcc2ea644bd25",
+      "mpn": "RC0201FR-07100KL",
+      "qty": "661367",
+      "smt": "996000",
+      "smttype": "SMT扩展库",
+      "cny": 0.0051
+    }
+  },
+  "C106225": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C106225",
+      "when": "2026-12-19T18:18:13+08:00",
+      "sha256": "e5f4aa01a200533a54ee424f03fb5cfdcf4f4571c300039fa473984e49b754e9",
+      "mpn": "RC0201FR-0710KL",
+      "brand": "YAGEO",
+      "qty": "3107346",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "12",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          999,
+          "0.0015"
+        ],
+        [
+          1000,
+          2999,
+          "0.0012"
+        ],
+        [
+          3000,
+          9999,
+          "0.001"
+        ],
+        [
+          10000,
+          49999,
+          "0.0009"
+        ],
+        [
+          50000,
+          50199,
+          "0.0008"
+        ]
+      ],
+      "usd": "0.0015"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/107440.html",
+      "when": "2026-12-19T18:35:42+08:00",
+      "sha256": "264c49decd0c9b8f79c2f272e684cd4f571e8aa1e761733fa5f6c24ffdde3c6b",
+      "mpn": "RC0201FR-0710KL",
+      "qty": "2090600",
+      "smt": "3110478",
+      "smttype": "SMT扩展库",
+      "cny": 0.0045
+    }
+  },
+  "C113367": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C113367",
+      "when": "2026-12-19T18:28:57+08:00",
+      "sha256": "f12d5d2720daa6cf78a6e4bf3a87c2f3da44802690f0ba59791a3c13c404fd54",
+      "mpn": "PAM8302AASCR",
+      "brand": "Diodes Incorporated",
+      "qty": "12260",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "MSOP-8",
+      "msl": "MSL 3",
+      "lib": "expand",
+      "minnum": "5",
+      "loss": "2",
+      "lossratio": "0.002",
+      "prices": [
+        [
+          1,
+          9,
+          "0.3892"
+        ],
+        [
+          10,
+          29,
+          "0.3078"
+        ],
+        [
+          30,
+          99,
+          "0.2671"
+        ],
+        [
+          100,
+          499,
+          "0.2312"
+        ],
+        [
+          500,
+          999,
+          "0.2215"
+        ]
+      ],
+      "usd": "0.3892"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/114602.html",
+      "when": "2026-12-19T18:36:19+08:00",
+      "sha256": "7b72e3cb308255d626ac8d3b2de571be673b6b6b660b27d755b4a67c6346a632",
+      "mpn": "PAM8302AASCR",
+      "qty": "12260",
+      "smt": "12260",
+      "smttype": "SMT扩展库",
+      "cny": 1.28
+    }
+  },
+  "C122410": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C122410",
+      "when": "2026-12-19T18:17:48+08:00",
+      "sha256": "26a4235c77641bcfc5b5a9d53604d33f30ab89b5fc5af5282352773a34830444",
+      "mpn": "533980271",
+      "brand": "MOLEX",
+      "qty": "32048",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "SMD,P=1.25mm",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "5",
+      "loss": "4",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          49,
+          "0.1472"
+        ],
+        [
+          50,
+          149,
+          "0.1231"
+        ],
+        [
+          150,
+          1399,
+          "0.1112"
+        ],
+        [
+          1400,
+          2799,
+          "0.1023"
+        ],
+        [
+          2800,
+          5599,
+          "0.095"
+        ]
+      ],
+      "usd": "0.1472"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/123679.html",
+      "when": "2026-12-19T18:36:27+08:00",
+      "sha256": "f4fc32c20d732b18b270b7b44711f3b332ba8f0b9c4a2d0471798b5619991024",
+      "mpn": "533980271",
+      "qty": "31141",
+      "smt": "32082",
+      "smttype": "SMT扩展库",
+      "cny": 0.5613
+    }
+  },
+  "C138137": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C138137",
+      "when": "2026-12-19T18:27:39+08:00",
+      "sha256": "db9f32e32200f543a77b9ede3ef6cbf8aa758e6fdc9e7f5a69c6e7c2f376b969",
+      "mpn": "RC0201FR-07499RL",
+      "brand": "YAGEO",
+      "qty": "170198",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "10",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          999,
+          "0.0017"
+        ],
+        [
+          1000,
+          2999,
+          "0.0013"
+        ],
+        [
+          3000,
+          9999,
+          "0.0011"
+        ],
+        [
+          10000,
+          49999,
+          "0.0009"
+        ],
+        [
+          50000,
+          50199,
+          "0.0008"
+        ]
+      ],
+      "usd": "0.0017"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/149453.html",
+      "when": "2026-12-19T18:36:08+08:00",
+      "sha256": "767046e3e33b60ce25dc1a7e7b0da8c4d09ed9b1076fc59f02dd892e193af348",
+      "mpn": "RC0201FR-07499RL",
+      "qty": "100092",
+      "smt": "170198",
+      "smttype": "SMT扩展库",
+      "cny": 0.0045
+    }
+  },
+  "C138165": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/YAGEO-RC0201FR071KL/C138165",
+      "when": "2026-12-19T18:27:39+08:00",
+      "sha256": "720fbd5ce161a7c752b3456273fb4fc7d7cee8405aee5d736a2aaaef9fbb64dc",
+      "mpn": "RC0201FR-071KL",
+      "brand": "YAGEO",
+      "qty": "802300",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "12",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          999,
+          "0.0012"
+        ],
+        [
+          1000,
+          2999,
+          "0.0009"
+        ],
+        [
+          3000,
+          9999,
+          "0.0008"
+        ],
+        [
+          10000,
+          49999,
+          "0.0007"
+        ],
+        [
+          50000,
+          50199,
+          "0.0007"
+        ]
+      ],
+      "usd": "0.0012"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/149481.html",
+      "when": "2026-12-19T18:35:25+08:00",
+      "sha256": "74030e674208e9fbbf5a4d81b67644c83834079b1c579e4441873676d9848f05",
+      "mpn": "RC0201FR-071KL",
+      "qty": "402871",
+      "smt": "803668",
+      "smttype": "SMT扩展库",
+      "cny": 0.0037
+    }
+  },
+  "C140782": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C140782",
+      "when": "2026-12-19T18:20:53+08:00",
+      "sha256": "53060c6c946e9dcf2bec4862080a917027f54631a5724a6bf278c3c25460f0e5",
+      "mpn": "GRM188R60J476ME15D",
+      "brand": "Murata Electronics",
+      "qty": "167483",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "0603",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "5",
+      "loss": "4",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          49,
+          "0.1559"
+        ],
+        [
+          50,
+          149,
+          "0.1303"
+        ],
+        [
+          150,
+          499,
+          "0.1176"
+        ],
+        [
+          500,
+          2499,
+          "0.108"
+        ],
+        [
+          2500,
+          3999,
+          "0.0971"
+        ]
+      ],
+      "usd": "0.1559"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/152108.html",
+      "when": "2026-12-19T18:35:48+08:00",
+      "sha256": "c6fd80f236307b2e6cbe38365e54613e75b354112b9484c67f059f653597f6a0",
+      "mpn": "GRM188R60J476ME15D",
+      "qty": "39553",
+      "smt": "167483",
+      "smttype": "SMT扩展库",
+      "cny": 0.5724
+    }
+  },
+  "C155743": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/YAGEO-RC0201FR0722RL/C155743",
+      "when": "2026-12-19T18:28:59+08:00",
+      "sha256": "cd2a939b87e5b3f8348c2bfa999a242912d4a13f5165d856232a16555ef909fc",
+      "mpn": "RC0201FR-0722RL",
+      "brand": "YAGEO",
+      "qty": "2718616",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "15",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          999,
+          "0.0017"
+        ],
+        [
+          1000,
+          2999,
+          "0.0013"
+        ],
+        [
+          3000,
+          9999,
+          "0.0011"
+        ],
+        [
+          10000,
+          49999,
+          "0.0009"
+        ],
+        [
+          50000,
+          50199,
+          "0.0008"
+        ]
+      ],
+      "usd": "0.0017"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/167085.html",
+      "when": "2026-12-19T18:35:17+08:00",
+      "sha256": "fdfad241d834cddfd96c0615863624309e723d452acfcc798143ba4a5e292aee",
+      "mpn": "RC0201FR-0722RL",
+      "qty": "2279738",
+      "smt": "2718646",
+      "smttype": "SMT扩展库",
+      "cny": 0.0047
+    }
+  },
+  "C160353": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C160353",
+      "when": "2026-12-19T18:19:19+08:00",
+      "sha256": "a45177c247b3e9ece66a99469e961d6f5354814ec295933bd23e7dfacb459a52",
+      "mpn": "B3B-PH-SM4-TB(LF)(SN)",
+      "brand": "JST",
+      "qty": "5639",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "SMD,P=2mm",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "5",
+      "loss": "0",
+      "lossratio": "0.002",
+      "prices": [
+        [
+          1,
+          49,
+          "0.2503"
+        ],
+        [
+          50,
+          149,
+          "0.2044"
+        ],
+        [
+          150,
+          999,
+          "0.1847"
+        ],
+        [
+          1000,
+          1999,
+          "0.1537"
+        ],
+        [
+          2000,
+          4999,
+          "0.1428"
+        ]
+      ],
+      "usd": "0.2503"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/171733.html",
+      "when": "2026-12-19T18:35:19+08:00",
+      "sha256": "914193ab7d43bf9e4a482800d2251b2d009d58c4d0139df5b0dca3d6f898e9d6",
+      "mpn": "B3B-PH-SM4-TB(LF)(SN)",
+      "qty": "5237",
+      "smt": "5639",
+      "smttype": "SMT扩展库",
+      "cny": 0.8362
+    }
+  },
+  "C274341": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C274341",
+      "when": "2026-12-19T18:18:23+08:00",
+      "sha256": "f93958921dba102f0277a4e45d4bbc85e0b5c227051fd205bceff523a08ad41b",
+      "mpn": "RC0201FR-075K1L",
+      "brand": "YAGEO",
+      "qty": "251716",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "20",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          999,
+          "0.0011"
+        ],
+        [
+          1000,
+          2999,
+          "0.0009"
+        ],
+        [
+          3000,
+          9999,
+          "0.0007"
+        ],
+        [
+          10000,
+          49999,
+          "0.0007"
+        ],
+        [
+          50000,
+          50199,
+          "0.0006"
+        ]
+      ],
+      "usd": "0.0011"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/262537.html",
+      "when": "2026-12-19T18:35:14+08:00",
+      "sha256": "42a52729c48876f1975143fe50babd4572e3486b5b8061e8a74b490eabcdaa01",
+      "mpn": "RC0201FR-075K1L",
+      "qty": "196647",
+      "smt": "251716",
+      "smttype": "SMT扩展库",
+      "cny": 0.0033
+    }
+  },
+  "C284975": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C284975",
+      "when": "2026-12-19T18:29:00+08:00",
+      "sha256": "68694ff076bbca1a1bfdf02242f235131d67b6ed7f5ee0c30e456e0812d26e9e",
+      "mpn": "0201B222K160NT",
+      "brand": "FH (Guangdong Fenghua Advanced Tech)",
+      "qty": "3180",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "10",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          999,
+          "0.0013"
+        ],
+        [
+          1000,
+          2999,
+          "0.001"
+        ],
+        [
+          3000,
+          14999,
+          "0.0008"
+        ],
+        [
+          15000,
+          44999,
+          "0.0007"
+        ],
+        [
+          45000,
+          45199,
+          "0.0006"
+        ]
+      ],
+      "usd": "0.0013"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/270400.html",
+      "when": "2026-12-19T18:36:47+08:00",
+      "sha256": "28b9628be812d7c11f7cb76c857a7bdf96be9f00a07a4a569a3159a8b2b89b2e",
+      "mpn": "0201B222K160NT",
+      "qty": "3180",
+      "smt": "3180",
+      "smttype": "SMT扩展库",
+      "cny": 0.0047
+    }
+  },
+  "C285596": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C285596",
+      "when": "2026-12-19T18:18:23+08:00",
+      "sha256": "d075f8d1eb166979dad43e00b18202cda47db17dda3c2de91d53207950cd99db",
+      "mpn": "UPB100505T-121Y-N",
+      "brand": "Chilisin Elec",
+      "qty": "24922",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "0402",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "10",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          499,
+          "0.013"
+        ],
+        [
+          500,
+          1499,
+          "0.0105"
+        ],
+        [
+          1500,
+          9999,
+          "0.0091"
+        ],
+        [
+          10000,
+          19999,
+          "0.0075"
+        ],
+        [
+          20000,
+          49999,
+          "0.0068"
+        ]
+      ],
+      "usd": "0.013"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/270901.html",
+      "when": "2026-12-19T18:36:22+08:00",
+      "sha256": "e1d2eabdf15c36a932f842304ba127bd23f25ef2025d9bde102750a3716a879d",
+      "mpn": "UPB100505T-121Y-N",
+      "qty": "24793",
+      "smt": "24922",
+      "smttype": "SMT扩展库",
+      "cny": 0.0415
+    }
+  },
+  "C295806": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C295806",
+      "when": "2026-12-19T18:14:44+08:00",
+      "sha256": "731b8c950c409c7488fb5d7ad1a71c5c2e758f03804d54dc3a0190e44ebe59ea",
+      "mpn": "RC0201FR-0751KL",
+      "brand": "YAGEO",
+      "qty": "309577",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "10",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          999,
+          "0.0011"
+        ],
+        [
+          1000,
+          2999,
+          "0.0009"
+        ],
+        [
+          3000,
+          9999,
+          "0.0008"
+        ],
+        [
+          10000,
+          49999,
+          "0.0007"
+        ],
+        [
+          50000,
+          50199,
+          "0.0006"
+        ]
+      ],
+      "usd": "0.0011"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/280223.html",
+      "when": "2026-12-19T18:15:12+08:00",
+      "sha256": "9c11c0cab3b49f79fc8f21b4e37c0fda38590f5e829a860b8a7403079301ce25",
+      "mpn": "RC0201FR-0751KL",
+      "qty": "278580",
+      "smt": "309577",
+      "smttype": "SMT扩展库",
+      "cny": 0.0035
+    }
+  },
+  "C307445": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C307445",
+      "when": "2026-12-19T18:29:03+08:00",
+      "sha256": "764be0af89da53ba540a662043583e5cc0d83ea9c476ba4afc1aa37059721184",
+      "mpn": "CL05C221JB5NNNC",
+      "brand": "Samsung Electro-Mechanics",
+      "qty": "85269",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "0402",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "10",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          999,
+          "0.0063"
+        ],
+        [
+          1000,
+          2999,
+          "0.005"
+        ],
+        [
+          3000,
+          9999,
+          "0.0043"
+        ],
+        [
+          10000,
+          49999,
+          "0.0037"
+        ],
+        [
+          50000,
+          99999,
+          "0.0033"
+        ]
+      ],
+      "usd": "0.0063"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/291119.html",
+      "when": "2026-12-19T18:36:24+08:00",
+      "sha256": "e92e3195973da0af179b3db7edf4782a6f37ad06d13672b551f35c8c3ae7ea0b",
+      "mpn": "CL05C221JB5NNNC",
+      "qty": "85269",
+      "smt": "85269",
+      "smttype": "SMT扩展库",
+      "cny": 0.0198
+    }
+  },
+  "C320759": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C320759",
+      "when": "2026-12-19T18:29:04+08:00",
+      "sha256": "69a5b5b623b251bc01a2b124ca43059d737a37c4dc071e82d489633cd745e4f7",
+      "mpn": "RC-01W2201FT",
+      "brand": "FH (Guangdong Fenghua Advanced Tech)",
+      "qty": "36587",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "10",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          999,
+          "0.0015"
+        ],
+        [
+          1000,
+          2999,
+          "0.0012"
+        ],
+        [
+          3000,
+          14999,
+          "0.001"
+        ],
+        [
+          15000,
+          44999,
+          "0.0009"
+        ],
+        [
+          45000,
+          45199,
+          "0.0008"
+        ]
+      ],
+      "usd": "0.0015"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/301664.html",
+      "when": "2026-12-19T18:36:05+08:00",
+      "sha256": "e7011e8fcd0f6a3887275e78b6103e0ff01f2404ef69fe2d2ab59a7fac5afd05",
+      "mpn": "RC-01W2201FT",
+      "qty": "36587",
+      "smt": "36587",
+      "smttype": "SMT扩展库",
+      "cny": 0.0052
+    }
+  },
+  "C320945": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/301850-RC01W51R0FT/C320945",
+      "when": "2026-12-19T18:29:12+08:00",
+      "sha256": "a2e6f36ce398b8403ae4928ee26572bda769292ad75e1f723ac1133a47680a1e",
+      "mpn": "RC-01W51R0FT",
+      "brand": "FH (Guangdong Fenghua Advanced Tech)",
+      "qty": "30860",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "10",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          999,
+          "0.001"
+        ],
+        [
+          1000,
+          2999,
+          "0.0008"
+        ],
+        [
+          3000,
+          14999,
+          "0.0007"
+        ],
+        [
+          15000,
+          44999,
+          "0.0006"
+        ],
+        [
+          45000,
+          45199,
+          "0.0005"
+        ]
+      ],
+      "usd": "0.001"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/301850.html",
+      "when": "2026-12-19T18:36:32+08:00",
+      "sha256": "5b4af91879cf766daafab20f944756e52c366aba938fdb5a7db3ad9b427e9517",
+      "mpn": "RC-01W51R0FT",
+      "qty": "30569",
+      "smt": "30860",
+      "smttype": "SMT扩展库",
+      "cny": 0.0034
+    }
+  },
+  "C326573": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C326573",
+      "when": "2026-12-19T18:27:46+08:00",
+      "sha256": "506ceb27bc383c8966275ca9dd0815f3f6b17149a4f7c50feee1cf9a3a4f0dd8",
+      "mpn": "CC0201KRX5R5BB474",
+      "brand": "YAGEO",
+      "qty": "78870",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "10",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          999,
+          "0.0067"
+        ],
+        [
+          1000,
+          2999,
+          "0.0053"
+        ],
+        [
+          3000,
+          14999,
+          "0.0045"
+        ],
+        [
+          15000,
+          44999,
+          "0.0039"
+        ],
+        [
+          45000,
+          104999,
+          "0.0035"
+        ]
+      ],
+      "usd": "0.0067"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/306667.html",
+      "when": "2026-12-19T18:36:44+08:00",
+      "sha256": "3d96d581dbb5e1ddfb0069ce20950bcd6ec75975c578efe5d4b6c9b3215e6381",
+      "mpn": "CC0201KRX5R5BB474",
+      "qty": "70024",
+      "smt": "78870",
+      "smttype": "SMT扩展库",
+      "cny": 0.0209
+    }
+  },
+  "C365743": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/339925-ES7210/C365743",
+      "when": "2026-12-19T18:29:11+08:00",
+      "sha256": "b42b4f140de860d04f8059993a7ca299435a5625d02afd200c3a6b5d8393d0a1",
+      "mpn": "ES7210",
+      "brand": "Everest-semi(Everest Semiconductor)",
+      "qty": "20637",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "QFN-32-EP(4x4)",
+      "msl": "MSL 3",
+      "lib": "expand",
+      "minnum": "0",
+      "loss": "0",
+      "lossratio": "0.002",
+      "prices": [
+        [
+          1,
+          9,
+          "0.8825"
+        ],
+        [
+          10,
+          29,
+          "0.7392"
+        ],
+        [
+          30,
+          99,
+          "0.6366"
+        ],
+        [
+          100,
+          499,
+          "0.552"
+        ],
+        [
+          500,
+          999,
+          "0.4803"
+        ]
+      ],
+      "usd": "0.8825"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/339925.html",
+      "when": "2026-12-19T18:36:29+08:00",
+      "sha256": "893a70ca25077f5abe144d4b64c15035ec2bc3898195bf3161b3000a262a322c",
+      "mpn": "ES7210",
+      "qty": "20584",
+      "smt": "20637",
+      "smttype": "SMT扩展库",
+      "cny": 2.85
+    }
+  },
+  "C375447": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C375447",
+      "when": "2026-12-19T18:07:07+08:00",
+      "sha256": "11cba50804c2c26c4c4872422afe35e794c20fc69ba0473870ed35b8aefbbe24",
+      "mpn": "E6C0603VGAC1UDA",
+      "brand": "EKINGLUX",
+      "qty": "31389",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "0603",
+      "msl": "MSL 3",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "8",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          499,
+          "0.0132"
+        ],
+        [
+          500,
+          1499,
+          "0.0102"
+        ],
+        [
+          1500,
+          3999,
+          "0.0086"
+        ],
+        [
+          4000,
+          23999,
+          "0.0075"
+        ],
+        [
+          24000,
+          47999,
+          "0.0066"
+        ]
+      ],
+      "usd": "0.0132"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/347797.html",
+      "when": "2026-12-19T18:05:40+08:00",
+      "sha256": "d2ea4b659fcbe37a1332183d3753277c16d4403577caae09b03ff8fa643dfe52",
+      "mpn": "E6C0603VGAC1UDA",
+      "qty": "29221",
+      "smt": "31389",
+      "smttype": "SMT扩展库",
+      "cny": 0.0403
+    }
+  },
+  "C473454": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/479847-0201WMF1302TEE/C473454",
+      "when": "2026-12-19T18:26:58+08:00",
+      "sha256": "fadfb9021b418f705d05c3c2bbeaadb3ef950c4ccafd9cbab54b32945af67581",
+      "mpn": "0201WMF1302TEE",
+      "brand": "UNI-ROYAL(Uniroyal Elec)",
+      "qty": "18620",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "10",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          999,
+          "0.0009"
+        ],
+        [
+          1000,
+          2999,
+          "0.0007"
+        ],
+        [
+          3000,
+          14999,
+          "0.0006"
+        ],
+        [
+          15000,
+          44999,
+          "0.0005"
+        ],
+        [
+          45000,
+          45199,
+          "0.0005"
+        ]
+      ],
+      "usd": "0.0009"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/479847.html",
+      "when": "2026-12-19T18:34:48+08:00",
+      "sha256": "e21dff2d93b5563805227bca7131adedc9383efa3486b3701a0576abb5398a6b",
+      "mpn": "0201WMF1302TEE",
+      "qty": "18620",
+      "smt": "18620",
+      "smttype": "SMT扩展库",
+      "cny": 0.003
+    }
+  },
+  "C473466": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C473466",
+      "when": "2026-12-19T18:27:50+08:00",
+      "sha256": "c2e40f04d9250335659a6bef07e621b8e884b06cfe3f64b3b3a9d2d1e6660a11",
+      "mpn": "0201WMF2002TEE",
+      "brand": "UNI-ROYAL(Uniroyal Elec)",
+      "qty": "784792",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "10",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          999,
+          "0.0015"
+        ],
+        [
+          1000,
+          2999,
+          "0.0011"
+        ],
+        [
+          3000,
+          14999,
+          "0.001"
+        ],
+        [
+          15000,
+          44999,
+          "0.0008"
+        ],
+        [
+          45000,
+          45199,
+          "0.0007"
+        ]
+      ],
+      "usd": "0.0015"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/479859.html",
+      "when": "2026-12-19T18:36:10+08:00",
+      "sha256": "4bee9da5d690d0af7a426f2d9372befcb414306c798eb2424cfe85b96329624a",
+      "mpn": "0201WMF2002TEE",
+      "qty": "720960",
+      "smt": "784792",
+      "smttype": "SMT扩展库",
+      "cny": 0.004
+    }
+  },
+  "C852211": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C852211",
+      "when": "2026-12-19T18:29:16+08:00",
+      "sha256": "375cec687f158fedaf1f1733a265ee65a512795c930c8520e3a4974c567df84b",
+      "mpn": "RT0201BRD0710KL",
+      "brand": "YAGEO",
+      "qty": "6051",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "5",
+      "loss": "4",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          99,
+          "0.0671"
+        ],
+        [
+          100,
+          299,
+          "0.0546"
+        ],
+        [
+          300,
+          999,
+          "0.0482"
+        ],
+        [
+          1000,
+          4999,
+          "0.0435"
+        ],
+        [
+          5000,
+          9999,
+          "0.0398"
+        ]
+      ],
+      "usd": "0.0671"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/912533.html",
+      "when": "2026-12-19T18:35:54+08:00",
+      "sha256": "16ba66e0b44d38e122cac47e1fb31e09cd4c1fcf5a06430105e658c8f026a601",
+      "mpn": "RT0201BRD0710KL",
+      "qty": "4269",
+      "smt": "6051",
+      "smttype": "SMT扩展库",
+      "cny": 0.2318
+    }
+  },
+  "C913866": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C913866",
+      "when": "2026-12-19T18:19:09+08:00",
+      "sha256": "8355ea0c455d7b7fadce012ceb7ff6a5ac45c8209de0f75c2148c8da042dee78",
+      "mpn": "0201B103J250NT",
+      "brand": "FH (Guangdong Fenghua Advanced Tech)",
+      "qty": "2519",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "10",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          999,
+          "0.0024"
+        ],
+        [
+          1000,
+          2999,
+          "0.0019"
+        ],
+        [
+          3000,
+          14999,
+          "0.0016"
+        ],
+        [
+          15000,
+          44999,
+          "0.0013"
+        ],
+        [
+          45000,
+          45199,
+          "0.0011"
+        ]
+      ],
+      "usd": "0.0024"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/984432.html",
+      "when": "2026-12-19T18:36:41+08:00",
+      "sha256": "297506066ffc2ce162515693cda924daf40d6ad541a5fedd865b0d868bde3bfb",
+      "mpn": "0201B103J250NT",
+      "qty": "2519",
+      "smt": "2519",
+      "smttype": "SMT扩展库",
+      "cny": 0.0093
+    }
+  },
+  "C962342": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C962342",
+      "when": "2026-12-19T18:19:13+08:00",
+      "sha256": "5dce5b68587b0630ca8404f9ff6d7197c52c404fc2116e3cf3cc79d1dde4c0f6",
+      "mpn": "ES8311",
+      "brand": "Everest-semi(Everest Semiconductor)",
+      "qty": "49529",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "QFN-20-EP(3x3)",
+      "msl": "MSL 3",
+      "lib": "expand",
+      "minnum": "0",
+      "loss": "0",
+      "lossratio": "0.002",
+      "prices": [
+        [
+          1,
+          9,
+          "0.552"
+        ],
+        [
+          10,
+          29,
+          "0.4234"
+        ],
+        [
+          30,
+          99,
+          "0.3599"
+        ],
+        [
+          100,
+          499,
+          "0.3045"
+        ],
+        [
+          500,
+          999,
+          "0.2817"
+        ]
+      ],
+      "usd": "0.552"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/1044199.html",
+      "when": "2026-12-19T18:36:16+08:00",
+      "sha256": "e4489fcff57f51c2db596878d7df6825c5030b1def16ca1febe73f6164d95f79",
+      "mpn": "ES8311",
+      "qty": "49452",
+      "smt": "49474",
+      "smttype": "SMT扩展库",
+      "cny": 1.68
+    }
+  },
+  "C963429": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/TexasInstruments-TPS7A2030PDBVR/C963429",
+      "when": "2026-12-19T18:26:40+08:00",
+      "sha256": "2f24016e7de3407296aa635e390d6509b24f3ca2badf9cd9376831e88c5503cb",
+      "mpn": "TPS7A2030PDBVR",
+      "brand": "Texas Instruments",
+      "qty": "30163",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "SOT-23-5",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "5",
+      "loss": "0",
+      "lossratio": "0.002",
+      "prices": [
+        [
+          1,
+          49,
+          "0.3038"
+        ],
+        [
+          50,
+          149,
+          "0.2412"
+        ],
+        [
+          150,
+          499,
+          "0.2143"
+        ],
+        [
+          500,
+          2999,
+          "0.1808"
+        ],
+        [
+          3000,
+          5999,
+          "0.1659"
+        ]
+      ],
+      "usd": "0.3038"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/1046968.html",
+      "when": "2026-12-19T18:34:49+08:00",
+      "sha256": "5556b9b22a7b50eed36b4d94d786a51e890ffcf86a909675129be3a7395aa687",
+      "mpn": "TPS7A2030PDBVR",
+      "qty": "30163",
+      "smt": "30163",
+      "smttype": "SMT扩展库",
+      "cny": 0.9636
+    }
+  },
+  "C1972959": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C1972959",
+      "when": "2026-12-19T18:09:23+08:00",
+      "sha256": "5ad93acb063563168e33815126d670d69b06071747b7c2e58d7cad362af9056f",
+      "mpn": "TPD2E2U06DRLR",
+      "brand": "Texas Instruments",
+      "qty": "15518",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "SOT-553-5",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "5",
+      "loss": "1",
+      "lossratio": "0.002",
+      "prices": [
+        [
+          1,
+          49,
+          "0.335"
+        ],
+        [
+          50,
+          149,
+          "0.2669"
+        ],
+        [
+          150,
+          499,
+          "0.2377"
+        ],
+        [
+          500,
+          2499,
+          "0.2014"
+        ],
+        [
+          2500,
+          3999,
+          "0.1852"
+        ]
+      ],
+      "usd": "0.335"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/2064497.html",
+      "when": "2026-12-19T18:12:22+08:00",
+      "sha256": "677d53029e3f3270141b1b264bbbd308942eef58f57debb1096e890ebc72d5e1",
+      "mpn": "TPD2E2U06DRLR",
+      "qty": "15524",
+      "smt": "15524",
+      "smttype": "SMT扩展库",
+      "cny": 1.0777
+    }
+  },
+  "C2869777": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C2869777",
+      "when": "2026-12-19T18:24:03+08:00",
+      "sha256": "0a49b68212987b48389d992dc83f9c81532045460a73a8d0f7a65a9c8fe542fb",
+      "mpn": "LM393BIPWR",
+      "brand": "Texas Instruments",
+      "qty": "2366",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "TSSOP-8",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "5",
+      "loss": "2",
+      "lossratio": "0.002",
+      "prices": [
+        [
+          1,
+          49,
+          "0.1933"
+        ],
+        [
+          50,
+          149,
+          "0.151"
+        ],
+        [
+          150,
+          499,
+          "0.1303"
+        ],
+        [
+          500,
+          1999,
+          "0.1119"
+        ],
+        [
+          2000,
+          3999,
+          "0.1069"
+        ]
+      ],
+      "usd": "0.1933"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/3074454.html",
+      "when": "2026-12-19T18:35:59+08:00",
+      "sha256": "fc533e8f73e77ba71ef31b8461b60483ef7f9c761dbcdfb610e9032357b1e6fc",
+      "mpn": "LM393BIPWR",
+      "qty": "2366",
+      "smt": "2366",
+      "smttype": "SMT扩展库",
+      "cny": 0.6555
+    }
+  },
+  "C2894897": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/HC-TYPE-C-16P-01A/C2894897",
+      "when": "2026-12-19T18:27:57+08:00",
+      "sha256": "072e50ee85c59b021fab02d7d097ef0a5f63073a23d2e0f4563f35a8d77b5377",
+      "mpn": "HC-TYPE-C-16P-01A",
+      "brand": "HCTL",
+      "qty": "24506",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "SMD",
+      "msl": "",
+      "lib": "expand",
+      "minnum": "0",
+      "loss": "0",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          49,
+          "0.108"
+        ],
+        [
+          50,
+          149,
+          "0.086"
+        ],
+        [
+          150,
+          999,
+          "0.0751"
+        ],
+        [
+          1000,
+          1999,
+          "0.0627"
+        ],
+        [
+          2000,
+          4999,
+          "0.0562"
+        ]
+      ],
+      "usd": "0.108"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/3132573.html",
+      "when": "2026-12-19T18:18:35+08:00",
+      "sha256": "568fba066ace3b269139e29533fba1f69101cd5f615f8304c4d02cae99b28a8a",
+      "mpn": "HC-TYPE-C-16P-01A",
+      "qty": "21204",
+      "smt": "24506",
+      "smttype": "SMT扩展库",
+      "cny": 0.3246
+    }
+  },
+  "C2913202": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C2913202",
+      "when": "2026-12-19T18:02:52+08:00",
+      "sha256": "5066dcfd862982340732b2ff27ebebc52e6715efcc06670177e487e3baf4c518",
+      "mpn": "ESP32-S3-WROOM-1-N16R8",
+      "brand": "Espressif Systems",
+      "qty": "20458",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "SMD,25.5x18mm",
+      "msl": "MSL 3",
+      "lib": "expand",
+      "minnum": "0",
+      "loss": "0",
+      "lossratio": "0.002",
+      "prices": [
+        [
+          1,
+          9,
+          "5.4199"
+        ],
+        [
+          10,
+          29,
+          "4.7557"
+        ],
+        [
+          30,
+          99,
+          "4.2363"
+        ],
+        [
+          100,
+          649,
+          "3.7821"
+        ],
+        [
+          650,
+          1299,
+          "3.6193"
+        ]
+      ],
+      "usd": "5.4199"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/3198300.html",
+      "when": "2026-12-19T18:01:54+08:00",
+      "sha256": "61daccea05b7e8595d0b3cef4615dbfbd6c72040f53442ab482c851a3077ee7c",
+      "mpn": "ESP32-S3-WROOM-1-N16R8",
+      "qty": "14917",
+      "smt": "20460",
+      "smttype": "SMT扩展库",
+      "cny": 21.81
+    }
+  },
+  "C2980159": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C2980159",
+      "when": "2026-12-19T18:16:23+08:00",
+      "sha256": "4f506bc26cd1c4ef77ab14eea5e2478fc9db726fec1f8b484d70dfd738d9ffa7",
+      "mpn": "CL10A226MP8NRNC",
+      "brand": "Samsung Electro-Mechanics",
+      "qty": "369936",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "0603",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "10",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          199,
+          "0.0302"
+        ],
+        [
+          200,
+          599,
+          "0.0227"
+        ],
+        [
+          600,
+          3999,
+          "0.0193"
+        ],
+        [
+          4000,
+          7999,
+          "0.0159"
+        ],
+        [
+          8000,
+          19999,
+          "0.0149"
+        ]
+      ],
+      "usd": "0.0302"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/3400327.html",
+      "when": "2026-12-19T18:15:12+08:00",
+      "sha256": "aad0f1b09ef008518ba92e56798e8295d1aacc750999e9d7b941aefe5b95ba09",
+      "mpn": "CL10A226MP8NRNC",
+      "qty": "349745",
+      "smt": "369936",
+      "smttype": "SMT扩展库",
+      "cny": 0.087
+    }
+  },
+  "C3902158": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/4470690-CL05A106MP6NUN8/C3902158",
+      "when": "2026-12-19T18:29:20+08:00",
+      "sha256": "b2d8a9bf32b0802536b8b1bed6e186cf9ad0e2ce1f30c0b033a705ad2b54fd4e",
+      "mpn": "CL05A106MP6NUN8",
+      "brand": "Samsung Electro-Mechanics",
+      "qty": "90818",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "0402",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "5",
+      "loss": "8",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          199,
+          "0.0359"
+        ],
+        [
+          200,
+          599,
+          "0.0277"
+        ],
+        [
+          600,
+          1999,
+          "0.0233"
+        ],
+        [
+          2000,
+          7999,
+          "0.0206"
+        ],
+        [
+          8000,
+          15999,
+          "0.0183"
+        ]
+      ],
+      "usd": "0.0359"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/4470690.html",
+      "when": "2026-12-19T18:35:57+08:00",
+      "sha256": "17f37a78bf4e29bba4d336fcb744eeee4bfdfde1ebfe96e8aae0c39b5b05ef4a",
+      "mpn": "CL05A106MP6NUN8",
+      "qty": "82365",
+      "smt": "90818",
+      "smttype": "SMT扩展库",
+      "cny": 0.104
+    }
+  },
+  "C4945095": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C4945095",
+      "when": "2026-12-19T18:14:44+08:00",
+      "sha256": "20fba83e9a863fdf57be2391a6fe56a765e752c91384b4925d001b39fa3042b5",
+      "mpn": "YSMC2016S-1R0M",
+      "brand": "YJYCOIN",
+      "qty": "1957",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "0806",
+      "msl": "",
+      "lib": "expand",
+      "minnum": "5",
+      "loss": "2",
+      "lossratio": "0.002",
+      "prices": [
+        [
+          1,
+          49,
+          "0.0875"
+        ],
+        [
+          50,
+          149,
+          "0.0688"
+        ],
+        [
+          150,
+          499,
+          "0.0593"
+        ],
+        [
+          500,
+          2999,
+          "0.0523"
+        ],
+        [
+          3000,
+          5999,
+          "0.0466"
+        ]
+      ],
+      "usd": "0.0875"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/5519768.html",
+      "when": "2026-12-19T18:15:11+08:00",
+      "sha256": "31fff3219964d892674ef30839af128cdddca64e5bed830b6daf3e9ab175c7dd",
+      "mpn": "YSMC2016S-1R0M",
+      "qty": "1957",
+      "smt": "1957",
+      "smttype": "SMT扩展库",
+      "cny": 0.3207
+    }
+  },
+  "C5174639": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C5174639",
+      "when": "2026-12-19T18:24:18+08:00",
+      "sha256": "fa43a2f95c59f38cf205e488083148516179aaefa8c3c71b103d0e29677aae89",
+      "mpn": "2N7002W",
+      "brand": "MSKSEMI",
+      "qty": "1229",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "SOT-323",
+      "msl": "MSL 3",
+      "lib": "expand",
+      "minnum": "10",
+      "loss": "5",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          199,
+          "0.025"
+        ],
+        [
+          200,
+          599,
+          "0.0197"
+        ],
+        [
+          600,
+          2999,
+          "0.0168"
+        ],
+        [
+          3000,
+          8999,
+          "0.0144"
+        ],
+        [
+          9000,
+          20999,
+          "0.0129"
+        ]
+      ],
+      "usd": "0.025"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/5827008.html",
+      "when": "2026-12-19T18:36:02+08:00",
+      "sha256": "0b2214d9c6a2ed836a64af812c27036e19e053a204ae2a55a817a50ccaa8628b",
+      "mpn": "2N7002W",
+      "qty": "1229",
+      "smt": "1229",
+      "smttype": "SMT扩展库",
+      "cny": 0.0738
+    }
+  },
+  "C5209398": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/5902346-CL03A105KP3NSNC/C5209398",
+      "when": "2026-12-19T18:27:56+08:00",
+      "sha256": "52d76fe78b33627de5ac70b4913e7605c550b3c861246843ee7eafa761908275",
+      "mpn": "CL03A105KP3NSNC",
+      "brand": "Samsung Electro-Mechanics",
+      "qty": "40830",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "5",
+      "loss": "4",
+      "lossratio": "0.002",
+      "prices": [
+        [
+          1,
+          99,
+          "0.0678"
+        ],
+        [
+          100,
+          299,
+          "0.0559"
+        ],
+        [
+          300,
+          999,
+          "0.0499"
+        ],
+        [
+          1000,
+          4999,
+          "0.0455"
+        ],
+        [
+          5000,
+          9999,
+          "0.0419"
+        ]
+      ],
+      "usd": "0.0678"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/5902346.html",
+      "when": "2026-12-19T18:36:13+08:00",
+      "sha256": "7db9974fa013494c12f2c7664e04bdb6f0dc858b5997343a9c689de47fad0034",
+      "mpn": "CL03A105KP3NSNC",
+      "qty": "32102",
+      "smt": "40830",
+      "smttype": "SMT扩展库",
+      "cny": 0.1978
+    }
+  },
+  "C5219190": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C5219190",
+      "when": "2026-12-19T18:12:42+08:00",
+      "sha256": "40568d21cdc45047f9653ed2fac7181d51b3b9d0612434bba5861b318042a97e",
+      "mpn": "TPS631000DRLR",
+      "brand": "Texas Instruments",
+      "qty": "33947",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "SOT-583",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "0",
+      "loss": "0",
+      "lossratio": "0.002",
+      "prices": [
+        [
+          1,
+          9,
+          "0.4413"
+        ],
+        [
+          10,
+          29,
+          "0.3371"
+        ],
+        [
+          30,
+          99,
+          "0.2866"
+        ],
+        [
+          100,
+          499,
+          "0.241"
+        ],
+        [
+          500,
+          999,
+          "0.2296"
+        ]
+      ],
+      "usd": "0.4413"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/5914930.html",
+      "when": "2026-12-19T18:12:59+08:00",
+      "sha256": "e097270aa5f6b5ef27ab94dbe41356a1a54220a27919ecc059036b6a0aedc4a0",
+      "mpn": "TPS631000DRLR",
+      "qty": "33929",
+      "smt": "33947",
+      "smttype": "SMT扩展库",
+      "cny": 1.36
+    }
+  },
+  "C18164549": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/CCTC-TCC0201X5R224K100ZT/C18164549",
+      "when": "2026-12-19T18:28:09+08:00",
+      "sha256": "bf7f168c77be17b98a3cef47779c752ad9aef9699760ffa2b2e3056076312fd1",
+      "mpn": "TCC0201X5R224K100ZT",
+      "brand": "CCTC",
+      "qty": "923924",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "10",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          499,
+          "0.0026"
+        ],
+        [
+          500,
+          1499,
+          "0.002"
+        ],
+        [
+          1500,
+          14999,
+          "0.0016"
+        ],
+        [
+          15000,
+          29999,
+          "0.0014"
+        ],
+        [
+          30000,
+          30099,
+          "0.0013"
+        ]
+      ],
+      "usd": "0.0026"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/19306342.html",
+      "when": "2026-12-19T18:37:48+08:00",
+      "sha256": "75122e3fdb9c6cb78a66758336dc5c77002a8e59c4ac330ec9f83ba17b3c7a95",
+      "mpn": "TCC0201X5R224K100ZT",
+      "qty": "918008",
+      "smt": "923924",
+      "smttype": "SMT扩展库",
+      "cny": 0.0074
+    }
+  },
+  "C18164586": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/CCTC-TCC0201X7R104K160ZT/C18164586",
+      "when": "2026-12-19T18:29:27+08:00",
+      "sha256": "1e2530f80f5670b5e102a48d198c242e0aa33c80e24a12d515caa972535450cd",
+      "mpn": "TCC0201X7R104K160ZT",
+      "brand": "CCTC",
+      "qty": "330157",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "0201",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "20",
+      "loss": "10",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          499,
+          "0.002"
+        ],
+        [
+          500,
+          1499,
+          "0.0014"
+        ],
+        [
+          1500,
+          14999,
+          "0.0012"
+        ],
+        [
+          15000,
+          29999,
+          "0.0011"
+        ],
+        [
+          30000,
+          30099,
+          "0.001"
+        ]
+      ],
+      "usd": "0.002"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/19306379.html",
+      "when": "2026-12-19T18:35:45+08:00",
+      "sha256": "20b3ff841ad9cf875bbb0cb07b975c8fc9f93b80d4eed8b10991bcf628b09312",
+      "mpn": "TCC0201X7R104K160ZT",
+      "qty": "303271",
+      "smt": "330157",
+      "smttype": "SMT扩展库",
+      "cny": 0.0056
+    }
+  },
+  "C19684985": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C19684985",
+      "when": "2026-12-19T18:28:09+08:00",
+      "sha256": "9e115825fbc6efd1df5abe8d00300dacacb691706932debf1ea75d417fb27040",
+      "mpn": "PTFR0402B4K30N9",
+      "brand": "RESI",
+      "qty": "4412",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "0402",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "5",
+      "loss": "2",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          49,
+          "0.1513"
+        ],
+        [
+          50,
+          149,
+          "0.121"
+        ],
+        [
+          150,
+          499,
+          "0.1059"
+        ],
+        [
+          500,
+          2499,
+          "0.0945"
+        ],
+        [
+          2500,
+          4999,
+          "0.0854"
+        ]
+      ],
+      "usd": "0.1513"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/20992466.html",
+      "when": "2026-12-19T18:41:05+08:00",
+      "sha256": "f8a633f5d44e6d004d998bf6b3e89bde0fe18e2658c7eca9653585dc0bbd40af",
+      "mpn": "PTFR0402B4K30N9",
+      "qty": "4412",
+      "smt": "4412",
+      "smttype": "SMT扩展库",
+      "cny": 0.5242
+    }
+  },
+  "C19689458": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C19689458",
+      "when": "2026-12-19T18:20:52+08:00",
+      "sha256": "d04b74fa53ee89ec3a6d0a800954b5c84e1234c4528bb44c88e8033933248759",
+      "mpn": "PTFR0402B56K0N9",
+      "brand": "RESI",
+      "qty": "4678",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "0402",
+      "msl": "MSL 1",
+      "lib": "expand",
+      "minnum": "5",
+      "loss": "2",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          49,
+          "0.1375"
+        ],
+        [
+          50,
+          149,
+          "0.1072"
+        ],
+        [
+          150,
+          499,
+          "0.092"
+        ],
+        [
+          500,
+          2499,
+          "0.0806"
+        ],
+        [
+          2500,
+          4999,
+          "0.0715"
+        ]
+      ],
+      "usd": "0.1375"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/20996951.html",
+      "when": "2026-12-19T18:35:51+08:00",
+      "sha256": "8cbf0b0f60222f08499a9b2cae43a25dd39a3a9e2af9140518bceaef0b107d9d",
+      "mpn": "PTFR0402B56K0N9",
+      "qty": "4583",
+      "smt": "4678",
+      "smttype": "SMT扩展库",
+      "cny": 0.4389
+    }
+  },
+  "C19725033": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/TexasInstruments-BQ25185DLHR/C19725033",
+      "when": "2026-12-19T18:16:15+08:00",
+      "sha256": "bd6b2f32e1debd90a9be528cd85d09316728c599be499ff0ecd6807d3b7adf41",
+      "mpn": "BQ25185DLHR",
+      "brand": "Texas Instruments",
+      "qty": "4619",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "WSON-10-EP(2.2x2)",
+      "msl": "MSL 3",
+      "lib": "expand",
+      "minnum": "0",
+      "loss": "0",
+      "lossratio": "0.002",
+      "prices": [
+        [
+          1,
+          9,
+          "1.6037"
+        ],
+        [
+          10,
+          29,
+          "1.3334"
+        ],
+        [
+          30,
+          99,
+          "1.1853"
+        ],
+        [
+          100,
+          499,
+          "1.0176"
+        ],
+        [
+          500,
+          999,
+          "0.9427"
+        ]
+      ],
+      "usd": "1.6037"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/21048130.html",
+      "when": "2026-12-19T18:15:11+08:00",
+      "sha256": "b5776737c1aa16e55c75b83ef200f4f9b748126f664b6d910b8d9a55d791e239",
+      "mpn": "BQ25185DLHR",
+      "qty": "4609",
+      "smt": "4619",
+      "smttype": "SMT扩展库",
+      "cny": 5.58
+    }
+  },
+  "C41781665": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C41781665",
+      "when": "2026-12-19T18:18:46+08:00",
+      "sha256": "c5d732542128c6dfa64c8d1a97df517579a1c30bcfdcc11e7d8730d1c09c5039",
+      "mpn": "MSM421AKT002",
+      "brand": "MEMS",
+      "qty": "585",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Standard Only",
+      "land": "LGA-4(3X3.8)",
+      "msl": "",
+      "lib": "expand",
+      "minnum": "5",
+      "loss": "4",
+      "lossratio": "0.002",
+      "prices": [
+        [
+          1,
+          49,
+          "0.1586"
+        ],
+        [
+          50,
+          149,
+          "0.1549"
+        ],
+        [
+          150,
+          499,
+          "0.1523"
+        ],
+        [
+          500,
+          2499,
+          "0.1498"
+        ],
+        [
+          2500,
+          4999,
+          "0.1498"
+        ]
+      ],
+      "usd": "0.1586"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/43651069.html",
+      "when": "2026-12-19T18:36:35+08:00",
+      "sha256": "209edc583fd06abc957e4ecf91c4fb31d48f0a04f0816d28e49712106ae7ea7c",
+      "mpn": "MSM421AKT002",
+      "qty": "585",
+      "smt": "585",
+      "smttype": "SMT扩展库",
+      "cny": 0.92
+    }
+  },
+  "C49234136": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C49234136",
+      "when": "2026-12-19T18:18:52+08:00",
+      "sha256": "e55ac821c1cf14d8d8b4f6e0ae34e38999fb81cdf7a2040e174c263dc0ab71f9",
+      "mpn": "HX-2x4x3.5CA-1.6N",
+      "brand": "hanxia",
+      "qty": "39290",
+      "availability": "InStock",
+      "asm": "SMT Assembly",
+      "kind": "Economic and Standard",
+      "land": "SMD,4.6x1.8mm",
+      "msl": "",
+      "lib": "expand",
+      "minnum": "5",
+      "loss": "2",
+      "lossratio": "0.004",
+      "prices": [
+        [
+          1,
+          199,
+          "0.0212"
+        ],
+        [
+          200,
+          599,
+          "0.0167"
+        ],
+        [
+          600,
+          2999,
+          "0.014"
+        ],
+        [
+          3000,
+          8999,
+          "0.0125"
+        ],
+        [
+          9000,
+          20999,
+          "0.0112"
+        ]
+      ],
+      "usd": "0.0212"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/51650197.html",
+      "when": "2026-12-19T18:41:02+08:00",
+      "sha256": "f682d735abead2b3da9d34e6769faed2e6217d2c7cd06db75aff10400c54e243",
+      "mpn": "HX-2x4x3.5CA-1.6N",
+      "qty": "38081",
+      "smt": "39290",
+      "smttype": "SMT扩展库",
+      "cny": 0.064
+    }
+  },
+  "C51889623": {
+    "jlc": {
+      "url": "https://jlcpcb.com/partdetail/C51889623",
+      "when": "2026-12-19T18:18:51+08:00",
+      "sha256": "a02d7dc533221f2c779fc0de0e8022ae3c826ca5500a5727ed34d0ac4d848cf8",
+      "mpn": "HDK-181308ZA-BOX10",
+      "brand": "Dragonstate",
+      "qty": "46",
+      "availability": "InStock",
+      "asm": "Wave Soldering",
+      "kind": "Economic and Standard",
+      "land": "-",
+      "msl": "",
+      "lib": "expand",
+      "minnum": "2",
+      "loss": "0",
+      "lossratio": "0.002",
+      "prices": [
+        [
+          1,
+          9,
+          "1.6216"
+        ],
+        [
+          10,
+          29,
+          "1.3758"
+        ],
+        [
+          30,
+          103,
+          "1.2227"
+        ],
+        [
+          104,
+          519,
+          "1.0648"
+        ],
+        [
+          520,
+          1039,
+          "0.9948"
+        ]
+      ],
+      "usd": "1.6216"
+    },
+    "cn": {
+      "url": "https://item.szlcsc.com/54562906.html",
+      "when": "2026-12-19T18:34:49+08:00",
+      "sha256": "b933d2555ccb3e333ea5e06eff36cd184499eef973e70ad7caab53b64164cd2c",
+      "mpn": "HDK-181308ZA-BOX10",
+      "qty": "46",
+      "smt": "46",
+      "smttype": "SMT扩展库",
+      "cny": 5.92
+    }
+  }
+}

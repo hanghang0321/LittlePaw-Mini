@@ -1,0 +1,38 @@
+{
+  "file": "LP-MINI-M1-TEST-0x0.bin",
+  "bytes": 299696,
+  "sha256": "8c7207f690966bfa2d593b3293631b8e2a0ab32596e592246070b91cf6670550",
+  "last_byte": "0x492af",
+  "boot": {
+    "bytes": 18912,
+    "segments": 3,
+    "xor": "0x69",
+    "sha256": "d96197b680903440c948b5c819e643e5d98ae43728262c1134552083e7dc89fd"
+  },
+  "app": {
+    "bytes": 234160,
+    "segments": 7,
+    "xor": "0xc2",
+    "sha256": "d4c2068375505affab991ee8d451897857aed845dd607ab050323a74eaf9ea06"
+  },
+  "partitions": {
+    "nvs": [
+      1,
+      2,
+      36864,
+      24576
+    ],
+    "phy_init": [
+      1,
+      1,
+      61440,
+      4096
+    ],
+    "factory": [
+      0,
+      0,
+      65536,
+      1048576
+    ]
+  }
+}

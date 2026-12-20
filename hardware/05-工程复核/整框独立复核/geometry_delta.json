@@ -1,0 +1,568 @@
+{
+  "M12": {
+    "pcb": "80f6d9225658e96906b6d7f967531709c4facb7b57496e5fc75c9279b643a04a",
+    "zip": "530be33274b1b04079ad4c72567beb29259e5032da09ab603f4fda0c16ffebf2",
+    "gerber_sha256": {
+      "M1-B_Cu.gbl": "b80bd4625a04c63a8f8ed143b3d4ad382de07606bcf1ef5f3a4073d8454fdec7",
+      "M1-B_Mask.gbs": "958ccf7074a6f61c2b9bec1ebcd2ad89fc0be70a55ff7762ee6fd2754337cd90",
+      "M1-B_Paste.gbp": "df26cff551379ec30e9c9bdaa803a0fc0ba23f65eaf7fdedf5dadb66ee72598f",
+      "M1-B_Silkscreen.gbo": "b449e4f323de1100b843cf4629908560cf0633c87ebe65ff2529c9d93daca086",
+      "M1-Edge_Cuts.gm1": "8306f8597d8c8b84c6fc8bf2b5ae7e48e994c9e4e080a3f33a5ed62f989ee697",
+      "M1-F_Cu.gtl": "2b22e1ac0f114a593665ab0c73d04cdaa8c13143cb87e7d358db3ec64f87871d",
+      "M1-F_Mask.gts": "d33f3991d787e1315a7dd22bea28b57bb0e4277a9533519fd1a883366e25f549",
+      "M1-F_Paste.gtp": "409a60bda80ea3c23c4dd92e76abe5de462679f8be8f78a39d826cd72f8ebbec",
+      "M1-F_Silkscreen.gto": "7a95efd49a19e58dd9f9e2710491ca580f71d4b5e0ca79fe799a11f07401f8d2",
+      "M1-In1_Cu.g1": "bf7d8bb09e4095e3a1154bb22f9ffcb4836ae0e0d187bf23eaa2263d72248d24",
+      "M1-In2_Cu.g2": "463187988fed6872d081b25ed084032509e85e47548fa179cfa6da4787a3c878",
+      "M1-NPTH.drl": "072c936d8a796f118d8d1e7a7db969870740cd93a0bb671cea51cc2fcb9f8632",
+      "M1-PTH.drl": "9e365224e9efaabb203f80d19649d938f0861f252e0c2429bf72edf79052623e"
+    },
+    "segments": 741,
+    "vias": 115,
+    "physical_nets": 121,
+    "distances": {
+      "F.Cu D_P D_N": {
+        "mm": 0.14698485,
+        "unit_top_left": [
+          [
+            5.076967,
+            20.893033
+          ],
+          [
+            4.973033,
+            20.996967
+          ]
+        ]
+      },
+      "F.Cu D_P MCLK": {
+        "mm": 1.39435065,
+        "unit_top_left": [
+          [
+            11.243033,
+            21.306967
+          ],
+          [
+            12.228988,
+            20.321012
+          ]
+        ]
+      },
+      "F.Cu USB_P USB_N": {
+        "mm": 0.35383612,
+        "unit_top_left": [
+          [
+            1.55,
+            17.5
+          ],
+          [
+            1.31,
+            17.24
+          ]
+        ]
+      },
+      "B.Cu COLD VBUS": {
+        "mm": 0.19209398,
+        "unit_top_left": [
+          [
+            6.3,
+            18.96
+          ],
+          [
+            6.435831,
+            19.095831
+          ]
+        ]
+      },
+      "B.Cu COLD HOT": {
+        "mm": 0.24,
+        "unit_top_left": [
+          [
+            5.06,
+            18.62
+          ],
+          [
+            4.82,
+            18.62
+          ]
+        ]
+      },
+      "F.Cu MCLK SCL": {
+        "mm": 0.23837328,
+        "unit_top_left": [
+          [
+            10.100657,
+            15.762346
+          ],
+          [
+            10.08604,
+            16.000271
+          ]
+        ]
+      },
+      "In1.Cu MCLK SCL": {
+        "mm": 0.38556431,
+        "unit_top_left": [
+          [
+            10.551073,
+            15.842738
+          ],
+          [
+            10.250048,
+            16.083662
+          ]
+        ]
+      },
+      "In2.Cu MCLK SCL": {
+        "mm": 0.12055087,
+        "unit_top_left": [
+          [
+            14.629099,
+            21.469099
+          ],
+          [
+            14.714341,
+            21.554341
+          ]
+        ]
+      },
+      "B.Cu MCLK SCL": {
+        "mm": 0.12865747,
+        "unit_top_left": [
+          [
+            14.310901,
+            21.150901
+          ],
+          [
+            14.219926,
+            21.059926
+          ]
+        ]
+      },
+      "B.Cu HOT NTC": {
+        "mm": 0.17887825,
+        "unit_top_left": [
+          [
+            2.621841,
+            17.348159
+          ],
+          [
+            2.495355,
+            17.474645
+          ]
+        ]
+      },
+      "B.Cu AW_N AC_N": {
+        "mm": 0.105,
+        "unit_top_left": [
+          [
+            15.32,
+            16.7
+          ],
+          [
+            15.425,
+            16.7
+          ]
+        ]
+      }
+    }
+  },
+  "M13": {
+    "pcb": "a79ca7c45cdb80312a83e788a384092269561d61bfc4dbe52b914517bef1db4a",
+    "zip": "09bffa35ecf9c54e83f2d2b8fb674592982ac98d93225d9b8262c3a71b5bcc1f",
+    "gerber_sha256": {
+      "M1-B_Cu.gbl": "1024d8e82984cc08731620636a0df80fc9762257df7020ee91fc0fa5a862e982",
+      "M1-B_Mask.gbs": "8d78383f9fa0eb320e237c7fbf442414a67eafdbf03be32905f8db7f01202100",
+      "M1-B_Paste.gbp": "7c5e7f2b1557a0ffd940b3484572751f20e249e1834d179a23e3bed683538cd8",
+      "M1-B_Silkscreen.gbo": "ab8c4994dde3a43d1822fb023d158780e33d9793c1f6664945756ff862ee27bb",
+      "M1-Edge_Cuts.gm1": "4e94d4a28d1cd9f8ed670c825898d6ce6a1b02b3b0c7e7bb56ba580d4db358b8",
+      "M1-F_Cu.gtl": "af6ca9e8b69a46377a15c6c20a9ff281093bd134b780487741b22b93d815a8b6",
+      "M1-F_Mask.gts": "2e43070860dfa7c0b597672aa6c216a2c36b851613e26082102c68dceebf7404",
+      "M1-F_Paste.gtp": "914350c8720b64d088360320044cb0dbe7e8f1d5cd08704618d1df84af2a8599",
+      "M1-F_Silkscreen.gto": "9de0d2e9f18a27bf5cc3602fe748e1dc517e965e8d1bca5b808ac0ea1b7668f8",
+      "M1-In1_Cu.g1": "3a120fe6f41c63dccafe7442616a7f648c00184b6cd22a4ae818535978e1e9da",
+      "M1-In2_Cu.g2": "2a41cd2462de27df4198a746c0fc12ce0912aa60961eab90b45e5d192f6531ee",
+      "M1-NPTH.drl": "905329a7c44da43cb5fc87c5e94ea6e9aefbe3080d6d2d65620853411d60d0d4",
+      "M1-PTH.drl": "a2937e50e7893dd45ee53ae7d9bb8bea91df28c8d2299472b907a6c05e23cee5"
+    },
+    "segments": 743,
+    "vias": 115,
+    "physical_nets": 121,
+    "distances": {
+      "F.Cu D_P D_N": {
+        "mm": 0.14698485,
+        "unit_top_left": [
+          [
+            5.076967,
+            20.893033
+          ],
+          [
+            4.973033,
+            20.996967
+          ]
+        ]
+      },
+      "F.Cu D_P MCLK": {
+        "mm": 0.53521591,
+        "unit_top_left": [
+          [
+            13.238033,
+            21.526967
+          ],
+          [
+            13.616488,
+            21.148512
+          ]
+        ]
+      },
+      "F.Cu USB_P USB_N": {
+        "mm": 0.35383612,
+        "unit_top_left": [
+          [
+            1.55,
+            17.5
+          ],
+          [
+            1.31,
+            17.24
+          ]
+        ]
+      },
+      "B.Cu COLD VBUS": {
+        "mm": 0.16001281,
+        "unit_top_left": [
+          [
+            6.047755,
+            17.287755
+          ],
+          [
+            6.160901,
+            17.400901
+          ]
+        ]
+      },
+      "B.Cu COLD HOT": {
+        "mm": 0.24,
+        "unit_top_left": [
+          [
+            5.06,
+            18.96
+          ],
+          [
+            4.82,
+            18.96
+          ]
+        ]
+      },
+      "F.Cu MCLK SCL": {
+        "mm": 0.23837328,
+        "unit_top_left": [
+          [
+            10.100657,
+            15.762346
+          ],
+          [
+            10.08604,
+            16.000271
+          ]
+        ]
+      },
+      "In1.Cu MCLK SCL": {
+        "mm": 0.38556431,
+        "unit_top_left": [
+          [
+            10.551073,
+            15.842738
+          ],
+          [
+            10.250048,
+            16.083662
+          ]
+        ]
+      },
+      "In2.Cu MCLK SCL": {
+        "mm": 0.12055087,
+        "unit_top_left": [
+          [
+            14.629099,
+            21.469099
+          ],
+          [
+            14.714341,
+            21.554341
+          ]
+        ]
+      },
+      "B.Cu MCLK SCL": {
+        "mm": 0.12865747,
+        "unit_top_left": [
+          [
+            14.310901,
+            21.150901
+          ],
+          [
+            14.219926,
+            21.059926
+          ]
+        ]
+      },
+      "B.Cu HOT NTC": {
+        "mm": 0.17887825,
+        "unit_top_left": [
+          [
+            2.621841,
+            17.348159
+          ],
+          [
+            2.495355,
+            17.474645
+          ]
+        ]
+      },
+      "B.Cu AW_N AC_N": {
+        "mm": 0.105,
+        "unit_top_left": [
+          [
+            15.32,
+            16.7
+          ],
+          [
+            15.425,
+            16.7
+          ]
+        ]
+      }
+    }
+  },
+  "M13_bare": {
+    "pcb": "a79ca7c45cdb80312a83e788a384092269561d61bfc4dbe52b914517bef1db4a",
+    "zip": null,
+    "gerber_sha256": {
+      "LittlePaw-Mini-M1-B_Cu.gbl": "5f4db9f630a3a47cc22e465867cdd3c2c21b62b1e9419b42dcf2dd4d5e4d6c89",
+      "LittlePaw-Mini-M1-B_Mask.gbs": "04772fdd57421f39ac23f99fcde411ef884236dc09579f908799b79fc89d6d02",
+      "LittlePaw-Mini-M1-B_Paste.gbp": "f7fe77bfdfe3c667da613b2a81a611a5a7760bcb2280f69da219d381e4bebdd5",
+      "LittlePaw-Mini-M1-B_Silkscreen.gbo": "930de6f58486541c3ebee0e7f45add4ac74f3cc4c4eb22822b2b9a94f03d6ea5",
+      "LittlePaw-Mini-M1-Edge_Cuts.gm1": "cb8db61569d98c4f20103e14493efc325e63b51a78748401a11767479d8ef460",
+      "LittlePaw-Mini-M1-F_Cu.gtl": "4f14571f14ff44b2861b37e60a451a18668e989cd116e6312f8cef4a74aff685",
+      "LittlePaw-Mini-M1-F_Mask.gts": "78f3e9520b7ab3eae58475dbbf1fa3a3ab861021d308ce44e64f7046bb4ea2e5",
+      "LittlePaw-Mini-M1-F_Paste.gtp": "18db5cbe1f8dac7969f6d7898df9d714f2331ebc7429b894e40e71a5d97199e0",
+      "LittlePaw-Mini-M1-F_Silkscreen.gto": "f0f491201d024e78745c868d02b63c895c18ea0ab2c8ab94c62051143f9c2f82",
+      "LittlePaw-Mini-M1-In1_Cu.g1": "97746f89ff8ff1bebe8ad50cb73d4513413457b2c19bc3cb752d7e6dd73e1d10",
+      "LittlePaw-Mini-M1-In2_Cu.g2": "c3ecaf33c4640a7552186aa3e28f8615e54887b46d8c01390f08ecf64d0af778",
+      "LittlePaw-Mini-M1-NPTH.drl": "686b7806a4aca6847364194e24432315f2ad56263fe8f61196261d5c2ca4946c",
+      "LittlePaw-Mini-M1-PTH.drl": "aaf9b301b78619a86169ef1906a3703838a06fe14da7e978e397fd412a32b691"
+    },
+    "segments": 743,
+    "vias": 115,
+    "physical_nets": 121,
+    "distances": {
+      "F.Cu D_P D_N": {
+        "mm": 0.14698485,
+        "unit_top_left": [
+          [
+            5.076967,
+            20.893033
+          ],
+          [
+            4.973033,
+            20.996967
+          ]
+        ]
+      },
+      "F.Cu D_P MCLK": {
+        "mm": 0.53521591,
+        "unit_top_left": [
+          [
+            12.918033,
+            21.206967
+          ],
+          [
+            13.296488,
+            20.828512
+          ]
+        ]
+      },
+      "F.Cu USB_P USB_N": {
+        "mm": 0.35383612,
+        "unit_top_left": [
+          [
+            1.55,
+            17.5
+          ],
+          [
+            1.31,
+            17.24
+          ]
+        ]
+      },
+      "B.Cu COLD VBUS": {
+        "mm": 0.16001281,
+        "unit_top_left": [
+          [
+            6.047755,
+            17.287755
+          ],
+          [
+            6.160901,
+            17.400901
+          ]
+        ]
+      },
+      "B.Cu COLD HOT": {
+        "mm": 0.24,
+        "unit_top_left": [
+          [
+            5.06,
+            18.62
+          ],
+          [
+            4.82,
+            18.62
+          ]
+        ]
+      },
+      "F.Cu MCLK SCL": {
+        "mm": 0.23837328,
+        "unit_top_left": [
+          [
+            10.101933,
+            15.762425
+          ],
+          [
+            10.087316,
+            16.000349
+          ]
+        ]
+      },
+      "In1.Cu MCLK SCL": {
+        "mm": 0.38556431,
+        "unit_top_left": [
+          [
+            10.551073,
+            15.842738
+          ],
+          [
+            10.250048,
+            16.083662
+          ]
+        ]
+      },
+      "In2.Cu MCLK SCL": {
+        "mm": 0.12055087,
+        "unit_top_left": [
+          [
+            14.629099,
+            21.469099
+          ],
+          [
+            14.714341,
+            21.554341
+          ]
+        ]
+      },
+      "B.Cu MCLK SCL": {
+        "mm": 0.12865747,
+        "unit_top_left": [
+          [
+            14.310901,
+            21.150901
+          ],
+          [
+            14.219926,
+            21.059926
+          ]
+        ]
+      },
+      "B.Cu HOT NTC": {
+        "mm": 0.17887825,
+        "unit_top_left": [
+          [
+            2.621841,
+            17.348159
+          ],
+          [
+            2.495355,
+            17.474645
+          ]
+        ]
+      },
+      "B.Cu AW_N AC_N": {
+        "mm": 0.105,
+        "unit_top_left": [
+          [
+            15.32,
+            16.7
+          ],
+          [
+            15.425,
+            16.7
+          ]
+        ]
+      }
+    }
+  },
+  "changed_track_nets": [
+    "COLD",
+    "D_P",
+    "USB_P",
+    "VBUS"
+  ],
+  "removed_segments": 22,
+  "new_segments": 24,
+  "changed_copper": {
+    "F.Cu GND": {
+      "xor_mm2": 2.62600068
+    },
+    "F.Cu D_P": {
+      "xor_mm2": 1.00231979
+    },
+    "F.Cu USB_P": {
+      "xor_mm2": 0.02737073
+    },
+    "F.Cu VBUS": {
+      "xor_mm2": 0.25522878
+    },
+    "In1.Cu VBUS": {
+      "xor_mm2": 0.25522878
+    },
+    "In1.Cu GND": {
+      "xor_mm2": 0.86527718
+    },
+    "In2.Cu VBUS": {
+      "xor_mm2": 0.67878999
+    },
+    "In2.Cu GND": {
+      "xor_mm2": 1.67680588
+    },
+    "B.Cu VBUS": {
+      "xor_mm2": 1.52413367
+    },
+    "B.Cu GND": {
+      "xor_mm2": 4.18284622
+    },
+    "B.Cu COLD": {
+      "xor_mm2": 0.57343269
+    }
+  },
+  "changed_silk_mask_stencil": {},
+  "bare_to_panel_changed_copper": {},
+  "bare_to_panel_changed_silk_mask_stencil": {},
+  "removed_vias_top_left_mm": [
+    [
+      "VBUS",
+      2.825,
+      18.4
+    ]
+  ],
+  "added_vias_top_left_mm": [
+    [
+      "VBUS",
+      6.32,
+      17.56
+    ]
+  ],
+  "panel_outline_xor_mm2": 0.0,
+  "footprints_equal": true,
+  "BOM.csv_sha256": "fc101d7238156cfa7cbcdb7df3b66ad407d13ae17fda491fd60b62dc4784045f",
+  "CPL.csv_sha256": "8616fc9a7a53457900a42504f746e3d57fae956f1cb8e07aa8e38b012faef1d8",
+  "status": "CHECKED"
+}

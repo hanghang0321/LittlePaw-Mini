@@ -1,0 +1,77 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-19T20:05:11",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611",
+            "violations": []
+        },
+        {
+            "path": "/01 USB and charge/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611/e99eb6c9-ed25-501e-822f-547e7afe0467",
+            "violations": []
+        },
+        {
+            "path": "/02 Battery protection/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611/ec9bd801-7556-5573-9047-50e94c9b5223",
+            "violations": []
+        },
+        {
+            "path": "/03 Power rails/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611/2ff9c609-e837-5459-9c4e-502e10fdfd82",
+            "violations": []
+        },
+        {
+            "path": "/04 Controller/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd",
+            "violations": []
+        },
+        {
+            "path": "/05 Playback/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611/42bb9bd5-8b34-5a4f-82c2-b7b3084601ce",
+            "violations": []
+        },
+        {
+            "path": "/06 Capture/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611/d20c0bf2-c526-5a20-8642-ed7e57236db2",
+            "violations": []
+        },
+        {
+            "path": "/07 Microphones/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611/e2c6b5f3-1e84-56a8-8f18-0dc7d439d755",
+            "violations": []
+        },
+        {
+            "path": "/08 AEC reference/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611/71e65759-4bff-5cd6-973b-3240a0e02df7",
+            "violations": []
+        }
+    ],
+    "source": "LittlePaw-Mini-M1.kicad_sch"
+}

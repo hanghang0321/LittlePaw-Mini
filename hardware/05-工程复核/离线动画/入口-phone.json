@@ -1,0 +1,20 @@
+{
+  "sha256": "f1d99dcce7cce5a1dfef0e5ae42518ddcd83a4593e1b6f4d1fb95faed8ad0f67",
+  "browser": "Edge",
+  "version": "159.0.4402.55",
+  "width_checks": {
+    "320": 0,
+    "360": 0,
+    "390": 0,
+    "428": 0,
+    "570": 0,
+    "690": 0
+  },
+  "models": 2,
+  "poses": 3,
+  "grouped_placements": 131,
+  "sku": 47,
+  "local_input_checks": 8,
+  "errors": [],
+  "external": []
+}

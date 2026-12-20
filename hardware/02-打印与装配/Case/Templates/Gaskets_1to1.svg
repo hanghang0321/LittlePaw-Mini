@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+<title>小爪 Mini M1 / M12 — 1:1 外购垫片裁切尺寸</title>
+<rect x="0" y="0" width="210" height="297" fill="white"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#163A38">
+<text x="16" y="21" font-size="8" fill="#173C39" font-weight="700">小爪 Mini M1</text>
+<text x="143" y="20" font-size="4.5" fill="#173C39" font-weight="700">M12   /   1 ∶ 1   /   mm</text>
+<text x="16" y="32" font-size="5.2" fill="#173C39" font-weight="700">密封垫与固定贴裁切图</text>
+<text x="16" y="42" font-size="3.6" fill="#173C39" font-weight="400">用 A4 纸、100% 实际大小打印。关闭缩放与适合页面。实测两把 50 mm 标尺后再裁切。</text>
+<text x="16" y="51" font-size="3.35" fill="#536561" font-weight="400">细黑线表示刀路中心。每种厚度单独裁切。此图不含刀缝补偿，也不含安装背纸。</text>
+<text x="62" y="62" font-size="4.8" fill="#173C39" font-weight="700">A   扬声器胶框    × 1</text>
+<text x="62" y="70" font-size="3.5" fill="#173C39" font-weight="400">20.20 × 15.60，外角 R0.90。安装后厚 1.00。</text>
+<text x="62" y="76" font-size="3.5" fill="#173C39" font-weight="400">内孔 17.40 × 12.80，内角 R0.50。</text>
+<text x="62" y="82" font-size="3.5" fill="#173C39" font-weight="400">闭孔绝缘双面胶。沿音腔周圈贴合，振膜全部留空。</text>
+<text x="62" y="98" font-size="4.8" fill="#173C39" font-weight="700">B   拾音器软垫    × 2</text>
+<text x="62" y="106" font-size="3.5" fill="#173C39" font-weight="400">3.50 × 4.30，外角 R0.26。名义压后厚 0.94。</text>
+<text x="62" y="112" font-size="3.5" fill="#173C39" font-weight="400">孔径 1.20，中心向图上方偏 0.45，朝天线。</text>
+<text x="62" y="118" font-size="3.5" fill="#173C39" font-weight="400">用低压力闭孔泡棉。孔心与麦克风实际声孔对齐。</text>
+<text x="62" y="138" font-size="4.8" fill="#173C39" font-weight="700">C   电池固定贴    × 2</text>
+<text x="62" y="146" font-size="3.5" fill="#173C39" font-weight="400">每条 6.00 × 28.00，外角 R0.40，厚 0.42。</text>
+<text x="62" y="152" font-size="3.5" fill="#173C39" font-weight="400">仅电池版使用。固定贴位于托底与成品外膜之间。</text>
+<text x="62" y="158" font-size="3.5" fill="#173C39" font-weight="400">按电池供方要求选可移除绝缘胶，禁止重叠。</text>
+<text x="16" y="187" font-size="4.8" fill="#173C39" font-weight="700">实尺寸检查</text>
+<text x="16" y="198" font-size="3.5" fill="#173C39" font-weight="400">下方横、竖标尺的两个端点之间均为 50.00 mm。</text>
+<text x="16" y="206" font-size="3.5" fill="#173C39" font-weight="400">DXF 只含轮廓。导入时选择 mm，每种材料只使用相应图层。</text>
+<text x="16" y="214" font-size="3.5" fill="#173C39" font-weight="400">装配前先在绝缘样块上试贴，不用电池或电路板作裁切垫板。</text>
+<text x="16" y="239" font-size="4.0" fill="#173C39" font-weight="400">50 mm</text>
+<text x="146" y="239" font-size="4.0" fill="#173C39" font-weight="400">50 mm</text>
+<text x="16" y="279" font-size="3.5" fill="#536561" font-weight="400">LittlePaw  /  Mini M1   •   SPK    MIC    PACK</text>
+</g>
+<g stroke="#244A43" stroke-width=".16" fill="none">
+<path d="M16 230h50 M16 228v4 M66 228v4 M138 222v50 M136 222h4 M136 272h4"/>
+</g>
+<g fill="none" stroke="black" stroke-width=".08">
+<rect x="25.9" y="61.2" width="20.2" height="15.6" rx="0.9"/>
+<rect x="27.3" y="62.6" width="17.4" height="12.8" rx="0.5"/>
+<rect x="29.25" y="105.85" width="3.5" height="4.3" rx="0.26"/>
+<circle cx="31" cy="107.55" r="0.6"/>
+<rect x="39.25" y="105.85" width="3.5" height="4.3" rx="0.26"/>
+<circle cx="41" cy="107.55" r="0.6"/>
+<rect x="26.0" y="137.0" width="6.0" height="28.0" rx="0.4"/>
+<rect x="40.0" y="137.0" width="6.0" height="28.0" rx="0.4"/>
+</g>
+</svg>

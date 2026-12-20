@@ -1,0 +1,7550 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "76375b7d-9d99-52d4-94be-64d8233996e1")
+	(paper "A3")
+	(title_block
+		(title "LittlePaw Mini  /  Controller")
+		(rev "M1")
+		(company "LITTLEPAW   /   ESP32-S3   /   4L")
+		(comment 1 "USB-C    /    1S Li-ion    /    16 kHz audio    /    Sheet 04")
+	)
+	(lib_symbols
+		(symbol "Mini:M1_C22"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 3.7084 1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+						(bold yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "47u"
+				(at 3.7084 -1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Mini:M1_C22"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C140782"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "GRM188R60J476ME15D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C140782"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M1_C22_0_1"
+				(polyline
+					(pts
+						(xy 0 0.8636) (xy 0 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.8636) (xy 0 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.413 0.8636) (xy -2.413 0.8636)
+					)
+					(stroke
+						(width 0.38)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.413 -0.8636) (xy -2.413 -0.8636)
+					)
+					(stroke
+						(width 0.38)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "M1_C22_1_1"
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 7.62 270)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mini:M1_C23"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 3.7084 1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+						(bold yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "100nF"
+				(at 3.7084 -1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Mini:M1_C23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C18164586"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "TCC0201X7R104K160ZT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C18164586"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0201"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M1_C23_0_1"
+				(polyline
+					(pts
+						(xy 0 0.8636) (xy 0 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.8636) (xy 0 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.413 0.8636) (xy -2.413 0.8636)
+					)
+					(stroke
+						(width 0.38)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.413 -0.8636) (xy -2.413 -0.8636)
+					)
+					(stroke
+						(width 0.38)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "M1_C23_1_1"
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 7.62 270)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mini:M1_C25"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 3.7084 1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+						(bold yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "1uF"
+				(at 3.7084 -1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Mini:M1_C25"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C5209398"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CL03A105KP3NSNC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C5209398"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0201"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M1_C25_0_1"
+				(polyline
+					(pts
+						(xy 0 0.8636) (xy 0 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.8636) (xy 0 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.413 0.8636) (xy -2.413 0.8636)
+					)
+					(stroke
+						(width 0.38)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.413 -0.8636) (xy -2.413 -0.8636)
+					)
+					(stroke
+						(width 0.38)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "M1_C25_1_1"
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 7.62 270)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mini:M1_Key4"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Key"
+				(at 3.7084 1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+						(bold yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "BOOT / TEST"
+				(at 3.7084 -1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Mini:M1_Key4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C49234136"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "HX-2x4x3.5CA-1.6N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C49234136"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "SMD-Side-4.7x1.9"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M1_Key4_0_1"
+				(polyline
+					(pts
+						(xy 0 3.5052) (xy 0 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 3.048)
+					(radius 0.4572)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -3.048)
+					(radius 0.4572)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.5052) (xy 0 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.397 3.048) (xy 1.397 -3.048)
+					)
+					(stroke
+						(width 0.35)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.397 0) (xy 2.794 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "M1_Key4_1_1"
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 7.62 270)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mini:M1_Key5"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Key"
+				(at 3.7084 1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+						(bold yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "RESET"
+				(at 3.7084 -1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Mini:M1_Key5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C49234136"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "HX-2x4x3.5CA-1.6N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C49234136"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "SMD-Side-4.7x1.9"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M1_Key5_0_1"
+				(polyline
+					(pts
+						(xy 0 3.5052) (xy 0 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 3.048)
+					(radius 0.4572)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -3.048)
+					(radius 0.4572)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.5052) (xy 0 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.397 3.048) (xy 1.397 -3.048)
+					)
+					(stroke
+						(width 0.35)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.397 0) (xy 2.794 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "M1_Key5_1_1"
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 7.62 270)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mini:M1_LED1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "LED"
+				(at 0 -3.683 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+						(bold yes)
+					)
+				)
+			)
+			(property "Value" "GREEN 525nm"
+				(at 0 -6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Mini:M1_LED1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C375447"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "E6C0603VGAC1UDA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C375447"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "LED0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M1_LED1_0_1"
+				(polyline
+					(pts
+						(xy -3.81 0) (xy -2.2098 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.2098 2.1336) (xy 2.2098 0) (xy -2.2098 -2.1336) (xy -2.2098 2.1336)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.397 2.54) (xy 0.3048 4.2418)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5842 4.1148) (xy 0.3048 4.2418) (xy 0.1778 3.3528)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 2.54) (xy 2.3368 4.2418)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.4478 4.1148) (xy 2.3368 4.2418) (xy 2.2098 3.3528)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.2098 2.2352) (xy 2.2098 -2.2352)
+					)
+					(stroke
+						(width 0.33)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.2098 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "M1_LED1_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "K"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mini:M1_R21"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+						(bold yes)
+					)
+				)
+			)
+			(property "Value" "499R"
+				(at 0 3.683 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Mini:M1_R21"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C138137"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RC0201FR-07499RL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C138137"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0201"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M1_R21_0_1"
+				(rectangle
+					(start -3.81 1.2954)
+					(end 3.81 -1.2954)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "M1_R21_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mini:M1_R22"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+						(bold yes)
+					)
+				)
+			)
+			(property "Value" "22R"
+				(at 0 3.683 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Mini:M1_R22"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C155743"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RC0201FR-0722RL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C155743"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0201"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M1_R22_0_1"
+				(rectangle
+					(start -3.81 1.2954)
+					(end 3.81 -1.2954)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "M1_R22_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mini:M1_R23"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+						(bold yes)
+					)
+				)
+			)
+			(property "Value" "2.2k"
+				(at 0 3.683 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Mini:M1_R23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C320759"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RC-01W2201FT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C320759"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0201"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M1_R23_0_1"
+				(rectangle
+					(start -3.81 1.2954)
+					(end 3.81 -1.2954)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "M1_R23_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mini:M1_R34"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 3.7084 1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+						(bold yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "10K"
+				(at 3.7084 -1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Mini:M1_R34"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C106225"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RC0201FR-0710KL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C106225"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0201"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M1_R34_0_1"
+				(rectangle
+					(start 1.2954 3.81)
+					(end -1.2954 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "M1_R34_1_1"
+				(pin passive line
+					(at 0 7.62 270)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mini:M1_R35"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+						(bold yes)
+					)
+				)
+			)
+			(property "Value" "22R"
+				(at 0 3.683 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Mini:M1_R35"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C155743"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RC0201FR-0722RL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C155743"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0201"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M1_R35_0_1"
+				(rectangle
+					(start -3.81 1.2954)
+					(end 3.81 -1.2954)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "M1_R35_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mini:M1_R61"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+						(bold yes)
+					)
+				)
+			)
+			(property "Value" "2.2k"
+				(at 0 3.683 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Mini:M1_R61"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C320759"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RC-01W2201FT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C320759"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0201"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M1_R61_0_1"
+				(rectangle
+					(start -3.81 1.2954)
+					(end 3.81 -1.2954)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "M1_R61_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mini:M1_R7"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 3.7084 1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+						(bold yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "10K"
+				(at 3.7084 -1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Mini:M1_R7"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C106225"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RC0201FR-0710KL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C106225"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0201"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M1_R7_0_1"
+				(rectangle
+					(start 1.2954 3.81)
+					(end -1.2954 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "M1_R7_1_1"
+				(pin passive line
+					(at 0 7.62 270)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mini:M1_R76"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 3.7084 1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+						(bold yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "10K"
+				(at 3.7084 -1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Mini:M1_R76"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C106225"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RC0201FR-0710KL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C106225"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0201"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M1_R76_0_1"
+				(rectangle
+					(start 1.2954 3.81)
+					(end -1.2954 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "M1_R76_1_1"
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 7.62 270)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mini:M1_R86"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 3.7084 1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+						(bold yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "10K"
+				(at 3.7084 -1.7272 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Mini:M1_R86"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/partdetail/C106225"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RC0201FR-0710KL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C106225"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0201"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M1_R86_0_1"
+				(rectangle
+					(start 1.2954 3.81)
+					(end -1.2954 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "M1_R86_1_1"
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 7.62 270)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mini:M1_U4"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 85.725 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.4 1.4)
+						(bold yes)
+					)
+				)
+			)
+			(property "Value" "ESP32-S3-WROOM-1-N16R8"
+				(at 0 82.6008 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Mini:M1_U4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "ESP32-S3-WROOM-1-N16R8"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C2913202"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "ESP32-S3-WROOM-1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "M1_U4_0_1"
+				(rectangle
+					(start -22.86 80.137)
+					(end 22.86 -75.057)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "M1_U4_1_1"
+				(pin power_in line
+					(at -27.94 -55.88 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -27.94 76.2 0)
+					(length 5.08)
+					(name "3V3"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 68.58 0)
+					(length 5.08)
+					(name "EN"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -27.94 -17.78 0)
+					(length 5.08)
+					(name "IO4"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 0 0)
+					(length 5.08)
+					(name "IO5"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 -7.62 0)
+					(length 5.08)
+					(name "IO6"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 35.56 180)
+					(length 5.08)
+					(name "IO7"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 27.94 53.34 180)
+					(length 5.08)
+					(name "IO15"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 27.94 45.72 180)
+					(length 5.08)
+					(name "IO16"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 30.48 180)
+					(length 5.08)
+					(name "IO17"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 25.4 180)
+					(length 5.08)
+					(name "IO18"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 20.32 180)
+					(length 5.08)
+					(name "IO8"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -27.94 35.56 0)
+					(length 5.08)
+					(name "IO19"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -27.94 27.94 0)
+					(length 5.08)
+					(name "IO20"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 15.24 180)
+					(length 5.08)
+					(name "IO3"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 45.72 0)
+					(length 5.08)
+					(name "IO46"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 10.16 180)
+					(length 5.08)
+					(name "IO9"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at -27.94 -35.56 0)
+					(length 5.08)
+					(name "IO10"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -27.94 -43.18 0)
+					(length 5.08)
+					(name "IO11"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 27.94 76.2 180)
+					(length 5.08)
+					(name "IO12"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 27.94 68.58 180)
+					(length 5.08)
+					(name "IO13"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 27.94 60.96 180)
+					(length 5.08)
+					(name "IO14"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 5.08 180)
+					(length 5.08)
+					(name "IO21"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 0 180)
+					(length 5.08)
+					(name "IO47"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 -5.08 180)
+					(length 5.08)
+					(name "IO48"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -27.94 53.34 0)
+					(length 5.08)
+					(name "IO45"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 60.96 0)
+					(length 5.08)
+					(name "IO0"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 -15.24 180)
+					(length 5.08)
+					(name "IO35"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 -20.32 180)
+					(length 5.08)
+					(name "IO36"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 -25.4 180)
+					(length 5.08)
+					(name "IO37"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -27.94 -25.4 0)
+					(length 5.08)
+					(name "IO38"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 -35.56 180)
+					(length 5.08)
+					(name "IO39"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 -40.64 180)
+					(length 5.08)
+					(name "IO40"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 -45.72 180)
+					(length 5.08)
+					(name "IO41"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 27.94 -50.8 180)
+					(length 5.08)
+					(name "IO42"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 27.94 -63.5 180)
+					(length 5.08)
+					(name "RXD0"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 27.94 -71.12 180)
+					(length 5.08)
+					(name "TXD0"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 10.16 0)
+					(length 5.08)
+					(name "IO2"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -27.94 17.78 0)
+					(length 5.08)
+					(name "IO1"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -27.94 -63.5 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -27.94 -71.12 0)
+					(length 5.08)
+					(name "EPAD"
+						(effects
+							(font
+								(size 1.21 1.21)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 208.28 40.64)
+		(end 401.32 119.38)
+		(stroke
+			(width 0.22)
+			(type default)
+			(color 158 193 194 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "274563b9-5dd1-5d3d-99ba-ad39dc2efbc4")
+	)
+	(rectangle
+		(start 17.78 40.64)
+		(end 203.2 236.22)
+		(stroke
+			(width 0.22)
+			(type default)
+			(color 158 193 194 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "55295070-8542-5f72-a8d9-08f2eb53b990")
+	)
+	(rectangle
+		(start 208.28 124.46)
+		(end 401.32 177.8)
+		(stroke
+			(width 0.22)
+			(type default)
+			(color 158 193 194 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a8d5deff-4c5e-5c7e-b2e7-0ded88672dd5")
+	)
+	(rectangle
+		(start 208.28 182.88)
+		(end 401.32 236.22)
+		(stroke
+			(width 0.22)
+			(type default)
+			(color 158 193 194 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e16405b0-ecbe-5d4b-a9e5-9a809a56c4db")
+	)
+	(text "A    ESP32-S3 模组"
+		(exclude_from_sim no)
+		(at 23.368 47.752 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.75 1.75)
+				(bold yes)
+				(color 12 113 123 1)
+			)
+			(justify left)
+		)
+		(uuid "035d65e4-ea3b-51ae-9692-3d10251d859f")
+	)
+	(text "主控模组与用户接口"
+		(exclude_from_sim no)
+		(at 35.56 21.209 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 3.05 3.05)
+				(bold yes)
+				(color 26 55 72 1)
+			)
+			(justify left)
+		)
+		(uuid "094b4eaf-7d14-56ab-aecf-1b9c1ef9dca8")
+	)
+	(text "IO38"
+		(exclude_from_sim no)
+		(at 395.732 131.572 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.41 1.41)
+				(color 70 90 106 1)
+			)
+			(justify right)
+		)
+		(uuid "0de7d91c-552b-52ff-a26a-30512f027c6f")
+	)
+	(text "PSRAM"
+		(exclude_from_sim no)
+		(at 156.21 164.592 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.49 1.49)
+				(bold yes)
+				(color 142 78 21 1)
+			)
+			(justify left)
+		)
+		(uuid "120d1c5d-c721-5ca6-8a44-fdded077b375")
+	)
+	(text "16 MB  /  8 MB"
+		(exclude_from_sim no)
+		(at 197.612 47.752 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.41 1.41)
+				(color 70 90 106 1)
+			)
+			(justify right)
+		)
+		(uuid "186ad045-149d-5441-8b23-819440beb89a")
+	)
+	(text "正常启动和唤醒时松开 Key4。按住 Key4 点按 Key5 可进入 ROM 下载模式。"
+		(exclude_from_sim no)
+		(at 20.32 246.38 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.51 1.51)
+				(bold yes)
+				(color 142 78 21 1)
+			)
+			(justify left)
+		)
+		(uuid "2448c7f1-be45-5eec-9a80-18427feeadef")
+	)
+	(text "CONTROLLER    /    M1"
+		(exclude_from_sim no)
+		(at 400.812 21.336 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.93 1.93)
+				(bold yes)
+				(color 12 113 123 1)
+			)
+			(justify right)
+		)
+		(uuid "55d0a905-2cb5-579c-a420-30f2b96c661f")
+	)
+	(text "IO12 输出 4.096 MHz 主时钟，IO13 输出 1.024 MHz 位时钟，IO14 输出 16 kHz 帧同步。"
+		(exclude_from_sim no)
+		(at 20.32 262.128 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.51 1.51)
+				(color 70 90 106 1)
+			)
+			(justify left)
+		)
+		(uuid "5d7757cd-9645-5243-a45c-d30c563a8dc8")
+	)
+	(text "D    总线与绿色指示灯"
+		(exclude_from_sim no)
+		(at 213.868 189.992 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.75 1.75)
+				(bold yes)
+				(color 12 113 123 1)
+			)
+			(justify left)
+		)
+		(uuid "62033823-62e8-52f1-ae47-e36a7a9dcb7a")
+	)
+	(text "I²C   /   I²S   /   LED"
+		(exclude_from_sim no)
+		(at 395.732 189.992 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.41 1.41)
+				(color 70 90 106 1)
+			)
+			(justify right)
+		)
+		(uuid "626750e5-0a7a-595d-905d-4b561cd31475")
+	)
+	(text "GPIO4 控制功放，IO5、IO6 读取充电状态。GPIO38 高电平点亮单颗绿灯。"
+		(exclude_from_sim no)
+		(at 20.32 254.254 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.51 1.51)
+				(color 70 90 106 1)
+			)
+			(justify left)
+		)
+		(uuid "63d0c7f4-f5f8-5b5c-bc60-78d7a1c766da")
+	)
+	(text "B    复位与下载    /    EN & BOOT"
+		(exclude_from_sim no)
+		(at 213.868 47.752 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.75 1.75)
+				(bold yes)
+				(color 12 113 123 1)
+			)
+			(justify left)
+		)
+		(uuid "6954c306-dbd8-5716-a11e-aa4edd74b81b")
+	)
+	(text "04"
+		(exclude_from_sim no)
+		(at 19.304 21.336 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 3.5 3.5)
+				(bold yes)
+				(color 12 113 123 1)
+			)
+			(justify left)
+		)
+		(uuid "8a22fa5d-e34b-5c19-bf75-4faae588cf13")
+	)
+	(text "保留 35 / 36 / 37"
+		(exclude_from_sim no)
+		(at 156.21 172.212 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.36 1.36)
+				(color 70 90 106 1)
+			)
+			(justify left)
+		)
+		(uuid "c2690267-5b98-53af-b4d0-24fac5a1e209")
+	)
+	(text "Active low"
+		(exclude_from_sim no)
+		(at 395.732 47.752 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.41 1.41)
+				(color 70 90 106 1)
+			)
+			(justify right)
+		)
+		(uuid "e96266ca-ded9-5094-a30b-10121709b22c")
+	)
+	(text "C    电源去耦与启动配置"
+		(exclude_from_sim no)
+		(at 213.868 131.572 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.75 1.75)
+				(bold yes)
+				(color 12 113 123 1)
+			)
+			(justify left)
+		)
+		(uuid "eef6f31c-cac3-5082-8a11-e215380b2a2a")
+	)
+	(text "主控从 USB Serial/JTAG 下载。GPIO35 至 GPIO37 留给模组内部八线 PSRAM。"
+		(exclude_from_sim no)
+		(at 19.812 30.988 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.55 1.55)
+				(color 70 90 106 1)
+			)
+			(justify left)
+		)
+		(uuid "fead8023-04b3-5d37-9525-b6831d3ff106")
+	)
+	(junction
+		(at 360.68 213.36)
+		(diameter 0.8128)
+		(color 0 0 0 0)
+		(uuid "3b83d932-a800-5199-b394-c98c0b6895a1")
+	)
+	(junction
+		(at 363.22 165.1)
+		(diameter 0.8128)
+		(color 0 0 0 0)
+		(uuid "3e4fa522-8415-5a50-9c41-ddbe1f593ba6")
+	)
+	(junction
+		(at 238.76 109.22)
+		(diameter 0.8128)
+		(color 0 0 0 0)
+		(uuid "65ee3c25-c210-534b-bcb4-2debbf2c2578")
+	)
+	(junction
+		(at 73.66 212.09)
+		(diameter 0.8128)
+		(color 0 0 0 0)
+		(uuid "6ffbe6d5-369b-5763-9a76-d8dd9ecb14aa")
+	)
+	(junction
+		(at 238.76 139.7)
+		(diameter 0.8128)
+		(color 0 0 0 0)
+		(uuid "752e0b48-2dc4-5ed1-9645-9d90e3a2d954")
+	)
+	(junction
+		(at 337.82 81.28)
+		(diameter 0.8128)
+		(color 0 0 0 0)
+		(uuid "9f1f5eeb-4db4-59ea-9a26-f570638d5697")
+	)
+	(junction
+		(at 274.32 81.28)
+		(diameter 0.8128)
+		(color 0 0 0 0)
+		(uuid "b892143a-4790-5b4e-b95c-6cd54ef96202")
+	)
+	(junction
+		(at 73.66 208.28)
+		(diameter 0.8128)
+		(color 0 0 0 0)
+		(uuid "c2747555-0497-5a64-996f-fe162c7c798d")
+	)
+	(junction
+		(at 238.76 165.1)
+		(diameter 0.8128)
+		(color 0 0 0 0)
+		(uuid "f6365137-057c-5ee5-97f7-5080544d6e6b")
+	)
+	(junction
+		(at 238.76 81.28)
+		(diameter 0.8128)
+		(color 0 0 0 0)
+		(uuid "fc08f943-e116-51c2-8e7a-efc29b44de39")
+	)
+	(no_connect
+		(at 139.7 124.46)
+		(uuid "033a206c-7cff-58e2-84d3-1eed024d87bb")
+	)
+	(no_connect
+		(at 139.7 160.02)
+		(uuid "087be5f0-e751-5b14-9192-95ed43fbf136")
+	)
+	(no_connect
+		(at 139.7 134.62)
+		(uuid "1ba19232-afb3-5de4-b35d-bfba57e7d5b7")
+	)
+	(no_connect
+		(at 139.7 114.3)
+		(uuid "1efcf11e-61b4-5e36-9ab8-c5a9b261c437")
+	)
+	(no_connect
+		(at 139.7 215.9)
+		(uuid "30a8d7bc-7e60-5d31-b4da-73e73c740347")
+	)
+	(no_connect
+		(at 139.7 185.42)
+		(uuid "3253daa2-8416-5f8b-853e-8f52f80b13b9")
+	)
+	(no_connect
+		(at 139.7 109.22)
+		(uuid "408d00c4-7bf7-511b-9dca-eaa9c8614166")
+	)
+	(no_connect
+		(at 139.7 139.7)
+		(uuid "4965a9d2-1b78-595f-b244-d5dec0416449")
+	)
+	(no_connect
+		(at 139.7 129.54)
+		(uuid "61a0a1c1-0458-5ef8-ac30-9c3279af9477")
+	)
+	(no_connect
+		(at 139.7 165.1)
+		(uuid "6f46cdab-c340-54cb-bb86-d5bc06e7098c")
+	)
+	(no_connect
+		(at 139.7 119.38)
+		(uuid "79c7de53-8154-5def-95bd-84a8de6bce6f")
+	)
+	(no_connect
+		(at 139.7 144.78)
+		(uuid "7bd9baa0-fbe2-5767-8f16-75274162a167")
+	)
+	(no_connect
+		(at 139.7 170.18)
+		(uuid "7dcaeb1a-96bf-59bb-81d7-a9c7115532d7")
+	)
+	(no_connect
+		(at 139.7 149.86)
+		(uuid "87f0eb31-421e-539c-aae7-34c1466011d8")
+	)
+	(no_connect
+		(at 139.7 208.28)
+		(uuid "9eba9197-b34c-5e04-bb3a-ad5d278bf2a6")
+	)
+	(no_connect
+		(at 139.7 195.58)
+		(uuid "a4b6e957-15a0-58a2-8d4e-78085afe114f")
+	)
+	(no_connect
+		(at 139.7 180.34)
+		(uuid "b54586a4-ac22-580d-bdfc-f597ee5eb11c")
+	)
+	(no_connect
+		(at 139.7 190.5)
+		(uuid "e3cb2ef1-471e-5378-a9f4-f47c929f5188")
+	)
+	(wire
+		(pts
+			(xy 274.32 104.14) (xy 274.32 109.22)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "060074a7-6d69-5aa6-b9ea-a838fa7784b6")
+	)
+	(wire
+		(pts
+			(xy 73.66 83.82) (xy 83.82 83.82)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "0bb64050-749b-5f79-a20b-e21bdf0e75d6")
+	)
+	(wire
+		(pts
+			(xy 73.66 170.18) (xy 83.82 170.18)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "0e71382e-ebe0-52f5-b5ae-1cfca4aaab67")
+	)
+	(wire
+		(pts
+			(xy 363.22 139.7) (xy 368.3 139.7)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "0f662a03-226b-534b-9ec4-07b5d198b993")
+	)
+	(wire
+		(pts
+			(xy 231.14 55.88) (xy 238.76 55.88)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "109d6c22-c914-5c3b-baa2-b0519b441f1d")
+	)
+	(wire
+		(pts
+			(xy 66.04 212.09) (xy 73.66 212.09)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "123e5fda-379e-50c0-8a62-1e7fef2a35ea")
+	)
+	(wire
+		(pts
+			(xy 73.66 109.22) (xy 83.82 109.22)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "16944b8a-3aa8-567f-990c-a3965defc32f")
+	)
+	(wire
+		(pts
+			(xy 73.66 116.84) (xy 83.82 116.84)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "17d1b093-db99-5b21-ae6d-42b0d2133afd")
+	)
+	(wire
+		(pts
+			(xy 73.66 76.2) (xy 83.82 76.2)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "1bdb6929-83c7-5267-a8ce-974c9eb9b82f")
+	)
+	(wire
+		(pts
+			(xy 73.66 134.62) (xy 83.82 134.62)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "1f6c8822-1471-5c93-b63a-3f4025b86abc")
+	)
+	(wire
+		(pts
+			(xy 73.66 99.06) (xy 83.82 99.06)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "233c3747-fe45-5398-b204-76af13746ce4")
+	)
+	(wire
+		(pts
+			(xy 73.66 91.44) (xy 83.82 91.44)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "24c7059a-5f27-51e0-acdc-325346bdbf45")
+	)
+	(wire
+		(pts
+			(xy 238.76 81.28) (xy 238.76 88.9)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "25389f90-68a5-562b-bfec-4aabc41f5d7f")
+	)
+	(wire
+		(pts
+			(xy 307.34 223.52) (xy 312.42 223.52)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "28a038be-fd14-5f50-b1d1-7ea342298b20")
+	)
+	(wire
+		(pts
+			(xy 327.66 223.52) (xy 332.74 223.52)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "2b45848f-fe68-5f9a-90ec-321f922e5218")
+	)
+	(wire
+		(pts
+			(xy 264.16 139.7) (xy 264.16 144.78)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "2b99b8f8-0746-5704-8e04-090a2c10c2c9")
+	)
+	(wire
+		(pts
+			(xy 274.32 81.28) (xy 281.94 81.28)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "2d17e139-00e6-5518-9508-421d944a56e4")
+	)
+	(wire
+		(pts
+			(xy 73.66 208.28) (xy 83.82 208.28)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "2d42f2af-a00d-560a-9ac0-213e9178abf1")
+	)
+	(wire
+		(pts
+			(xy 73.66 162.56) (xy 83.82 162.56)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "3174c87a-b9f9-5e2e-8021-6aea5670d45a")
+	)
+	(wire
+		(pts
+			(xy 261.62 203.2) (xy 269.24 203.2)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "31f62bfe-ed36-5c92-8a85-9fd82dc7ce52")
+	)
+	(wire
+		(pts
+			(xy 307.34 203.2) (xy 312.42 203.2)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "3bc77578-f605-5a4e-8693-3c91018a3e54")
+	)
+	(wire
+		(pts
+			(xy 231.14 109.22) (xy 238.76 109.22)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "4025dec5-ab28-5c9b-98a3-48fcfe0c5270")
+	)
+	(wire
+		(pts
+			(xy 327.66 203.2) (xy 332.74 203.2)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "462bb99e-cd0f-5532-b925-8dae1b0b63bf")
+	)
+	(wire
+		(pts
+			(xy 73.66 144.78) (xy 83.82 144.78)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "4aed87f6-95e6-5d6b-922f-df62579fe681")
+	)
+	(wire
+		(pts
+			(xy 337.82 81.28) (xy 337.82 88.9)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "4bd9cab4-eabf-5934-8023-76e663a146fd")
+	)
+	(wire
+		(pts
+			(xy 73.66 187.96) (xy 83.82 187.96)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "50490c65-8e31-5e5f-9658-9b3da8b3f8f2")
+	)
+	(wire
+		(pts
+			(xy 139.7 91.44) (xy 149.86 91.44)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "5c0cf615-62ad-5f7d-95e7-a05a1d68febf")
+	)
+	(wire
+		(pts
+			(xy 73.66 68.58) (xy 83.82 68.58)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "5ec3ecb0-d077-50ac-a775-72e5a0f70007")
+	)
+	(wire
+		(pts
+			(xy 353.06 213.36) (xy 360.68 213.36)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "63185795-bc41-5aff-95d9-76605b430976")
+	)
+	(wire
+		(pts
+			(xy 238.76 139.7) (xy 238.76 144.78)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "6ebf37dc-0fa1-55ed-ae86-8d47b83f81b6")
+	)
+	(wire
+		(pts
+			(xy 231.14 139.7) (xy 238.76 139.7)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "71e29e40-11ff-5d22-a41f-71f895cb4ced")
+	)
+	(wire
+		(pts
+			(xy 363.22 165.1) (xy 368.3 165.1)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "7f54b64f-3103-573c-9e53-f76756f76ed2")
+	)
+	(wire
+		(pts
+			(xy 238.76 55.88) (xy 238.76 58.42)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "83746da2-eaec-5125-9876-8083cff40776")
+	)
+	(wire
+		(pts
+			(xy 238.76 81.28) (xy 274.32 81.28)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "8653a58c-7e77-5e66-9c5f-6eeb20903653")
+	)
+	(wire
+		(pts
+			(xy 360.68 213.36) (xy 360.68 223.52)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "89b6d4ae-5071-51ae-b511-73d989361bc4")
+	)
+	(wire
+		(pts
+			(xy 302.26 160.02) (xy 302.26 165.1)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "8c827fcf-3ca8-5f60-9aec-f138f530fe8d")
+	)
+	(wire
+		(pts
+			(xy 139.7 76.2) (xy 149.86 76.2)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "8d77aecc-7d46-5f77-8780-9a92eb51b44f")
+	)
+	(wire
+		(pts
+			(xy 360.68 213.36) (xy 388.62 213.36)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "8f2de8ce-2734-5ec4-965b-b4b7b7dcaeea")
+	)
+	(wire
+		(pts
+			(xy 383.54 203.2) (xy 388.62 203.2)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "9245364e-e955-5db9-9529-9cde8dd14634")
+	)
+	(wire
+		(pts
+			(xy 238.76 160.02) (xy 238.76 165.1)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "9b0bafc0-56aa-5f40-bafd-5bb3d948ff53")
+	)
+	(wire
+		(pts
+			(xy 337.82 55.88) (xy 337.82 58.42)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "9c1fde77-d065-5838-a048-1e45e9422e0f")
+	)
+	(wire
+		(pts
+			(xy 139.7 99.06) (xy 149.86 99.06)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "9ef09183-7a6c-580c-b415-53b07a8a9713")
+	)
+	(wire
+		(pts
+			(xy 73.66 152.4) (xy 83.82 152.4)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "a65a560f-4697-5c0c-bc41-5f202b1e3f6d")
+	)
+	(wire
+		(pts
+			(xy 363.22 139.7) (xy 363.22 144.78)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "a929c706-5fad-56a4-86fa-4b50640f0400")
+	)
+	(wire
+		(pts
+			(xy 73.66 200.66) (xy 73.66 208.28)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "aedfe384-eba3-528b-9ee0-ad4133994ee0")
+	)
+	(wire
+		(pts
+			(xy 337.82 81.28) (xy 358.14 81.28)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "af77cf4c-79a5-5048-909e-8d96d373da78")
+	)
+	(wire
+		(pts
+			(xy 73.66 180.34) (xy 83.82 180.34)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "b091d542-fc14-506c-9a83-d69caf595812")
+	)
+	(wire
+		(pts
+			(xy 73.66 208.28) (xy 73.66 212.09)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "b1b3daef-201e-530d-8fdb-16e29a4c82f1")
+	)
+	(wire
+		(pts
+			(xy 73.66 127) (xy 83.82 127)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "b2a3235d-c420-5a92-950d-db0217e0fe7d")
+	)
+	(wire
+		(pts
+			(xy 238.76 203.2) (xy 246.38 203.2)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "b3025416-33d6-516a-b7a9-127754f4535f")
+	)
+	(wire
+		(pts
+			(xy 139.7 68.58) (xy 149.86 68.58)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "b454c765-15e0-5228-862f-48703a3da613")
+	)
+	(wire
+		(pts
+			(xy 360.68 223.52) (xy 368.3 223.52)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "b68babc3-0233-5d42-8bba-a49643340ff8")
+	)
+	(wire
+		(pts
+			(xy 337.82 104.14) (xy 337.82 109.22)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "ba61ba4f-db86-5661-a501-9b35059adcf6")
+	)
+	(wire
+		(pts
+			(xy 73.66 212.09) (xy 73.66 215.9)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "bcaa8144-7e61-57cf-9eea-72a226b5524f")
+	)
+	(wire
+		(pts
+			(xy 231.14 165.1) (xy 238.76 165.1)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "bda27b9e-e306-5fa6-a741-552704a3cb40")
+	)
+	(wire
+		(pts
+			(xy 364.49 203.2) (xy 368.3 203.2)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "be48dc94-cd06-5268-bdc9-fb68e915601e")
+	)
+	(wire
+		(pts
+			(xy 337.82 73.66) (xy 337.82 81.28)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "beb77995-54ce-5b10-9012-fc5ad96ddc48")
+	)
+	(wire
+		(pts
+			(xy 238.76 165.1) (xy 264.16 165.1)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "cd74d632-df21-5781-8563-484e34a96170")
+	)
+	(wire
+		(pts
+			(xy 238.76 223.52) (xy 246.38 223.52)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "cf90d54f-d239-5e44-b276-3485d641de3e")
+	)
+	(wire
+		(pts
+			(xy 139.7 83.82) (xy 149.86 83.82)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "d09ffc59-292f-558f-8df4-970ef08c986c")
+	)
+	(wire
+		(pts
+			(xy 238.76 104.14) (xy 238.76 109.22)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "d72da4c0-3c47-584c-9fd8-0c8a9b42da3b")
+	)
+	(wire
+		(pts
+			(xy 302.26 139.7) (xy 302.26 144.78)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "d73de4aa-5c3b-5b6e-b199-5f75b0ef7044")
+	)
+	(wire
+		(pts
+			(xy 330.2 55.88) (xy 337.82 55.88)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "d7f45c07-c5b4-5f68-afa5-51493f36247d")
+	)
+	(wire
+		(pts
+			(xy 73.66 200.66) (xy 83.82 200.66)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "d94f9c05-b5df-50d7-9407-112a890cc60b")
+	)
+	(wire
+		(pts
+			(xy 363.22 160.02) (xy 363.22 165.1)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "dcf3f554-5a7c-53fc-93eb-3073701c136b")
+	)
+	(wire
+		(pts
+			(xy 73.66 215.9) (xy 83.82 215.9)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "ddf6b7db-dcef-542c-b0e1-7378694b3026")
+	)
+	(wire
+		(pts
+			(xy 388.62 203.2) (xy 388.62 213.36)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "de13cbf8-7583-55ae-82db-cc271fa559b1")
+	)
+	(wire
+		(pts
+			(xy 261.62 223.52) (xy 269.24 223.52)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "dea0b1c7-8b6a-5e90-bdec-4b3f4c88e24c")
+	)
+	(wire
+		(pts
+			(xy 264.16 160.02) (xy 264.16 165.1)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "e0e05d31-8105-5e96-8b60-bd69b57fdcb7")
+	)
+	(wire
+		(pts
+			(xy 238.76 109.22) (xy 274.32 109.22)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "e443c7a2-9614-5498-86f6-cacab3e7a67a")
+	)
+	(wire
+		(pts
+			(xy 302.26 139.7) (xy 307.34 139.7)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "e6586344-ea74-5462-8757-69424daeba4f")
+	)
+	(wire
+		(pts
+			(xy 302.26 165.1) (xy 363.22 165.1)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "ea7a7b2a-0f61-57b4-a206-27afefae1c46")
+	)
+	(wire
+		(pts
+			(xy 238.76 73.66) (xy 238.76 81.28)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "eabeb8e5-2d5a-5b69-8b10-1eb2103f1ceb")
+	)
+	(wire
+		(pts
+			(xy 238.76 139.7) (xy 264.16 139.7)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "f0666cdf-d395-591f-9390-93241b10214c")
+	)
+	(wire
+		(pts
+			(xy 330.2 109.22) (xy 337.82 109.22)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "f6fba387-0c3c-5eef-88aa-eb56a1eaa0a9")
+	)
+	(wire
+		(pts
+			(xy 274.32 81.28) (xy 274.32 88.9)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "fc5b3cec-49b8-5d38-806a-1e9639a7f547")
+	)
+	(wire
+		(pts
+			(xy 383.54 223.52) (xy 387.35 223.52)
+		)
+		(stroke
+			(width 0.1778)
+			(type default)
+		)
+		(uuid "ff9110fa-8dfd-5b94-a471-4080849ad11a")
+	)
+	(global_label "SDA"
+		(shape passive)
+		(at 73.66 187.96 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "087f5077-86b6-5b65-acb3-05ebe0405cbc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "PA_CMD"
+		(shape passive)
+		(at 73.66 162.56 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "0e1a48d4-3f85-5094-a52b-5bd9ed163357")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "EN"
+		(shape passive)
+		(at 281.94 81.28 0)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify left)
+		)
+		(uuid "147f09b0-29fa-50e3-a87c-48bc292daa0f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 281.94 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 66.04 212.09 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "1bfb5b16-5f80-548c-bf81-2914335dfeef")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 66.04 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape passive)
+		(at 332.74 223.52 0)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify left)
+		)
+		(uuid "2a4bee59-de39-5f6d-8324-daea054ec0b6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 332.74 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "V33"
+		(shape passive)
+		(at 231.14 55.88 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "3358e634-65fe-5f5c-889c-09fe7c6803d6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MCLK_SRC"
+		(shape passive)
+		(at 238.76 203.2 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "341ba54c-5ed1-577f-99fe-9926d0e5e140")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 238.76 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "BCLK"
+		(shape passive)
+		(at 269.24 223.52 0)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify left)
+		)
+		(uuid "3b2ee574-a492-5456-bced-e45937dbb86a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 269.24 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "EN"
+		(shape passive)
+		(at 73.66 76.2 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "3b6bdab2-1f75-5278-97ae-368695e61f00")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "I2S_RX"
+		(shape passive)
+		(at 149.86 91.44 0)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify left)
+		)
+		(uuid "3e93fba3-678d-55a5-aa91-151dc41dbd46")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 149.86 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "BOOT"
+		(shape passive)
+		(at 358.14 81.28 0)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify left)
+		)
+		(uuid "4bd99d1f-027b-5246-86e9-754e4351ccdc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 358.14 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "V33"
+		(shape passive)
+		(at 307.34 223.52 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "542cfccf-a1fe-529a-8856-86626aa8517f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 307.34 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "BCLK_SRC"
+		(shape passive)
+		(at 149.86 76.2 0)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify left)
+		)
+		(uuid "58f6b510-9a94-5d72-8109-825b52fbc462")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 149.86 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "IO46"
+		(shape passive)
+		(at 73.66 99.06 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "5e021daf-6182-534c-b4d5-33659293b316")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "STATUS"
+		(shape passive)
+		(at 73.66 170.18 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "6d14839c-d58a-514a-aa1b-ab84f67c6683")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "STAT2"
+		(shape passive)
+		(at 73.66 152.4 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "6e2923f2-9d56-5429-82d4-20a6c9fdb8b9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape passive)
+		(at 73.66 180.34 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "74a11330-eb3f-5158-990a-c7bc5c90d02a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "I2S_TX"
+		(shape passive)
+		(at 149.86 99.06 0)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify left)
+		)
+		(uuid "7b8732b3-9b4a-5b57-9715-04655486775d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 149.86 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB_P"
+		(shape passive)
+		(at 73.66 116.84 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "8148106b-62b6-57cd-bfe6-0e51e44b6fd2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "V33"
+		(shape passive)
+		(at 307.34 203.2 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "81fc31a5-f4fd-5359-8dc6-abf02910440a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 307.34 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LRCK"
+		(shape passive)
+		(at 149.86 83.82 0)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify left)
+		)
+		(uuid "84821592-7276-59af-8a69-55e732fa890d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 149.86 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "USB_N"
+		(shape passive)
+		(at 73.66 109.22 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "8a8b9012-c7c4-51eb-83d2-5dcbca206cdb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "BOOT"
+		(shape passive)
+		(at 73.66 83.82 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "8cd8ff2d-d14e-5537-a1c5-baf1c89ddb3f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "V33"
+		(shape passive)
+		(at 73.66 68.58 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "8d39de8a-c1be-50aa-adf1-afb0522b78b3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 231.14 109.22 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "a0ce8765-4154-5c96-b690-36cbc49685a6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 231.14 165.1 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "a49267ad-7e6e-5743-9c09-d7fa55f8e371")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "BCLK_SRC"
+		(shape passive)
+		(at 238.76 223.52 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "ae5adaac-75d6-5ed1-9480-5674d233ff35")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 238.76 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "AD_USB"
+		(shape passive)
+		(at 73.66 134.62 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "b13cfa1c-60b4-5fe0-9354-00bcc2314c05")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "IO45"
+		(shape passive)
+		(at 307.34 139.7 0)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify left)
+		)
+		(uuid "b2d177de-d9ec-5430-bd12-eb99cb66e738")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 307.34 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "V33"
+		(shape passive)
+		(at 330.2 55.88 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "b33e1576-4074-5b57-8091-6adc970ac4cb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 330.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "V33"
+		(shape passive)
+		(at 231.14 139.7 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "b9c938b9-e363-595f-b903-7a91fe2d027a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 387.35 223.52 0)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify left)
+		)
+		(uuid "bd6921fc-633a-5d62-bee5-ce8c6c75eb68")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 387.35 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 368.3 165.1 0)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify left)
+		)
+		(uuid "cb480893-2706-592b-8d71-8db16ab905c9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 368.3 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "AD_SYS"
+		(shape passive)
+		(at 73.66 127 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "d4de7c5a-911c-5522-a442-3ba4bd5b7394")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MCLK_SRC"
+		(shape passive)
+		(at 149.86 68.58 0)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify left)
+		)
+		(uuid "dd0f9cc3-5140-504a-bb4a-d434d906fb22")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 149.86 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape passive)
+		(at 332.74 203.2 0)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify left)
+		)
+		(uuid "e23840ef-65b2-5240-9f98-483dabd7af44")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 332.74 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 330.2 109.22 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "e3ecd1b6-8878-56f4-85a1-86d95955e200")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 330.2 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "IO46"
+		(shape passive)
+		(at 368.3 139.7 0)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify left)
+		)
+		(uuid "e58ab181-00c9-5114-b3fa-b87e6fb9f3af")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 368.3 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "STATUS"
+		(shape passive)
+		(at 364.49 203.2 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "e89f3867-78fa-50ed-9bdc-75adaf6f791e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 364.49 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "MCLK"
+		(shape passive)
+		(at 269.24 203.2 0)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify left)
+		)
+		(uuid "e9ca7a84-9dd8-561a-8531-c3a8bd960db4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 269.24 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "IO45"
+		(shape passive)
+		(at 73.66 91.44 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "ecb21a30-a08c-5eb1-b605-130525a7d1b8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "STAT1"
+		(shape passive)
+		(at 73.66 144.78 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "ed4a6508-39ac-5754-9f50-df0890241d06")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED_A"
+		(shape passive)
+		(at 353.06 213.36 180)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify right)
+		)
+		(uuid "f3b9d580-23ef-5bb6-ad46-159c8b6f0bcb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 353.06 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mini:M1_R22")
+		(at 254 203.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0832591d-7c18-569d-89ea-1c57a4f4de8e")
+		(property "Reference" "R22"
+			(at 254 196.342 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.48 1.48)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "22R"
+			(at 254 199.517 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Mini:M1_R22"
+			(at 254 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C155743"
+			(at 254 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 254 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0201FR-0722RL"
+			(at 254 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C155743"
+			(at 254 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0201"
+			(at 254 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2764919f-5876-54ad-9180-3c2d5f23e38e")
+		)
+		(pin "2"
+			(uuid "9024dde5-6b08-5cbb-8281-84f809764a00")
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mini:M1_Key4")
+		(at 337.82 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0b171586-f267-5005-b8d6-5aed52d00016")
+		(property "Reference" "Key4"
+			(at 341.5284 94.7928 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.48 1.48)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BOOT / TEST"
+			(at 341.5284 98.2472 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Mini:M1_Key4"
+			(at 337.82 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C49234136"
+			(at 337.82 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 337.82 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HX-2x4x3.5CA-1.6N"
+			(at 337.82 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49234136"
+			(at 337.82 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "SMD-Side-4.7x1.9"
+			(at 337.82 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0bb46a74-4421-5ad0-b2d2-63126de22565")
+		)
+		(pin "1"
+			(uuid "275b0055-0f90-58f0-9c69-e7177b0fe0ae")
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd"
+					(reference "Key4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mini:M1_C22")
+		(at 238.76 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "32607b29-8f67-5f9d-92ac-470f2ac04f37")
+		(property "Reference" "C22"
+			(at 242.4684 150.6728 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.48 1.48)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47u"
+			(at 242.4684 154.1272 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Mini:M1_C22"
+			(at 238.76 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C140782"
+			(at 238.76 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R60J476ME15D"
+			(at 238.76 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C140782"
+			(at 238.76 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 238.76 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1a47a93c-b17a-50f6-9dbd-612626248ded")
+		)
+		(pin "1"
+			(uuid "a1fb4995-4658-5984-9590-67c51f7ca8aa")
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd"
+					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mini:M1_C23")
+		(at 264.16 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4a35b949-831a-5e28-9b55-1cb549476248")
+		(property "Reference" "C23"
+			(at 267.8684 150.6728 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.48 1.48)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 267.8684 154.1272 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Mini:M1_C23"
+			(at 264.16 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C18164586"
+			(at 264.16 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 264.16 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TCC0201X7R104K160ZT"
+			(at 264.16 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C18164586"
+			(at 264.16 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0201"
+			(at 264.16 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1069d44b-3703-5650-99da-e0c40e60af9b")
+		)
+		(pin "1"
+			(uuid "4ffff163-125f-5800-8094-c37051cac7fc")
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd"
+					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mini:M1_R61")
+		(at 320.04 223.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5c65b5da-885e-5403-94d0-b74248528d76")
+		(property "Reference" "R61"
+			(at 320.04 216.662 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.48 1.48)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "2.2k"
+			(at 320.04 219.837 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Mini:M1_R61"
+			(at 320.04 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C320759"
+			(at 320.04 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 320.04 223.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC-01W2201FT"
+			(at 320.04 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C320759"
+			(at 320.04 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0201"
+			(at 320.04 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "043c790f-cd1d-536e-9080-62988a671eb7")
+		)
+		(pin "2"
+			(uuid "24eb1a8a-4418-54c0-a3cb-4b172f43006a")
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd"
+					(reference "R61")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mini:M1_R23")
+		(at 320.04 203.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a1b20da-0754-5b87-8ac0-0fdf219453b3")
+		(property "Reference" "R23"
+			(at 320.04 196.342 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.48 1.48)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "2.2k"
+			(at 320.04 199.517 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Mini:M1_R23"
+			(at 320.04 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C320759"
+			(at 320.04 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 320.04 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC-01W2201FT"
+			(at 320.04 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C320759"
+			(at 320.04 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0201"
+			(at 320.04 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a669c097-b40b-573c-aa78-580d48a9de01")
+		)
+		(pin "2"
+			(uuid "d926d08c-54af-59de-bb25-f085adcbe6a6")
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mini:M1_R21")
+		(at 375.92 203.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a782a8d-a0ca-5c7e-8fea-d066ad0cbc5b")
+		(property "Reference" "R21"
+			(at 375.92 196.342 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.48 1.48)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "499R"
+			(at 375.92 199.517 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Mini:M1_R21"
+			(at 375.92 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C138137"
+			(at 375.92 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 375.92 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0201FR-07499RL"
+			(at 375.92 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C138137"
+			(at 375.92 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0201"
+			(at 375.92 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "79656555-8644-55bc-9457-8a97745f0564")
+		)
+		(pin "2"
+			(uuid "219d323d-363d-5aea-bd10-602b05adb987")
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mini:M1_Key5")
+		(at 238.76 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6cedba5a-4029-508c-8f60-a9757266669d")
+		(property "Reference" "Key5"
+			(at 242.4684 94.7928 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.48 1.48)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RESET"
+			(at 242.4684 98.2472 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Mini:M1_Key5"
+			(at 238.76 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C49234136"
+			(at 238.76 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HX-2x4x3.5CA-1.6N"
+			(at 238.76 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49234136"
+			(at 238.76 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "SMD-Side-4.7x1.9"
+			(at 238.76 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "215cad23-c814-50e8-a7a0-a10e9b2b4216")
+		)
+		(pin "1"
+			(uuid "a8cfd7e6-e070-59a5-ac5f-07f00ff5df31")
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd"
+					(reference "Key5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mini:M1_LED1")
+		(at 375.92 223.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8ad3748f-d489-53df-82b9-c2842714cc2c")
+		(property "Reference" "LED1"
+			(at 375.92 227.203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.48 1.48)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "GREEN 525nm"
+			(at 375.92 230.378 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Mini:M1_LED1"
+			(at 375.92 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C375447"
+			(at 375.92 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 375.92 223.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "E6C0603VGAC1UDA"
+			(at 375.92 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C375447"
+			(at 375.92 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "LED0603"
+			(at 375.92 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "520736db-bd9d-5141-91dc-cdb2f159ba2d")
+		)
+		(pin "2"
+			(uuid "06406df1-27ca-56c3-8725-be1b8bb597e3")
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd"
+					(reference "LED1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mini:M1_R76")
+		(at 363.22 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a9af1a9-5dd8-50e0-8270-3eb8abd8fbe7")
+		(property "Reference" "R76"
+			(at 366.9284 150.6728 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.48 1.48)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 366.9284 154.1272 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Mini:M1_R76"
+			(at 363.22 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C106225"
+			(at 363.22 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 363.22 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0201FR-0710KL"
+			(at 363.22 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C106225"
+			(at 363.22 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0201"
+			(at 363.22 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "13d84728-f261-5d99-b059-5335f388555e")
+		)
+		(pin "1"
+			(uuid "df28279f-d34e-5459-95a6-0dde88da776e")
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd"
+					(reference "R76")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mini:M1_C25")
+		(at 274.32 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9ed51d26-9470-5972-a4f6-7b276f9d88fb")
+		(property "Reference" "C25"
+			(at 278.0284 94.7928 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.48 1.48)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 278.0284 98.2472 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Mini:M1_C25"
+			(at 274.32 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C5209398"
+			(at 274.32 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 274.32 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL03A105KP3NSNC"
+			(at 274.32 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5209398"
+			(at 274.32 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0201"
+			(at 274.32 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "47396e5f-33c6-5ebd-9533-3cadf9ec4876")
+		)
+		(pin "1"
+			(uuid "2d774741-69ad-53bf-886e-688f610c4a0d")
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd"
+					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mini:M1_R86")
+		(at 302.26 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a9185d2e-4ac3-5dce-aea0-9ea5288ad640")
+		(property "Reference" "R86"
+			(at 305.9684 150.6728 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.48 1.48)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 305.9684 154.1272 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Mini:M1_R86"
+			(at 302.26 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C106225"
+			(at 302.26 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 302.26 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0201FR-0710KL"
+			(at 302.26 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C106225"
+			(at 302.26 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0201"
+			(at 302.26 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d6c77c78-9c3f-5a4e-afc9-0dcab921dcd1")
+		)
+		(pin "1"
+			(uuid "64faa573-8c49-585e-9e95-d75c99640990")
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd"
+					(reference "R86")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mini:M1_U4")
+		(at 111.76 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b5d0045e-a5fc-5581-bfa1-22347d249141")
+		(property "Reference" "U4"
+			(at 111.76 59.055 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.48 1.48)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "ESP32-S3-WROOM-1-N16R8"
+			(at 111.76 62.1792 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Mini:M1_U4"
+			(at 111.76 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
+			(at 111.76 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 111.76 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ESP32-S3-WROOM-1-N16R8"
+			(at 111.76 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2913202"
+			(at 111.76 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "ESP32-S3-WROOM-1"
+			(at 111.76 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "98afd7c0-fff6-56b1-b236-1eb7768274b0")
+		)
+		(pin "3"
+			(uuid "6440cb23-5669-5ce8-af47-9944f4b08a7d")
+		)
+		(pin "27"
+			(uuid "67d45d1a-e868-5f26-be91-1e65bd6851e0")
+		)
+		(pin "26"
+			(uuid "a91118cc-5129-5399-850f-29535d3386c2")
+		)
+		(pin "16"
+			(uuid "0d20478f-6894-5df0-8bb5-e7c216df5244")
+		)
+		(pin "13"
+			(uuid "0b973d78-f96a-59c1-bb33-0242641b73a7")
+		)
+		(pin "14"
+			(uuid "16600526-b4f1-5015-ac93-4d2df8346b74")
+		)
+		(pin "39"
+			(uuid "ae489e56-62e8-505f-b634-57853af9c8b3")
+		)
+		(pin "38"
+			(uuid "a227344a-940a-5889-a1fe-09d46bc094f2")
+		)
+		(pin "5"
+			(uuid "63f0deaa-639e-52e1-a9cc-e7347692de51")
+		)
+		(pin "6"
+			(uuid "5cceb581-e0bd-54bd-aa79-d2ebf1090d0f")
+		)
+		(pin "4"
+			(uuid "30815336-c0db-53b9-beb8-8b0993f4eb8b")
+		)
+		(pin "31"
+			(uuid "84174056-4cca-55d1-a287-bec87dd284e9")
+		)
+		(pin "18"
+			(uuid "4ab314ac-83aa-5ba0-861c-803e6c292e14")
+		)
+		(pin "19"
+			(uuid "1ef002d4-6354-55f4-b1b3-3b9f800ecc2b")
+		)
+		(pin "1"
+			(uuid "ad2f4c2c-cffa-5187-9dbf-ed00ccfe4162")
+		)
+		(pin "40"
+			(uuid "3ff913fe-1490-5c32-a3fd-5d326f39afbe")
+		)
+		(pin "41"
+			(uuid "d519a9e2-55ce-52ff-963d-c6e855f9ce11")
+		)
+		(pin "20"
+			(uuid "108c336a-11c6-505e-b716-9a98e951cb12")
+		)
+		(pin "21"
+			(uuid "11abbf95-cd83-5b55-a399-dc646708fc93")
+		)
+		(pin "22"
+			(uuid "d22c4819-a562-56b3-aeac-b2e75fdfd32d")
+		)
+		(pin "8"
+			(uuid "7a28deeb-8af0-5cec-ba77-246cf654c755")
+		)
+		(pin "9"
+			(uuid "ce6efacb-6ad4-5edb-b8e6-be600bcbb1d0")
+		)
+		(pin "7"
+			(uuid "717da5c5-f75b-5b72-afb4-a3710dd5f398")
+		)
+		(pin "10"
+			(uuid "d3f472dd-f677-5437-91aa-16e5272af564")
+		)
+		(pin "11"
+			(uuid "050a7906-fa57-5b89-b0f0-4ff268ae1151")
+		)
+		(pin "12"
+			(uuid "9ada72dc-e892-55ca-983e-4350840ffe9a")
+		)
+		(pin "15"
+			(uuid "1cf7559f-00fb-5976-8bcd-9cceed7d3bc4")
+		)
+		(pin "17"
+			(uuid "b24903fb-d35d-51b7-85fb-8f9dc603c67b")
+		)
+		(pin "23"
+			(uuid "cff225fb-993c-5ad5-942d-9441298fa5d3")
+		)
+		(pin "24"
+			(uuid "d6514fc7-25a0-5d4f-a22e-e12037143d1b")
+		)
+		(pin "25"
+			(uuid "8f3089c5-d506-57f3-880f-67285c2e32e5")
+		)
+		(pin "28"
+			(uuid "a78f097e-07cd-5048-878f-534ba1b15a03")
+		)
+		(pin "29"
+			(uuid "7ee481d3-2b41-5c12-8254-3cd2a55c5e6b")
+		)
+		(pin "30"
+			(uuid "11d0d319-e467-5658-946a-e7dfa6881a6a")
+		)
+		(pin "32"
+			(uuid "b27f0589-d64a-5ce9-bd28-c4da37c24ac6")
+		)
+		(pin "33"
+			(uuid "a3d2d010-b685-5931-8b93-232ebf608cda")
+		)
+		(pin "34"
+			(uuid "879edd40-03d4-5623-8f1c-d5bf47624ff9")
+		)
+		(pin "35"
+			(uuid "cc414a66-eea7-5530-a108-42c3805eb3fb")
+		)
+		(pin "36"
+			(uuid "b352481a-ac28-5849-bcc0-be292d6586b8")
+		)
+		(pin "37"
+			(uuid "1281cdfb-915d-53ce-a8c7-ba391bb6a4da")
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mini:M1_R35")
+		(at 254 223.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cf088548-ccb7-55b3-a220-244c1250f4c1")
+		(property "Reference" "R35"
+			(at 254 216.662 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.48 1.48)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "22R"
+			(at 254 219.837 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Mini:M1_R35"
+			(at 254 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C155743"
+			(at 254 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 254 223.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0201FR-0722RL"
+			(at 254 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C155743"
+			(at 254 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0201"
+			(at 254 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ccdcddb8-086d-506a-96cd-4329ada15cdf")
+		)
+		(pin "2"
+			(uuid "4758182e-3c64-57b6-844b-fafcb4edce29")
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd"
+					(reference "R35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mini:M1_R7")
+		(at 337.82 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d10bcb60-fd7a-51f9-bb20-b5fb4987c9c1")
+		(property "Reference" "R7"
+			(at 341.5284 64.3128 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.48 1.48)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 341.5284 67.7672 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Mini:M1_R7"
+			(at 337.82 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C106225"
+			(at 337.82 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 337.82 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0201FR-0710KL"
+			(at 337.82 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C106225"
+			(at 337.82 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0201"
+			(at 337.82 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51b3448c-e519-58d0-abf1-e22e21a11565")
+		)
+		(pin "2"
+			(uuid "12e720da-92cc-5975-9a33-83dc759bbbd2")
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mini:M1_R34")
+		(at 238.76 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f70757ac-d27c-5aec-a700-aebdae35b98e")
+		(property "Reference" "R34"
+			(at 242.4684 64.3128 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.48 1.48)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 242.4684 67.7672 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Mini:M1_R34"
+			(at 238.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C106225"
+			(at 238.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0201FR-0710KL"
+			(at 238.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C106225"
+			(at 238.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0201"
+			(at 238.76 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c751fe77-4f1e-54f6-ad22-ffefa61992b7")
+		)
+		(pin "2"
+			(uuid "52b41174-1acb-5cf7-90ee-7fcede130879")
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

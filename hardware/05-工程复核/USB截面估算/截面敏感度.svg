@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650" role="img" aria-labelledby="title desc"><title id="title">M13 USB 线隙与压合条件</title><desc id="desc">9 种建模条件下，6 种名义间隙的几何估算，绝非出厂测试结果。</desc><rect width="1100" height="650" rx="26" fill="#f5f8f5"/><g font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="17" fill="#193c39">
+<text x="36" y="44" fill="#163937" font-size="28" font-weight="700" text-anchor="start">USB 差分阻抗估算</text>
+<text x="1058" y="42" fill="#22765d" font-size="16" font-weight="650" text-anchor="end">LITTLEPAW   /   M13     •     L1 → L2</text>
+<text x="36" y="81" fill="#40605a" font-size="17" font-weight="450" text-anchor="start">每行 6 种线隙，横轴为模型值。浅绿区域标出 90 Ω ±10% 目标。尺寸单位为 mm。</text>
+<rect x="321" y="129" width="486" height="407" rx="10" fill="#dcf0e7"/>
+<path d="M321 130v406" stroke="#a8c7b7" stroke-dasharray="4 4"/>
+<text x="321" y="118" fill="#163937" font-size="16" font-weight="450" text-anchor="middle">81</text>
+<path d="M402 130v406" stroke="#a8c7b7" stroke-dasharray="4 4"/>
+<text x="402" y="118" fill="#163937" font-size="16" font-weight="450" text-anchor="middle">84</text>
+<path d="M483 130v406" stroke="#a8c7b7" stroke-dasharray="4 4"/>
+<text x="483" y="118" fill="#163937" font-size="16" font-weight="450" text-anchor="middle">87</text>
+<path d="M564 130v406" stroke="#a8c7b7" stroke-dasharray="4 4"/>
+<text x="564" y="118" fill="#163937" font-size="16" font-weight="450" text-anchor="middle">90</text>
+<path d="M645 130v406" stroke="#a8c7b7" stroke-dasharray="4 4"/>
+<text x="645" y="118" fill="#163937" font-size="16" font-weight="450" text-anchor="middle">93</text>
+<path d="M726 130v406" stroke="#a8c7b7" stroke-dasharray="4 4"/>
+<text x="726" y="118" fill="#163937" font-size="16" font-weight="450" text-anchor="middle">96</text>
+<path d="M807 130v406" stroke="#a8c7b7" stroke-dasharray="4 4"/>
+<text x="807" y="118" fill="#163937" font-size="16" font-weight="450" text-anchor="middle">99</text>
+<path d="M888 130v406" stroke="#a8c7b7" stroke-dasharray="4 4"/>
+<text x="888" y="118" fill="#163937" font-size="16" font-weight="450" text-anchor="middle">102</text>
+<text x="1055" y="118" fill="#163937" font-size="15" font-weight="450" text-anchor="end">最小至最大 / Ω</text>
+<text x="36" y="159" fill="#163937" font-size="17" font-weight="700" text-anchor="start">基准假设</text>
+<path d="M490.84349999999984 153H746.8115999999998" stroke="#5c9785" stroke-width="3"/>
+<circle cx="490.84349999999984" cy="153" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="612.546" cy="153" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="633.6680999999999" cy="153" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="636.8459999999998" cy="153" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="745.8179999999999" cy="153" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="746.8115999999998" cy="153" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<text x="1055" y="159" fill="#193c39" font-size="17" font-weight="650" text-anchor="end">87.29 – 96.77</text>
+<text x="36" y="204" fill="#163937" font-size="17" font-weight="450" text-anchor="start">介质薄至 0.0889</text>
+<path d="M394.06200000000007 198H611.7792" stroke="#5c9785" stroke-width="3"/>
+<circle cx="394.06200000000007" cy="198" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="499.2593999999999" cy="198" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="517.2089999999998" cy="198" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="519.9008999999999" cy="198" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="610.9584" cy="198" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="611.7792" cy="198" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<text x="1055" y="204" fill="#193c39" font-size="17" font-weight="650" text-anchor="end">83.71 – 91.77</text>
+<text x="36" y="249" fill="#163937" font-size="17" font-weight="450" text-anchor="start">介质厚至 0.1100</text>
+<path d="M572.4483 243H866.4108000000001" stroke="#5c9785" stroke-width="3"/>
+<circle cx="572.4483" cy="243" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="709.9944" cy="243" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="734.2484999999999" cy="243" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="737.9123999999999" cy="243" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="865.2336000000001" cy="243" r="6" fill="#a84711" stroke="white" stroke-width="1"/>
+<circle cx="866.4108000000001" cy="243" r="6" fill="#a84711" stroke="white" stroke-width="1"/>
+<text x="1055" y="249" fill="#a84711" font-size="17" font-weight="650" text-anchor="end">90.31 – 101.20</text>
+<text x="36" y="294" fill="#163937" font-size="17" font-weight="450" text-anchor="start">仅下层参考地</text>
+<path d="M537.5994 288H810.8772000000001" stroke="#5c9785" stroke-width="3"/>
+<circle cx="537.5994" cy="288" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="666.2598000000002" cy="288" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="688.7589" cy="288" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="692.1501000000001" cy="288" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="809.7864000000001" cy="288" r="6" fill="#a84711" stroke="white" stroke-width="1"/>
+<circle cx="810.8772000000001" cy="288" r="6" fill="#a84711" stroke="white" stroke-width="1"/>
+<text x="1055" y="294" fill="#a84711" font-size="17" font-weight="650" text-anchor="end">89.02 – 99.14</text>
+<text x="36" y="339" fill="#163937" font-size="17" font-weight="450" text-anchor="start">侧铜靠近至 0.117</text>
+<path d="M467.30219999999997 333H716.4798000000001" stroke="#5c9785" stroke-width="3"/>
+<circle cx="467.30219999999997" cy="333" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="586.0644" cy="333" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="606.6329999999998" cy="333" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="609.7272" cy="333" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="715.5186000000001" cy="333" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="716.4798000000001" cy="333" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<text x="1055" y="339" fill="#193c39" font-size="17" font-weight="650" text-anchor="end">86.42 – 95.65</text>
+<text x="36" y="384" fill="#163937" font-size="17" font-weight="450" text-anchor="start">顶底宽差 0.001</text>
+<path d="M402.5966999999998 378H671.6166" stroke="#5c9785" stroke-width="3"/>
+<circle cx="402.5966999999998" cy="378" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="531.4056" cy="378" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="553.6077" cy="378" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="556.9448999999998" cy="378" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="670.5879" cy="378" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="671.6166" cy="378" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<text x="1055" y="384" fill="#193c39" font-size="17" font-weight="650" text-anchor="end">84.02 – 93.99</text>
+<text x="36" y="429" fill="#163937" font-size="17" font-weight="450" text-anchor="start">外铜厚改为 0.035</text>
+<path d="M531.2436 423H781.7981999999998" stroke="#5c9785" stroke-width="3"/>
+<circle cx="531.2436" cy="423" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="650.6025" cy="423" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="671.2818" cy="423" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="674.3894999999999" cy="423" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="780.8288999999999" cy="423" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="781.7981999999998" cy="423" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<text x="1055" y="429" fill="#193c39" font-size="17" font-weight="650" text-anchor="end">88.79 – 98.07</text>
+<text x="36" y="474" fill="#163937" font-size="17" font-weight="450" text-anchor="start">底宽缩至 0.140</text>
+<path d="M593.8107 468H840.6717000000001" stroke="#5c9785" stroke-width="3"/>
+<circle cx="593.8107" cy="468" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="710.1699000000001" cy="468" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="730.6655999999998" cy="468" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="733.7571" cy="468" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="839.7050999999999" cy="468" r="6" fill="#a84711" stroke="white" stroke-width="1"/>
+<circle cx="840.6717000000001" cy="468" r="6" fill="#a84711" stroke="white" stroke-width="1"/>
+<text x="1055" y="474" fill="#a84711" font-size="17" font-weight="650" text-anchor="end">91.10 – 100.25</text>
+<text x="36" y="519" fill="#163937" font-size="17" font-weight="450" text-anchor="start">底宽增至 0.160</text>
+<path d="M392.54730000000006 513H658.8618000000001" stroke="#5c9785" stroke-width="3"/>
+<circle cx="392.54730000000006" cy="513" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="520.3842000000002" cy="513" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="542.5161" cy="513" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="545.829" cy="513" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="657.8682000000001" cy="513" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<circle cx="658.8618000000001" cy="513" r="6" fill="#136c5b" stroke="white" stroke-width="1"/>
+<text x="1055" y="519" fill="#193c39" font-size="17" font-weight="650" text-anchor="end">83.65 – 93.51</text>
+<text x="36" y="581" fill="#163937" font-size="18" font-weight="650" text-anchor="start">工程估算仅覆盖局部平行段。量产前按实选叠层、铜厚、蚀刻及阻焊复算。</text>
+<text x="36" y="613" fill="#536c65" font-size="17" font-weight="450" text-anchor="start">需受控阻抗时先确认工厂接单范围及测试条，另测两种插向、持续传输与静电抗扰。</text></g></svg>

@@ -1,0 +1,25 @@
+{
+  "版本": "小爪 Mini M1 · M13",
+  "日期": "2026-12-20",
+  "输入 Gerber ZIP SHA-256": "09bffa35ecf9c54e83f2d2b8fb674592982ac98d93225d9b8262c3a71b5bcc1f",
+  "输入 PCB SHA-256": "a79ca7c45cdb80312a83e788a384092269561d61bfc4dbe52b914517bef1db4a",
+  "适用范围": "同一组复核程序在不同输出目录各运行两次，结果逐字节比对。测试对象是设计和制造文件。未接入实体硬件。",
+  "整框实铜与故障注入": "两次均通过，每次检出 20 项指定故障。",
+  "USB 双插向及 L2 地": "两次均通过几何检查。未测阻抗。",
+  "版本与生产框比对": "两次均通过。旧版和未拼框底稿仅用作工程对照。",
+  "相同文件数": 12,
+  "相同文件 SHA-256，路径相对 05-工程复核": {
+    "整框独立复核/bridge_clearances.csv": "5047f91cb2a5fd78ed777fe97855c770825ae7a61fb5aab25839283146de14d7",
+    "整框独立复核/bridge_reference.svg": "d72a15d73907c58680c082d068d3b320ec8b50ebfc5a936b6e49526b3122b1d2",
+    "整框独立复核/negative.json": "f7ac0cf8c9f08a23c581e5bea191918a3b776f21396fe4f215cfdcb0e3154265",
+    "整框独立复核/network.csv": "06595c971ddd3acd1e934ca14b0fe89463e2e35118acf3d0e4aeea5e19407ef3",
+    "整框独立复核/placement_gaps.csv": "5b2847c17f050757fef67a057af9ea7596494d1f32bab9fa994fb92474cd063d",
+    "整框独立复核/result.json": "3cc166c7bced22d0e5203d9db6845fb147d892beed0dc482a269e0a0732a42d7",
+    "USB信号核查/evidence/usb_edges.csv": "a2f4709d8b6b96c713a6348fa38a1e568abaf5045c2ab00ce8d3be0a2db76bd1",
+    "USB信号核查/evidence/usb_evidence.json": "b14da778c875a916f0903bfc0d140d3b67dc91b7245266cf98a229956b135db4",
+    "USB信号核查/evidence/usb_map.svg": "1c6b4f129d582823c012ea9c37777eb1b71a09b5cfa6c934c470eae10f6ee21c",
+    "USB信号核查/evidence/usb_parallel.csv": "7c2e9b994ee76ad444da64429f9f03befbf6ea996d22e5f981613d424d44fe1e",
+    "USB信号核查/evidence/usb_paths.csv": "d60addb714a542c83a286cae8d320972c5c822e04dcedc0fe9b310f59725afd4",
+    "整框独立复核/geometry_delta.json": "3b89b7b57408074d01988a9d3fc0d6c73321fb791abef379d7e252646f1f5664"
+  }
+}

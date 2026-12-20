@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7f8f4">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; worker-src 'none'; connect-src 'none'; media-src 'none'; base-uri 'none'; object-src 'none'">
+<title>小爪 Mini M13 · 交互装配手册</title>
+<link rel="icon" href="data:,">
+<style>/*STYLES*/</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <div class="pawmark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><g transform="rotate(-10 24 24)"><ellipse cx="8" cy="19" rx="4.1" ry="6.4" transform="rotate(-19 8 19)"/><ellipse cx="18.5" cy="11.5" rx="4.5" ry="7"/><ellipse cx="30" cy="11.7" rx="4.5" ry="7" transform="rotate(9 30 12)"/><ellipse cx="40" cy="19.5" rx="4.1" ry="6.3" transform="rotate(22 40 19)"/><path d="M12 29C16 25 17 19 24 19S32 25 36 30C42 37 36 44 29 41L24 40L17 42C10 43 6 36 12 29Z"/></g></svg></div>
+ <div class="brand">小爪 <b>Mini</b><span>M13</span></div>
+ <div class="hline"></div><div class="htitle">交互装配手册</div>
+ <div class="spacer"></div>
+ <div class="switch" id="variant" role="group" aria-label="机型"><button data-v="battery" aria-pressed="true"><i data-i="battery"></i>续航版</button><button data-v="thin" aria-pressed="false"><i data-i="usb"></i>USB 轻薄版</button></div>
+ <button class="ghost bom" id="parts" aria-label="查看零件清单"><i data-i="list"></i><span>零件清单</span></button>
+</header>
+<main>
+ <div class="viewer" id="viewer">
+  <div class="viewport" id="viewport" aria-label="三维装配模型">
+   <div class="paper"></div><div id="shade"></div>
+   <canvas id="gl" tabindex="0" role="img" aria-label="小爪语音盒三维装配。拖动旋转，滚轮或双指缩放。可使用方向键切换步骤。"></canvas>
+   <div id="fallback" hidden><img alt="当前步骤的装配图，静态兼容模式"></div>
+   <svg id="wires" aria-hidden="true"></svg><div id="annotations"></div>
+   <div class="load" id="load"><span class="spinner"></span><div>正在装入三维零件</div></div>
+   <div class="modes" role="group" aria-label="视图"><button data-m="whole" aria-pressed="true">整机</button><button data-m="explode">分解</button><button data-m="pcb">主板</button><button data-m="steps">装配</button></div>
+   <div class="viewtools"><button id="xray" title="外壳半透明" aria-label="外壳半透明" aria-pressed="false"><i data-i="xray"></i></button><button id="tags" title="显示或隐藏标注" aria-label="显示或隐藏标注" aria-pressed="true"><i data-i="pin"></i></button><button id="home" title="复位视角" aria-label="复位视角"><i data-i="home"></i></button><button id="expand" title="放大三维视图" aria-label="放大三维视图"><i data-i="expand"></i></button></div>
+   <div class="vertical"><button class="zoom" id="in" aria-label="放大"><i data-i="plus"></i></button><button class="zoom" id="out" aria-label="缩小"><i data-i="minus"></i></button></div>
+   <div class="secondary" id="orient"><button data-c="front">正面</button><button data-c="rear">背面</button><button data-c="side">侧面</button><button data-c="iso">立体</button></div>
+   <div class="hint" id="hint"><i data-i="move"></i>拖动旋转　滚轮或双指缩放</div>
+   <div id="liveStep" hidden></div>
+   <output id="toast" hidden></output>
+   <noscript>请用启用 JavaScript 的现代浏览器离线打开本文件。</noscript>
+  </div>
+  <div class="player" aria-label="装配播放控制">
+   <div class="seekline"><span id="partidx">00</span><input type="range" aria-label="移动装配进度" min="0" max="1000" step="1" value="0" id="scrub"><span id="stepcount">13</span></div>
+   <div class="playrow">
+    <button id="restart" class="mini" title="从头重播" aria-label="从头重播"><i data-i="restart"></i></button>
+    <button id="prev" class="mini" title="上一步" aria-label="上一步"><i data-i="prev"></i></button>
+    <button id="play" class="cta" aria-label="播放装配"><i data-i="play"></i><span>播放装配</span></button>
+    <button id="next" class="mini" title="下一步" aria-label="下一步"><i data-i="next"></i></button>
+    <div class="spacer"></div>
+    <span id="clock">00:00 / 00:00</span>
+    <button id="speed" class="mini rate" title="播放速度" aria-label="更改播放速度">1×</button>
+   </div>
+  </div>
+ </div>
+ <aside aria-label="装配说明">
+  <div class="sectionrow"><div class="kicker" id="section">装配导览</div><div class="stepflank"><button id="hold" type="button" aria-pressed="false" title="开启后，每一步演示结束时暂停。按继续播放进入下一步。"><span aria-hidden="true"></span>每步停</button><button id="directory" class="jump"><i data-i="steps"></i>步骤目录<i data-i="down"></i></button></div></div>
+  <div class="details" id="details" aria-live="polite"></div>
+  <div class="asidefoot" id="asidefoot"></div>
+ </aside>
+</main>
+<footer><span><i data-i="box"></i>小爪 Mini M13 <em>·</em> 离线三维装配</span><span class="keys"><kbd>空格</kbd> 播放或暂停　 <kbd>←</kbd> <kbd>→</kbd> 切换步骤　 <kbd>R</kbd> 复位视角</span><button id="about">模型与安全说明</button></footer>
+</div>
+<dialog id="sheet" aria-labelledby="sheettitle"><div class="sheethead"><h2 id="sheettitle">零件清单</h2><button id="close" aria-label="关闭"><i data-i="close"></i></button></div><div id="sheetcontent"></div></dialog>
+<script id="data" type="application/octet-stream">__DATA__</script>
+<script id="models" type="application/octet-stream">__MODELS__</script>
+<script id="images" type="application/octet-stream">__IMAGES__</script>
+<script>/*CODE*/</script>
+</body></html>

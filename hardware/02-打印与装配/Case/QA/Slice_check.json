@@ -1,0 +1,118 @@
+{
+  "engine": "PrusaSlicer 2.9.8",
+  "check": "0.0625 mm raster of extruded centerlines. Radius 3 px with one pixel connection tolerance, whole-layer islands only. No printer-specific gcode is supplied.",
+  "arguments": [
+    "--no-binary-gcode",
+    "--export-gcode",
+    "--threads",
+    "2",
+    "--center",
+    "100,100",
+    "--nozzle-diameter",
+    "0.4",
+    "--filament-diameter",
+    "1.75",
+    "--layer-height",
+    "0.12",
+    "--first-layer-height",
+    "0.20",
+    "--perimeter-generator",
+    "arachne",
+    "--perimeters",
+    "3",
+    "--top-solid-layers",
+    "7",
+    "--bottom-solid-layers",
+    "7",
+    "--skirts",
+    "0",
+    "--fill-density",
+    "30%",
+    "--fill-pattern",
+    "rectilinear",
+    "--no-support-material",
+    "--use-relative-e-distances"
+  ],
+  "parts": {
+    "01_UI": {
+      "layer_count": 55,
+      "min_extrusion_moves": 295,
+      "final_z_mm": 6.68,
+      "bridge_infill_layers": 1,
+      "island_screen": [],
+      "filament_mm": 1103.0,
+      "stl_sha256": "bea4e69a779eb676be50299804cd782412f1abbd67b813004e2484f5de806814",
+      "warnings": []
+    },
+    "02_Thin": {
+      "layer_count": 145,
+      "min_extrusion_moves": 16,
+      "final_z_mm": 17.48,
+      "bridge_infill_layers": 0,
+      "island_screen": [],
+      "filament_mm": 1952.23,
+      "stl_sha256": "bbfdc3886b1f672635cc0c30a5cfe52c5f42d338aa12680d0db4e959337fad85",
+      "warnings": []
+    },
+    "03_Key": {
+      "layer_count": 17,
+      "min_extrusion_moves": 22,
+      "final_z_mm": 2.12,
+      "bridge_infill_layers": 0,
+      "island_screen": [],
+      "filament_mm": 10.4,
+      "stl_sha256": "20574b721e418622520f5591f4b4e11257ba395216b8d53cbc117fb072ed386a",
+      "warnings": []
+    },
+    "04_Carrier": {
+      "layer_count": 140,
+      "min_extrusion_moves": 16,
+      "final_z_mm": 16.88,
+      "bridge_infill_layers": 0,
+      "island_screen": [],
+      "filament_mm": 1587.83,
+      "stl_sha256": "67e8771c274ba724c478c54f9d2bbba77586cdd7eff1376da31cf49d1538a6d1",
+      "warnings": []
+    },
+    "05_VentDeck": {
+      "layer_count": 107,
+      "min_extrusion_moves": 16,
+      "final_z_mm": 12.92,
+      "bridge_infill_layers": 1,
+      "island_screen": [],
+      "filament_mm": 1229.76,
+      "stl_sha256": "6bded42c01c2660648fd7645bf92a41b7a85143be5abca306b7f1bb7dcb12bc4",
+      "warnings": []
+    },
+    "06_Bay": {
+      "layer_count": 147,
+      "min_extrusion_moves": 16,
+      "final_z_mm": 17.72,
+      "bridge_infill_layers": 0,
+      "island_screen": [],
+      "filament_mm": 2660.97,
+      "stl_sha256": "6a259e52ede35f6c5dce8adf91c95cdcea40985cf3ff6c505743697fbf7c4827",
+      "warnings": []
+    },
+    "07_EdgeStand": {
+      "layer_count": 53,
+      "min_extrusion_moves": 30,
+      "final_z_mm": 6.44,
+      "bridge_infill_layers": 1,
+      "island_screen": [],
+      "filament_mm": 1313.08,
+      "stl_sha256": "7525fb37ba58f67101bc779ce331745e54e96b17c3c0d5751bdc5846c55e5457",
+      "warnings": []
+    },
+    "08_PH_Fork": {
+      "layer_count": 22,
+      "min_extrusion_moves": 123,
+      "final_z_mm": 2.72,
+      "bridge_infill_layers": 1,
+      "island_screen": [],
+      "filament_mm": 289.57,
+      "stl_sha256": "19c1572971b2d71257f34f4bf3ced53552e4651c67e9bcfdf3ba5650c4fb2651",
+      "warnings": []
+    }
+  }
+}

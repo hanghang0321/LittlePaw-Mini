@@ -1,0 +1,171 @@
+{
+  "board": "a79ca7c45cdb80312a83e788a384092269561d61bfc4dbe52b914517bef1db4a",
+  "cli": "10.0.9",
+  "drc": {
+    "as_received": {
+      "ignored_checks": 0,
+      "schematic_parity": 0,
+      "unconnected_items": 0,
+      "violations": 0
+    },
+    "refilled": {
+      "ignored_checks": 0,
+      "schematic_parity": 0,
+      "unconnected_items": 0,
+      "violations": 0
+    },
+    "reopened": {
+      "ignored_checks": 0,
+      "schematic_parity": 0,
+      "unconnected_items": 0,
+      "violations": 0
+    }
+  },
+  "erc": {
+    "sheets": 9,
+    "violations": 0,
+    "builtin_disabled": [
+      "single_global_label",
+      "four_way_junction",
+      "simulation_model_issue",
+      "footprint_filter"
+    ]
+  },
+  "symbols": 131,
+  "symbol_pins": 403,
+  "non_header_sequence_changes": [
+    "M1-B_Cu.gbl",
+    "M1-F_Cu.gtl",
+    "M1-In2_Cu.g2"
+  ],
+  "IPC_D356A_reexport_matches": true,
+  "cam": {
+    "zip": "09bffa35ecf9c54e83f2d2b8fb674592982ac98d93225d9b8262c3a71b5bcc1f",
+    "board": "a79ca7c45cdb80312a83e788a384092269561d61bfc4dbe52b914517bef1db4a",
+    "order": {
+      "unique_codes": 47,
+      "placements": 131,
+      "layers": {
+        "Bottom": 101,
+        "Top": 30
+      },
+      "BOM": "fc101d7238156cfa7cbcdb7df3b66ad407d13ae17fda491fd60b62dc4784045f",
+      "CPL": "8616fc9a7a53457900a42504f746e3d57fae956f1cb8e07aa8e38b012faef1d8"
+    },
+    "members": {
+      "M1-B_Cu.gbl": "1024d8e82984cc08731620636a0df80fc9762257df7020ee91fc0fa5a862e982",
+      "M1-B_Mask.gbs": "8d78383f9fa0eb320e237c7fbf442414a67eafdbf03be32905f8db7f01202100",
+      "M1-B_Paste.gbp": "7c5e7f2b1557a0ffd940b3484572751f20e249e1834d179a23e3bed683538cd8",
+      "M1-B_Silkscreen.gbo": "ab8c4994dde3a43d1822fb023d158780e33d9793c1f6664945756ff862ee27bb",
+      "M1-Edge_Cuts.gm1": "4e94d4a28d1cd9f8ed670c825898d6ce6a1b02b3b0c7e7bb56ba580d4db358b8",
+      "M1-F_Cu.gtl": "af6ca9e8b69a46377a15c6c20a9ff281093bd134b780487741b22b93d815a8b6",
+      "M1-F_Mask.gts": "2e43070860dfa7c0b597672aa6c216a2c36b851613e26082102c68dceebf7404",
+      "M1-F_Paste.gtp": "914350c8720b64d088360320044cb0dbe7e8f1d5cd08704618d1df84af2a8599",
+      "M1-F_Silkscreen.gto": "9de0d2e9f18a27bf5cc3602fe748e1dc517e965e8d1bca5b808ac0ea1b7668f8",
+      "M1-In1_Cu.g1": "3a120fe6f41c63dccafe7442616a7f648c00184b6cd22a4ae818535978e1e9da",
+      "M1-In2_Cu.g2": "2a41cd2462de27df4198a746c0fc12ce0912aa60961eab90b45e5d192f6531ee",
+      "M1-NPTH.drl": "905329a7c44da43cb5fc87c5e94ea6e9aefbe3080d6d2d65620853411d60d0d4",
+      "M1-PTH.drl": "a2937e50e7893dd45ee53ae7d9bb8bea91df28c8d2299472b907a6c05e23cee5"
+    },
+    "outline": {
+      "bounds": [
+        0.0,
+        0.0,
+        80.0,
+        80.0
+      ],
+      "area_mm2": 5921.9428,
+      "windows": 4,
+      "web_mm": 5
+    },
+    "drills": {
+      "plated": 119,
+      "via": 115,
+      "NPTH": 10,
+      "min_gap": 0.402086
+    },
+    "*.gtl": {
+      "area": 4071.7098,
+      "board_only_mm2": 528.7473,
+      "to_edge": 0.300498,
+      "min_gap": 0.106409,
+      "npth_gap": 0.2065,
+      "frame_copper": 5
+    },
+    "*.g1": {
+      "area": 4185.6564,
+      "board_only_mm2": 645.8349,
+      "to_edge": 0.300497,
+      "min_gap": 0.145499,
+      "npth_gap": 0.2065,
+      "frame_copper": 1
+    },
+    "*.g2": {
+      "area": 4107.199,
+      "board_only_mm2": 567.3775,
+      "to_edge": 0.300497,
+      "min_gap": 0.106262,
+      "npth_gap": 0.2065,
+      "frame_copper": 1
+    },
+    "*.gbl": {
+      "area": 4077.3071,
+      "board_only_mm2": 534.3446,
+      "to_edge": 0.300498,
+      "min_gap": 0.105,
+      "npth_gap": 0.2065,
+      "frame_copper": 5
+    },
+    "*.gts": {
+      "web": 0.2,
+      "via_edge": 0.235412,
+      "windows": 142
+    },
+    "*.gbs": {
+      "web": 0.2,
+      "via_edge": 0.23,
+      "windows": 302
+    },
+    "*.gtp": {
+      "apertures": 128,
+      "area": 87.81709
+    },
+    "*.gbp": {
+      "apertures": 294,
+      "area": 104.32868
+    },
+    "*.gto": {
+      "to_opening": 0.2
+    },
+    "*.gbo": {
+      "to_opening": 0.175
+    },
+    "different_from_board_mm2": {
+      "*.gtl": 1.85e-06,
+      "*.g1": 0.0,
+      "*.g2": 3e-07,
+      "*.gbl": 0.0,
+      "*.gts": 0.0,
+      "*.gbs": 0.0,
+      "*.gtp": 0.0,
+      "*.gbp": 0.0,
+      "*.gto": 0.0,
+      "*.gbo": 0.0
+    },
+    "nets": {
+      "net_count": 121,
+      "physical_pads": 420,
+      "opens": 0,
+      "shorts": 0,
+      "floating": 0,
+      "via_in_exposed_land": 0,
+      "min_annulus": 0.124983
+    }
+  },
+  "erc_additional": {
+    "ignored": [],
+    "types": {
+      "single_global_label": 37
+    }
+  }
+}

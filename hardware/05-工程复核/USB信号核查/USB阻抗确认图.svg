@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1080" viewBox="0 0 1400 1080">
+<rect x="0" y="0" width="1400" height="1080" rx="0" fill="#f1f5f3"/>
+<rect x="0" y="0" width="1400" height="125" rx="0" fill="#183f3b"/>
+<text x="42" y="54" font-size="30" font-weight="700" text-anchor="start" fill="#ffffff" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">小爪 Mini M1　/　M13　 USB 2.0 全速差分阻抗确认图</text>
+<text x="1358" y="54" font-size="19" font-weight="400" text-anchor="end" fill="#cbdfdc" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">工程回签用　·　尺寸 mm</text>
+<text x="42" y="98" font-size="18" font-weight="400" text-anchor="start" fill="#cfebe4" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">生产包 SHA-256　09bffa35ecf9c54e83f2d2b8fb674592982ac98d93225d9b8262c3a71b5bcc1f</text>
+<rect x="35" y="145" width="1330" height="170" rx="13" fill="#ffffff"/>
+<text x="57" y="185" font-size="18" font-weight="700" text-anchor="start" fill="#526e6a" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">目标</text>
+<text x="160" y="188" font-size="26" font-weight="700" text-anchor="start" fill="#137365" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">90 Ω ±10% 差分</text>
+<text x="435" y="185" font-size="20" font-weight="700" text-anchor="start" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">L1 正面走线，以 L2 连续地平面作参考。仅供评估与回签，实板阻抗尚未验证。</text>
+<text x="57" y="227" font-size="18" font-weight="700" text-anchor="start" fill="#526e6a" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">叠层</text>
+<text x="160" y="227" font-size="19" font-weight="400" text-anchor="start" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">四层 FR-4　/　总厚 1.20　/　拟用 3313　/　L1 信号、L2 地、L3 电源与信号、L4 信号</text>
+<text x="57" y="267" font-size="18" font-weight="700" text-anchor="start" fill="#526e6a" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">网名</text>
+<text x="160" y="267" font-size="18" font-weight="400" text-anchor="start" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">D+　J2.A6、B6 → D_P → R29 → USB_P → U4.14　　　D−　J2.A7、B7 → D_N → R24 → USB_N → U4.13</text>
+<text x="160" y="298" font-size="16" font-weight="400" text-anchor="start" fill="#526e6a" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">板上两线均经过 D1 保护区及靠近 U4 的 22 Ω 串阻，数据线不换层。位置以本版生产包为准。</text>
+<text x="40" y="359" font-size="22" font-weight="700" text-anchor="start" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">01　D_P 与 D_N 共用主干的平行段</text>
+<text x="1355" y="357" font-size="16" font-weight="400" text-anchor="end" fill="#526e6a" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">斜段间距按法向测量。下表按铜边间距分组，不含焊盘加宽。</text>
+<rect x="35" y="378" width="785" height="315" rx="10" fill="#ffffff"/>
+<rect x="35" y="378" width="785" height="43" rx="8" fill="#137365"/>
+<text x="119" y="406" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">两根线宽</text>
+<text x="253" y="406" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">铜边间距</text>
+<text x="390" y="406" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">中心距</text>
+<text x="551" y="406" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">覆盖总长</text>
+<text x="723" y="406" font-size="17" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">区间数</text>
+<text x="119" y="450" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.150</text>
+<text x="253" y="450" font-size="18" font-weight="700" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.147</text>
+<text x="390" y="450" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.297</text>
+<text x="551" y="450" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">2.503</text>
+<text x="723" y="450" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">1</text>
+<rect x="37" y="466" width="781" height="43" rx="0" fill="#e9f4ef"/>
+<text x="119" y="494" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.150</text>
+<text x="253" y="494" font-size="18" font-weight="700" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.204</text>
+<text x="390" y="494" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.354</text>
+<text x="551" y="494" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.354</text>
+<text x="723" y="494" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">1</text>
+<text x="119" y="538" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.150</text>
+<text x="253" y="538" font-size="18" font-weight="700" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.218</text>
+<text x="390" y="538" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.368</text>
+<text x="551" y="538" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.962</text>
+<text x="723" y="538" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">1</text>
+<rect x="37" y="554" width="781" height="43" rx="0" fill="#e9f4ef"/>
+<text x="119" y="582" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.150</text>
+<text x="253" y="582" font-size="18" font-weight="700" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.220</text>
+<text x="390" y="582" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.370</text>
+<text x="551" y="582" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.740</text>
+<text x="723" y="582" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">1</text>
+<text x="119" y="626" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.150</text>
+<text x="253" y="626" font-size="18" font-weight="700" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.350</text>
+<text x="390" y="626" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.500</text>
+<text x="551" y="626" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">4.440</text>
+<text x="723" y="626" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">4</text>
+<rect x="37" y="642" width="781" height="43" rx="0" fill="#e9f4ef"/>
+<text x="119" y="670" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.150</text>
+<text x="253" y="670" font-size="18" font-weight="700" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.352</text>
+<text x="390" y="670" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.502</text>
+<text x="551" y="670" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">0.976</text>
+<text x="723" y="670" font-size="18" font-weight="400" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">1</text>
+<rect x="839" y="378" width="526" height="315" rx="12" fill="#ffffff"/>
+<text x="867" y="414" font-size="19" font-weight="700" text-anchor="start" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">L1 / L2 截面示意</text>
+<text x="1337" y="414" font-size="15" font-weight="400" text-anchor="end" fill="#526e6a" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">非等比例</text>
+<rect x="865" y="525" width="475" height="55" rx="0" fill="#ebede1"/>
+<rect x="865" y="580" width="475" height="13" rx="0" fill="#568972"/>
+<rect x="865" y="507" width="56" height="18" rx="0" fill="#b58241"/>
+<rect x="983" y="507" width="77" height="18" rx="0" fill="#b58241"/>
+<rect x="1123" y="507" width="77" height="18" rx="0" fill="#b58241"/>
+<rect x="1283" y="507" width="57" height="18" rx="0" fill="#b58241"/>
+<text x="893" y="500" font-size="15" font-weight="400" text-anchor="middle" fill="#526e6a" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">地</text>
+<text x="1022" y="500" font-size="15" font-weight="400" text-anchor="middle" fill="#526e6a" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">D+</text>
+<text x="1161" y="500" font-size="15" font-weight="400" text-anchor="middle" fill="#526e6a" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">D−</text>
+<text x="1310" y="500" font-size="15" font-weight="400" text-anchor="middle" fill="#526e6a" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">地</text>
+<path d="M983 467L983 489" fill="none" stroke="#137365" stroke-width="1.5"/>
+<path d="M1060 467L1060 489" fill="none" stroke="#137365" stroke-width="1.5"/>
+<path d="M1123 467L1123 489" fill="none" stroke="#137365" stroke-width="1.5"/>
+<path d="M1200 467L1200 489" fill="none" stroke="#137365" stroke-width="1.5"/>
+<path d="M983 470L1060 470" fill="none" stroke="#137365" stroke-width="1.5"/>
+<text x="1021.5" y="462" font-size="17" font-weight="700" text-anchor="middle" fill="#137365" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">W</text>
+<path d="M1060 470L1123 470" fill="none" stroke="#137365" stroke-width="1.5"/>
+<text x="1091.5" y="462" font-size="17" font-weight="700" text-anchor="middle" fill="#137365" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">S</text>
+<path d="M1123 470L1200 470" fill="none" stroke="#137365" stroke-width="1.5"/>
+<text x="1161.5" y="462" font-size="17" font-weight="700" text-anchor="middle" fill="#137365" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">W</text>
+<text x="1102" y="561" font-size="16" font-weight="700" text-anchor="middle" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">请回签介质厚度和有效 Dk</text>
+<text x="1102" y="618" font-size="16" font-weight="700" text-anchor="middle" fill="#137365" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">L2 参考地</text>
+<text x="867" y="654" font-size="16" font-weight="400" text-anchor="start" fill="#526e6a" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">W 为线宽，S 为两线铜边间距。</text>
+<text x="867" y="677" font-size="16" font-weight="400" text-anchor="start" fill="#526e6a" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">L1 地边净距沿路径变化，最小约 0.117。</text>
+<rect x="35" y="714" width="1330" height="170" rx="12" fill="#ffffff"/>
+<text x="57" y="750" font-size="21" font-weight="700" text-anchor="start" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">02　局部结构请单独评估</text>
+<text x="58" y="787" font-size="18" font-weight="400" text-anchor="start" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">J2 扇入和串阻后有 0.160 线宽。汇合区、D1 焊盘、串阻焊盘及 U4 引出均非理想等间距平行段。</text>
+<text x="58" y="818" font-size="18" font-weight="400" text-anchor="start" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">D+ 两触点板内连线 3.383，D− 为 2.896。工艺补偿不可改变拓扑、孔位、器件焊盘、阻焊、钢网或整框坐标。</text>
+<text x="58" y="853" font-size="18" font-weight="700" text-anchor="start" fill="#a25011" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">请反馈各段阻抗预测、成品上下线宽与间距、铜厚、阻焊、介质和允许调整量。如需改图或无法管控，请先暂停并回签。</text>
+<rect x="35" y="902" width="1330" height="147" rx="12" fill="#e1eee8"/>
+<text x="57" y="941" font-size="21" font-weight="700" text-anchor="start" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">03　工程回复栏</text>
+<text x="58" y="984" font-size="17" font-weight="400" text-anchor="start" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">实选叠层 _____________　L1 到 L2 介厚 __________　成品铜厚 __________　阻焊厚度 __________　Dk __________</text>
+<text x="58" y="1024" font-size="17" font-weight="400" text-anchor="start" fill="#183f3b" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif">阻抗预测与管控范围 _______________________　测试条 / TDR 结果 ______________________　签认及日期 __________________</text>
+</svg>

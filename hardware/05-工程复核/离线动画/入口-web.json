@@ -1,0 +1,26 @@
+{
+  "sha256": "f1d99dcce7cce5a1dfef0e5ae42518ddcd83a4593e1b6f4d1fb95faed8ad0f67",
+  "browser": "Chrome",
+  "version": "159.0.8154.110",
+  "width_checks": {
+    "719": 0,
+    "720": 0,
+    "768": 0,
+    "821": 0,
+    "865": 0,
+    "905": 0,
+    "980": 0,
+    "1024": 0,
+    "1140": 0,
+    "1366": 0,
+    "1440": 0,
+    "1920": 0
+  },
+  "models": 2,
+  "poses": 3,
+  "grouped_placements": 131,
+  "sku": 47,
+  "local_input_checks": 8,
+  "errors": [],
+  "external": []
+}

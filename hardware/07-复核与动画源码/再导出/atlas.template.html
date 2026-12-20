@@ -1,0 +1,249 @@
+<!doctype html><html lang="zh-Hans"><head>
+<meta charset="utf-8"><title>小爪 M13 · 贴装与布线核对</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'"><link rel="icon" href="data:,">
+<style>
+:root{--fg:#143e36;--lite:#647972;--bg:#f4f6f2;--line:#dce5de;--primary:#086452;--chip:#e4f0ea;color-scheme:light}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.58 "Segoe UI","Microsoft YaHei",sans-serif}b,h1,h2{font-weight:700}h1,h2,p,dl{margin:0}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer;border:1px solid var(--line);border-radius:10px;background:white;padding:7px 11px;font-weight:600}button:hover,button[aria-pressed=true],button[aria-current=true]{background:var(--chip);color:var(--primary);border-color:#93c7ac}button:focus-visible,a:focus-visible{outline:3px solid #eca956;outline-offset:1px}button:disabled{opacity:.48;cursor:default}a{color:#036452;text-decoration:none}a:hover{text-decoration:underline}small,dt,.quiet{font-size:12px;color:var(--lite)}.mono,code,output{font-family:Consolas,monospace;font-variant-numeric:tabular-nums}main{margin:0 auto;max-width:1760px;padding:0 clamp(12px,2.6vw,52px) 16px}.top,.bar,nav,footer,.flex,.switch,.jump{display:flex;align-items:center;gap:9px}.top{height:78px;gap:15px}.brand{font-weight:bold;color:white;background:var(--primary);border-radius:13px;padding:7px 12px}.top h1{font-size:20px;letter-spacing:.5px}.sp{flex:1}.top a{font-weight:600}
+.layout{display:grid;grid-template-columns:242px 1fr minmax(315px,26%);gap:15px;height:clamp(658px,calc(100dvh - 143px),1030px)}
+section,aside,.view{background:white;border:1px solid var(--line);border-radius:18px;min-width:0;overflow:auto;scrollbar-width:thin}section,.view{display:flex;flex-direction:column;overflow:hidden}section h2,aside h2{font-size:16px}.row,.head{padding:16px;border-bottom:1px solid var(--line)}.bar,.flex{justify-content:space-between}.row .bar{margin-bottom:10px}.row input{border:1px solid #cfdbd2;border-radius:10px;width:100%;background:#fbfcf9;padding:9px 10px;font-size:13px}.jump{gap:4px;margin-top:9px}.jump button{font-size:12px;padding:4px 4px;white-space:nowrap;min-width:0;flex:1}.scroll{flex:1;overflow-y:auto;scrollbar-width:thin}.item{display:grid;grid-template-columns:48px 1fr 20px;text-align:left;align-items:center;width:100%;gap:6px;padding:10px 12px;border-radius:0;border-width:0 0 1px;border-color:#edf1ed}.item span{min-width:0}.item i{font-style:normal;color:var(--lite);font-size:11px}.item b{font-size:14px}.item em,.item small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.item em{font:12px/1.45 'Segoe UI',sans-serif}.item small{font-size:11px;font-weight:400}.item[aria-current=true]{box-shadow:inset 4px 0 var(--primary)}nav{padding:12px 13px;justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid var(--line)}.switch{background:#edf2ee;padding:3px;border-radius:10px;gap:1px}.switch button{background:transparent;padding:6px 11px;border:0;font-size:13px;border-radius:8px}.switch button[aria-pressed=true]{color:white;background:var(--primary)}.stage{position:relative;flex:1;min-height:360px;background:radial-gradient(#d9e2da 1px,transparent 1px) 0 0 / 17px 17px,#eaf0eb}canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair;user-select:none}.hud,.zoom{position:absolute;display:flex;gap:5px}.hud{left:12px;top:12px;gap:8px;flex-wrap:wrap;pointer-events:none}.hud span{font-weight:600;font-size:12px;border-radius:7px;color:white;background:#134b40d9;padding:4px 9px}.hud #signal{background:#ffd998;color:#774406}.zoom{right:10px;bottom:12px;flex-direction:column}.zoom button{padding:5px;width:36px;font-size:16px;background:#fffffff4}.zoom button:last-child{font-size:12px;padding:8px 1px}.readout{position:absolute;left:10px;bottom:10px;pointer-events:none;font-size:12px;background:#ffffffdf;padding:4px 9px;border-radius:6px}.settings{padding:10px 13px}.settings .bar{flex-wrap:wrap;gap:6px}.settings button{padding:6px 9px;font-size:12px}.settings small{display:block;margin-top:8px}.head{background:#f8fbf8}.ref{font-size:27px}.mpn{font-size:15px;font-weight:600;overflow-wrap:anywhere}.head a{font-size:13px}.fact{padding:15px 17px 0}.fact dl{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:13px}.fact dd{margin:2px 0 0;font-size:14px;font-weight:600;overflow-wrap:anywhere}.fact p{margin:10px 0;font-size:13px}.warn{border:1px solid #f1d4a4;background:#fff5df;color:#73421c;padding:10px 12px;border-radius:10px}.pinbox{padding:12px 16px 14px;border-top:1px solid var(--line)}.pinbox .bar{margin-bottom:9px}.pinbox .bar button{font-size:12px}.pinbox .pin{display:grid;grid-template-columns:55px 1fr 90px;gap:4px;align-items:center;width:100%;border-radius:8px;padding:6px 8px;text-align:left;font-weight:500;color:var(--fg);margin-top:4px;overflow-wrap:anywhere}.pin small{text-align:right}.pin b{font-size:13px}.pin.current{background:#ffe9bc;border-color:#e3a141}.note{font-size:12px;margin:5px 0;color:var(--lite)}.dot{border-radius:50%;height:9px;width:9px;display:inline-block;vertical-align:baseline;margin:0 5px 0 2px}.pinmembers{margin-top:11px;line-height:2}.pinmembers button{font-size:12px;padding:3px 7px;margin:3px 3px 0 0}
+footer{min-height:58px;justify-content:space-between;flex-wrap:wrap;font-size:12px;color:var(--lite)}#net{max-width:190px;font:13px Consolas,monospace;padding:8px 9px}.empty{padding:16px 15px;color:var(--lite)}
+@media(max-width:1170px){.layout{grid-template-columns:205px 1fr 294px;gap:10px}.switch button{padding:6px 8px}.top small{display:none}main{padding-inline:13px}.jump{gap:2px}.row{padding-inline:10px}.jump button{padding-inline:2px;font-size:11px}.head,.fact,.pinbox{padding:13px}.stage{min-height:288px}.pinbox .pin{grid-template-columns:47px 1fr 74px}.item{padding:9px 8px}}
+@media(max-width:960px){.layout{grid-template-columns:minmax(0,1fr) 280px;height:auto;grid-template-rows:clamp(548px,74vh,760px) 272px}.view{grid-column:1;grid-row:1}aside{grid-column:2;grid-row:1}section{grid-column:1/-1;grid-row:2}.scroll{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));align-content:start}.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px}.row input{max-width:240px}.jump button{padding:4px 6px}.row .bar,.jump{margin:0}.row .bar{gap:12px}.top h1{font-size:18px}}
+@media(max-width:740px){.layout{display:flex;flex-direction:column;gap:12px}.view{order:1;flex:none;min-height:560px;height:75dvh}aside{order:3;max-height:none}section{order:2;height:251px}.top{gap:9px;min-height:60px;height:auto;padding:15px 0;flex-wrap:wrap}.top h1{font-size:16px}.brand{font-size:12px}.top a{font-size:12px}.pinbox .pin{grid-template-columns:55px 1fr 90px}.scroll{grid-template-columns:1fr 1fr}.row .bar{display:none}.row input{max-width:100%}.row{gap:6px}.jump{width:100%;justify-content:space-between}.item{grid-template-columns:42px 1fr 15px;font-size:11px;gap:3px}nav{gap:6px;padding:9px}.pinbox{padding:12px 16px}.item small{font-size:10px}.switch button{font-size:12px}.settings{padding:8px}.settings small{font-size:11px}.hud{top:7px;left:8px;right:8px}.hud span{font-size:11px}footer{padding-top:14px}.readout{font-size:11px}.top .sp{display:none}.settings button{padding:6px 7px}#net{max-width:125px}main{padding-inline:9px}.top h1{flex:1 0 52%}.top{column-gap:14px;row-gap:8px}.top a{font-size:13px}.jump{gap:7px}.jump button{font-size:12px}.top .sp{display:block;flex-basis:100%;height:0;margin:-6px}}
+</style></head>
+<body><main>
+<div class="top"><span class="brand">小爪 M13</span><h1>贴装与布线核对</h1><small>M1 · 131 个器件　·　47 种物料　·　121 个网络</small><div class="sp"></div><a href="PCB-top.png">正面渲染</a><a href="PCB-bottom.png">背面渲染</a><a href="LittlePaw-Mini-M1.pdf">原理图</a></div>
+<div class="layout">
+<section><div class="row"><div class="bar"><h2>器件</h2><small id="count"></small></div>
+<input id="find" type="search" autocomplete="off" spellcheck="false" placeholder="搜位号、型号、网名或 C 码" aria-label="筛选元件">
+<div class="jump"><button data-j="J1">电池</button><button data-j="H3">喇叭</button><button data-j="J2">USB</button><button data-j="U4">模组</button><button data-j="MIC1">收音</button></div>
+</div><div class="scroll" id="list"></div></section>
+<div class="view">
+<nav><div class="switch" aria-label="铜层"><button data-l="0">L1 正面</button><button data-l="1">L2 地</button><button data-l="2">L3 电源</button><button data-l="3">L4 背面</button></div>
+<select id="net" aria-label="高亮网络"></select></nav>
+<div class="stage" id="stage">
+<canvas id="map" aria-label="PCB 实铜与贴装示意。可拖动和缩放，点选器件或铜皮查看详情。"></canvas>
+<div class="hud"><span id="direct"></span><span id="signal"></span></div>
+<div class="zoom"><button id="plus" title="放大">+</button><button id="minus" title="缩小">−</button><button id="home">全图</button></div>
+<output id="xy" class="readout"></output></div>
+<div class="settings">
+<div class="bar"><div class="flex" style="flex-wrap:wrap;gap:6px"><button id="parts">元件</button><button id="silk">丝印</button><button id="paste">钢网</button><button id="panel">工艺框</button></div><button id="flip">背面直视</button></div>
+<small>点器件看焊脚，点铜皮追网络。滚轮或双指缩放，拖动平移，双击复位。<br>坐标始终从整框左下量起。<i class="dot" style="background:#ffae48"></i>对位脚　<i class="dot" style="background:#d7b45e"></i>开窗　<i class="dot" style="background:#bc83dc"></i>钢网</small>
+</div></div>
+<aside id="focus"></aside>
+</div>
+<footer><span>由生产 Gerber、CPL、焊盘表与原理图生成，外框 80 × 80 mm。示意轮廓有简化，制板以 01-JLC 原件为准。</span><span>图形底面翻转仅供观察。勿再镜像 CPL，首件请确认工厂贴片预览。</span></footer>
+</main>
+<script type="application/json" id="raw">__PAYLOAD__</script><script>
+
+'use strict'
+const z=JSON.parse(document.getElementById('raw').textContent)
+const $=id=>document.getElementById(id),all=s=>[...document.querySelectorAll(s)]
+const cv=$('map'),p=cv.getContext('2d'),stage=$('stage')
+const apps=z.parts.sort((a,b)=>a.r.localeCompare(b.r,'en',{numeric:true})), nets=z.nets
+const ref=r=>apps.find(a=>a.r===r)
+const safe=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const mm=n=>Number(n.toFixed(4))
+const tip={J1:'电池座 PH 2.0。1 包正，2 温感，3 包负。按胶壳腔号和厂家确认图逐脚测量。先断 USB，再插电池。',H3:'扬声器 1.25。1 黑负，2 红正。SPK_N 与 SPK_P 都是有源输出，任一端都不能接地。',J2:'USB-C 口朝板下。核实外壳四个金属化槽上锡和两枚非金属定位孔。',MIC1:'右侧顶进音。核对 1 脚与偏置声孔，禁止吸嘴、清洗和胶层遮挡。',MIC2:'左侧顶进音。核对 1 脚与偏置声孔，禁止吸嘴、清洗和胶层遮挡。',U4:'天线朝框顶，超出板边 6.40 mm。正面末炉，模组只回流一次。吸嘴避开凸起。',LED1:'1 脚为阳极，2 脚为阴极 K。贴装前核对卷带方向。',D1:'按器件图核对未键合脚。2 脚与 5 脚处于 D_P 线路。',Key4:'正面直视右侧 BOOT。装好键帽后须自行回弹。',Key5:'正面直视左侧 RST。装好后不得持续拉低 EN。',U1:'单节 4.20 V 充电与电源路径。查 1 脚和散热焊盘。无电池时先测 CE_N 禁充。',U2:'升降压至 V33。核实 LX1、LX2、L1、FB 和 3.3 V 输出。',U3:'模拟 LDO。实测 A30 约 3.0 V，核实启动次序和纹波。',U5:'电池温度窗口比较。按工装表核对，禁止用真电池做短路试验。',U6:'ES8311 音频播放。核对 1 脚和底部焊盘，7 位 I²C 地址 0x18。',U7:'桥接 D 类功放。使能应在复位期间保持低电平。',U8:'ES7210 四通道采集。核对 1 脚和底部焊盘，7 位 I²C 地址 0x40。'}
+const path=x=>new Path2D(x||'')
+const geo=Object.fromEntries(['frame','pcb','tool','holes'].map(k=>[k,path(z[k])]))
+const lyrs=z.layers.map(o=>Object.fromEntries(Object.entries(o).map(([k,v])=>[k,k==='c'?Object.entries(v).map(([n,s])=>[+n,path(s)]):path(v)])))
+const tog={parts:true,silk:true,flip:true,paste:false,panel:false}
+let a=ref('J1'),layer=3,net=-1,pin='',cx=11.7,cy=12.3,zoom=1,width=0,height=0,ratio=1,sc=1,raf=0,recent=''
+const rev=()=>layer===3&&tog.flip
+function pos(x,y){return [width/2+(x-cx)*(rev()?-sc:sc),height/2+(y-cy)*sc]}
+function world(x,y){return [cx+(x-width/2)/(rev()?-sc:sc),cy+(y-height/2)/sc]}
+function show(q,k){q.setAttribute('aria-pressed',String(k))}
+function inside(x,y,u){let [l,t,r,b]=u.rect;return x>=l && x<=r && y>=t && y<=b}
+function rounded(l,t,w,h,r,col,edge,sw){
+ p.beginPath();if(p.roundRect)p.roundRect(l,t,w,h,Math.min(r,w*.5,h*.5));else p.rect(l,t,w,h)
+ if(col){p.fillStyle=col;p.fill()}if(edge){p.strokeStyle=edge;p.lineWidth=sw;p.stroke()}
+}
+function dot(x,y,r,c,e=null,w=0){
+ p.beginPath();p.arc(x,y,r,0,2*Math.PI);p.fillStyle=c;p.fill()
+ if(e){p.strokeStyle=e;p.lineWidth=w;p.stroke()}
+}
+function fill(path,c){if(!path)return;p.fillStyle=c;p.fill(path,'evenodd')}
+function word(t,x,y,size,c,stroke){
+ p.save();p.translate(x,y);if(rev())p.scale(-1,1)
+ p.font='bold '+(size*100)+'px Consolas,monospace';p.scale(.01,.01);p.textAlign='center';p.textBaseline='middle'
+ if(stroke){p.lineJoin='round';p.strokeStyle=stroke;p.lineWidth=18*size;p.strokeText(t,0,0)}
+ p.fillStyle=c;p.fillText(t,0,0);p.restore()
+}
+function draw(){
+ raf=0
+ const side=lyrs[layer],outside=layer===0||layer===3,on=net>=0
+ const unit=tog.panel?84:29,high=tog.panel?84:layer===0&&tog.parts?39.1:32.4
+ sc=zoom*Math.min((width-30)/unit,(height-56)/high)
+ p.setTransform(ratio,0,0,ratio,0,0);p.clearRect(0,0,width,height)
+ p.save();p.translate(width/2,height/2);p.scale(rev()?-sc:sc,sc);p.translate(-cx,-cy)
+ const bg=tog.panel?geo.frame:geo.pcb
+ fill(bg,'#123e37')
+ const bcol=on?'#376059':['#348275','#4f9295','#647c9b','#348275'][layer]
+ if(tog.panel)fill(side.rail,bcol)
+ for(let [n,c]of side.c)if(n!==net)fill(c,bcol)
+ if(outside){
+  const m=on?'#9a9870':'#dcba69';fill(side.mask,m);if(tog.panel)fill(side.maskRail,m)
+ }
+ for(let [n,c]of side.c)if(n===net)fill(c,'#ffbd44')
+ if(outside&&tog.silk){fill(side.silk,'#fefff8');if(tog.panel)fill(side.silkRail,'#fefff8')}
+ if(outside&&tog.paste){fill(side.paste,'#df9afaaf');if(tog.panel)fill(side.pasteRail,'#df9afaaf')}
+ fill(geo.holes,'#0a2623');if(tog.panel)fill(geo.tool,'#eaf0eb')
+ p.lineWidth=.7/sc;p.strokeStyle='#062d2fc0';p.stroke(bg)
+ if(tog.panel){
+  p.save();p.lineWidth=1.15/sc;p.strokeStyle='#eaf8dc';p.setLineDash([.65,.45]);p.stroke(geo.pcb);p.restore()
+ }
+ if(outside&&tog.parts){
+  for(let u of apps)if(u.l===layer){
+   const [l,t,r,b]=u.rect,w=r-l,h=b-t,act=a===u,found=on&&u.pads.some(v=>v[2]===net)
+   rounded(l,t,w,h,.11,act?'#17342f47':found?'#58391d30':on?'#0d292734':u.r==='U4'?'#304845b3':'#112d2bb6',act?'#ffcb61':found?'#f6af50':'#9bcbbc',act?2.4/sc:Math.min(.05,1/sc))
+   if(u.r==='U4'){
+    rounded(l+.06,t+.08,w-.12,6.18,.22,'#204c48','#639b8a',1/sc)
+    if(sc>8)word('ANT    6.40',11.7,-3.2,.91,'#c8e9d7','#1e5346')
+   }
+   if(!act&&(!on||found)){
+    const size=Math.min(.76,h*.54,w/(u.r.length*.65+.2))
+    if(size*sc>7.5 || (found&&size*sc>5))word(u.r,(l+r)/2,(t+b)/2,size,found?'#ffcf87':'#f2fff7','#153a37')
+   }
+  }
+ }
+ if(a.l===layer){
+  for(const [id,fn,n,x,y,w,h,r]of a.pads){
+   const hit=id===pin,mark=id===a.pin
+   rounded(x-w/2,y-h/2,w,h,r,hit?'#ffe39f9c':null,hit?'#fff4c7':mark?'#ffb859':'#f4fdeb75',Math.max(.018,(hit?1.65:.82)/sc))
+   if(mark&&tog.parts)dot(x,y,Math.max(.075,3.1/sc),'#ffa336','#fff7da',1.4/sc)
+   if((a.pads.length<7||sc>=33)&&Math.min(w,h)*sc>10){
+    let size=Math.min(.38,h*.62,w/(id.length*.7+.1))
+    if(size*sc>7)word(id,x,y,size,'#172e28','#fff4cc')
+   }
+  }
+ }
+ if(on)for(let [x,y,n]of z.via)if(n===net)dot(x,y,.117,'#4b3000','#fff0ae',.031)
+ p.restore()
+ if(a.l===layer&&tog.parts){
+  let [x,y]=pos(a.pick[0]-28.3,55-a.pick[1]),[l,t,r,b]=a.rect
+  let length=a.r.length*8+20,lv=x<(width-85)?1:-1
+  const center=y+((y>76)?-1:1)*Math.min(76,Math.max(27,(b-t)/2*sc+15))
+  const hx=x+lv*Math.min(75,Math.max(30,(r-l)/2*sc+12))
+  if(x>=0&&x<=width&&y>=0&&y<=height){
+   const lx=Math.min(width-length-6,Math.max(6,lv===1?hx:hx-length))
+   p.strokeStyle='#f9c066';p.lineWidth=1.8;p.beginPath();p.moveTo(x,y);p.lineTo(hx,center);p.lineTo(lx+length*.5,center);p.stroke()
+   dot(x,y,3.3,'#162d23','#fff4ca',1.3)
+   rounded(lx,center-12,length,24,6,'#ffe0a2','#836137',1)
+   p.font='bold 14px Consolas,monospace';p.textAlign='center';p.textBaseline='middle';p.fillStyle='#482806';p.fillText(a.r,lx+length/2,center+.3)
+  }
+ }
+ $('xy').textContent=recent||('整框 X '+mm(a.pick[0])+'  Y '+mm(a.pick[1])+' mm')
+}
+function paint(){if(!raf)raf=requestAnimationFrame(draw)}
+function resize(){width=stage.clientWidth;height=stage.clientHeight;ratio=Math.min(devicePixelRatio||1,2);cv.width=width*ratio;cv.height=height*ratio;draw()}
+function reset(){cx=11.7;cy=tog.panel?15:layer===0&&tog.parts?12.3:15;zoom=1;recent='';draw()}
+function magnify(k,x=width/2,y=height/2){
+ const [a,b]=world(x,y),old=zoom;zoom=Math.min(tog.panel?28:12,Math.max(1,zoom*k))
+ cx=a+(cx-a)*old/zoom;cy=b+(cy-b)*old/zoom
+ if(zoom===1)reset();else draw()
+}
+function mark(){
+ all('button[data-l]').forEach(e=>show(e,+e.dataset.l===layer))
+ for(const id in tog)show($(id),tog[id])
+ for(const id of ['parts','paste','silk'])$(id).disabled=layer!==0&&layer!==3
+ $('flip').disabled=layer!==3;$('flip').textContent=tog.flip?'背面直视':'背面透视'
+ $('net').value=String(net);$('direct').textContent=['L1  ·  正面','L2  ·  正面透视','L3  ·  正面透视',rev()?'L4  ·  背面直视':'L4  ·  正面透视'][layer]
+ $('signal').hidden=net<0;$('signal').textContent=net<0?'':nets[net]+(lyrs[layer].c.some(v=>v[0]===net)?'':' · 本层无铜')
+ const d=document.documentElement.dataset;d.layer=layer+1;d.ref=a.r;d.net=nets[net]||'';d.mirrored=String(rev())
+ for(let e of all('[data-r]'))e.setAttribute('aria-current',String(e.dataset.r===a.r))
+ paint()
+}
+
+function select(r,retain=false,center=true){
+ a=ref(r);layer=a.l;pin='';if(!retain)net=-1
+ tog.parts=true;recent=''
+ if(center){if(zoom>1.12){cx=a.pick[0]-28.3;cy=55-a.pick[1]}else reset()}
+ mark();card();$('focus').scrollTop=0
+ const row=document.querySelector('[data-r="'+r+'"]')
+ if(row){const y=row.getBoundingClientRect(),w=$('list').getBoundingClientRect()
+ if(y.top<w.top||y.bottom>w.bottom)$('list').scrollTop+=y.top-w.top-w.height*.35}
+}
+function filter(){
+ const q=$('find').value.trim().toUpperCase()
+ let list=apps.filter(u=>[u.r,u.code,u.m,u.pkg,tip[u.r]||'',...u.pads.map(v=>nets[v[2]])].some(k=>k.toUpperCase().includes(q)))
+ if(q)list.sort((u,v)=>Number(v.r.toUpperCase()===q)-Number(u.r.toUpperCase()===q))
+ $('count').textContent=list.length+' / 131'
+ $('list').innerHTML=list.map(u=>'<button class="item" data-r="'+u.r+'" aria-current="'+(u===a)+'"><b class="mono">'+u.r+'</b><span><em>'+safe(u.m)+'</em><small>'+u.code+'</small></span><i>'+(u.l?'背':'正')+'</i></button>').join('')||'<div class="empty">没有匹配项</div>'
+ $('list').scrollTop=0
+}
+function card(){
+ let data=a.info,[x,y]=a.pick,hits=apps.filter(v=>v.pads.some(p=>p[2]===net))
+ const signals=[...new Map(a.pads.map(v=>[v[0],v])).values()]
+ const text=(k,v)=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>'
+ let h='<div class="head"><div class="bar"><b class="ref mono">'+a.r+'</b><button id="localize">定位器件</button></div><div class="mpn">'+safe(a.m)+'</div><div class="bar"><a rel="noreferrer" target="_blank" href="'+data[2]+'">'+a.code+' · 立创商城 ↗</a><a href="LittlePaw-Mini-M1.pdf#page='+a.sheet+'">原理图第 '+a.sheet+' 页</a></div></div>'
+ h+='<div class="fact"><dl>'+text('贴装面 · 本面逆时针',(a.l?'背面':'正面')+'　'+a.a+'°')+text('本面直视对位脚',a.pin+'　'+a.direction)+text('CPL 整框 X / Y · mm',mm(x)+' / '+mm(y))+text('封装',safe(a.pkg))+'</dl>'
+ h+='<p class="quiet">'+safe(data[0])+'　'+safe(data[3])+'　¥'+safe(data[1])+' / 件<br>2026-12-19 公开展示价，实际按工厂订单。</p>'
+ if(tip[a.r])h+='<p class="warn">'+tip[a.r]+'</p>'
+ h+='<p class="note">点中器件显示整框贴装中心。引脚方向以本面直视为准。实际焊盘位置可在关闭元件后查看。</p></div>'
+ h+='<div class="pinbox"><div class="bar"><h2>引脚与网络</h2><button id="clear">清除高亮</button></div>'
+ if(net>=0)h+='<div class="note">高亮 <b>'+safe(nets[net])+'</b>　关联 '+hits.length+' 个器件</div>'
+ h+=signals.map(v=>'<button data-p="'+safe(v[0])+'" data-n="'+v[2]+'" class="pin '+(v[2]===net?'current':'')+'"><b class="mono">'+safe(v[0])+'</b><span class="mono">'+safe(nets[v[2]].startsWith('unconnected-')?'NC':nets[v[2]])+'</span><small>'+safe(v[1]||'—')+'</small></button>').join('')
+ if(net>=0)h+='<div class="pinmembers"><div class="note">同网器件</div>'+hits.map(v=>'<button data-peer="'+v.r+'">'+v.r+'</button>').join('')+'</div>'
+ $('focus').innerHTML=h+'</div>'
+}
+function signal(n,k=''){net=n;pin=k;mark();card()}
+$('find').oninput=filter
+$('find').onkeydown=e=>{if(e.key==='Enter')document.querySelector('[data-r]')?.click()}
+$('net').innerHTML='<option value="-1">高亮网络…</option>'+nets.map((v,i)=>'<option value="'+i+'">'+safe(v)+'</option>').join('')
+$('net').onchange=e=>signal(+e.target.value)
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return
+ const d=b.dataset
+ if(d.j){$('find').value='';filter();select(d.j)}
+ if(d.r)select(d.r)
+ if(d.peer)select(d.peer,true)
+ if(d.l){layer=+d.l;if(zoom===1)reset();mark()}
+ if(d.n){if(layer!==a.l){layer=a.l;if(zoom===1)reset()}signal(+d.n,d.p)}
+ if(b.id==='clear')signal(-1)
+ if(b.id==='localize'){layer=a.l;tog.parts=true;let [l,t,r,b]=a.rect;cx=(l+r)/2;cy=(t+b)/2;zoom=Math.min(tog.panel?24:9,Math.max(1.1,Math.min((tog.panel?60:19)/(r-l),(tog.panel?65:26)/(b-t))));mark()}
+ if(b.id in tog){tog[b.id]=!tog[b.id];if(b.id==='panel'||(b.id==='parts'&&zoom===1))reset();mark()}
+ if(b.id==='home')reset()
+ if(b.id==='plus'||b.id==='minus')magnify(b.id==='plus'?1.5:1/1.5)
+})
+const pt=e=>{const r=cv.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]}
+const hold=new Map()
+let moving=false,origin=null,dual=0
+function pick(x,y){
+ let [u,v]=world(x,y)
+ if(layer===0||layer===3){
+  for(let f of apps)if(f.l===layer)for(const [id,fn,n,px,py,w,h] of f.pads)if(Math.abs(px-u)<=w/2&&Math.abs(py-v)<=h/2){
+   select(f.r,false,false);signal(n,id);return
+  }
+  if(tog.parts)for(let f of apps)if(f.l===layer&&inside(u,v,f)){select(f.r,false,false);return}
+ }
+ p.save();p.resetTransform()
+ const found=lyrs[layer].c.find(([n,shape])=>p.isPointInPath(shape,u,v,'evenodd'));p.restore()
+ signal(found?found[0]:-1)
+}
+cv.onwheel=e=>{e.preventDefault();magnify(Math.exp(-Math.max(-180,Math.min(180,e.deltaY))*.0024),...pt(e))}
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);hold.set(e.pointerId,pt(e))
+ if(hold.size===1){origin=pt(e);moving=false;dual=0}
+ if(hold.size>1){moving=true;dual=0}
+}
+cv.onpointermove=e=>{
+ const nd=pt(e),[x,y]=world(...nd)
+ recent='整框 X '+(x+28.3).toFixed(2)+'  Y '+(55-y).toFixed(2)+' mm'
+ $('xy').textContent=recent
+ if(!hold.has(e.pointerId))return
+ const prev=hold.get(e.pointerId);hold.set(e.pointerId,nd)
+ if(hold.size===2){
+  const [[x1,y1],[x2,y2]]=[...hold.values()],d=Math.hypot(x1-x2,y1-y2)
+  if(dual>0&&d>0)magnify(d/dual,(x1+x2)/2,(y1+y2)/2);dual=d;return
+ }
+ if(!moving&&Math.hypot(nd[0]-origin[0],nd[1]-origin[1])<4)return
+ moving=true;cx-=(nd[0]-prev[0])/(rev()?-sc:sc);cy-=(nd[1]-prev[1])/sc
+ cx=Math.max(-29,Math.min(52,cx));cy=Math.max(-25,Math.min(55,cy));paint()
+}
+cv.onpointerup=e=>{if(!moving&&hold.size===1&&hold.has(e.pointerId))pick(...pt(e));hold.delete(e.pointerId);dual=0}
+cv.onpointercancel=e=>{hold.delete(e.pointerId);dual=0}
+cv.onpointerleave=()=>{recent='';paint()}
+cv.ondblclick=reset
+new ResizeObserver(resize).observe(stage);filter();resize();select('J1')
+document.documentElement.dataset.ready='yes'
+</script></body></html>

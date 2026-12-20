@@ -1,0 +1,14 @@
+{
+  "sha256": "522fde7577403b5b95e20caf31e3e4a066d10f0afcfef267eb2c2a4db48b7136",
+  "browser": "edge",
+  "screen": "mobile",
+  "features": [
+    "hold 3 and resume",
+    "hold end and replay prompt",
+    "fit calculator and 8 transitions",
+    "deep links",
+    "320 to 1920 layout"
+  ],
+  "errors": [],
+  "external": []
+}

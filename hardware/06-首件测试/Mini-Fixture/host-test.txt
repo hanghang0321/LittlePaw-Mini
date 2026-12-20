@@ -1,0 +1,2 @@
+PASS: voltage boundaries, charge flags, production release thresholds.
+PASS: TDM 1/3/2/4, 16 phases, six fault types, missing mics, silence, 1168 key cases, bounce.

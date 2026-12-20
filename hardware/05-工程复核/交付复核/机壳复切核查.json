@@ -1,0 +1,13 @@
+{
+  "slicer": "PrusaSlicer 2.9.8",
+  "M13_cad": "a79ca7c45cdb80312a83e788a384092269561d61bfc4dbe52b914517bef1db4a",
+  "compared_to": "M12-Plates",
+  "reconstructed_3mf_sha256": {
+    "Battery_M12.3mf": "e9eb8ea5c2da81b096c7aa79d8a6183f9b9865ca79b3e4353a4f0dcd933571a7",
+    "Thin_M12.3mf": "514a655ad88bb4e2d5440f863c7628c64856957d6c376b29168153f4cee7c975"
+  },
+  "reconstructed_qa_sha256": "a0064b1e9d296013a96f4879117875f2cd6b73cca4e341077483a4257e3c669f",
+  "archive_bytes_equal": true,
+  "qa_data_equal": true,
+  "printed": false
+}

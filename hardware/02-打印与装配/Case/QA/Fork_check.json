@@ -1,0 +1,19 @@
+{
+  "print_dimensions_mm": [
+    11.4001,
+    40.4001,
+    2.7001
+  ],
+  "is_watertight": true,
+  "triangles": 1532,
+  "step_sha256": "e3ebec3bb60cd2e39833d831067d7bfe8bb070122d49b9887c809410c0704828",
+  "stl_sha256": "19c1572971b2d71257f34f4bf3ced53552e4651c67e9bcfdf3ba5650c4fb2651",
+  "04_Carrier_gap_mm": 1.817,
+  "05_VentDeck_gap_mm": 1.11746,
+  "BAT_P_gap_mm": 0.28,
+  "BAT_T_gap_mm": 2.28,
+  "BAT_N_gap_mm": 0.28,
+  "SPK_P_gap_mm": 2.2517,
+  "SPK_N_gap_mm": 2.7532,
+  "PHR3_gap_mm": 0.0
+}

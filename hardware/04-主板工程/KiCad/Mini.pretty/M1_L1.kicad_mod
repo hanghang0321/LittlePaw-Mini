@@ -1,0 +1,168 @@
+(footprint "M1_L1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "L1"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(uuid "3880db83-c971-40ba-8995-75659debf07c")
+		(effects
+			(font
+				(size 0.41 0.41)
+				(thickness 0.0574)
+			)
+		)
+	)
+	(property "Value" "1uH 4.2A"
+		(at 0 0.6 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "15855a68-43eb-4512-b145-cd714ca53d66")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "Datasheet" "https://jlcpcb.com/partdetail/C4945095"
+		(at 0 0.6 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8a45730e-f17c-4af5-9910-2b0f0f4f6ec1")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0.6 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eb5f54e6-7408-40b3-8c4e-6085511b9560")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "MPN" "YSMC2016S-1R0M"
+		(at 0 0.6 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "172dfc22-5536-5e5b-abc8-a139102de58a")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "LCSC" "C4945095"
+		(at 0 0.6 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e3aa6b72-ccb8-5010-a1b4-48983fcdf455")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "Package" "PL-2016"
+		(at 0 0.6 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "83355689-0694-58b6-9dd7-5d66a6208122")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(sheetname "03 Power rails")
+	(sheetfile "03_Supply.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.21 -1.01)
+		(end -1.21 1.01)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a8c66182-b3f3-5844-822b-d1a28d5c8ea6")
+	)
+	(fp_line
+		(start -1.21 1.01)
+		(end 1.21 1.01)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9a52475d-73b3-5481-b402-2c518283ab6a")
+	)
+	(fp_line
+		(start 1.21 -1.01)
+		(end -1.21 -1.01)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c119ce37-5c8c-50ec-a73b-7df895afd31a")
+	)
+	(fp_line
+		(start 1.21 1.01)
+		(end 1.21 -1.01)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "caac1db3-0df8-5475-a41c-e2589efe3d76")
+	)
+	(fp_rect
+		(start -1 -0.8)
+		(end 1 0.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "854e4da8-b255-5b77-bd26-f0463712ebf9")
+	)
+	(pad "1" smd rect
+		(at -0.675 0)
+		(size 0.85 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "737b981b-1af7-5be3-bbc4-8bdb67b459bf")
+	)
+	(pad "2" smd rect
+		(at 0.675 0)
+		(size 0.85 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "88016911-6b0d-5f92-a1ce-4155acdc7072")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D/L1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

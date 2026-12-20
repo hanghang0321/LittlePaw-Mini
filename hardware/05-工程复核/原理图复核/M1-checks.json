@@ -1,0 +1,63 @@
+{
+ "generator": "LittlePaw-Mini-M1",
+ "kicad": "10.0.9",
+ "sheets": 9,
+ "components": 131,
+ "part_numbers": 47,
+ "pins": 403,
+ "named_nets": 92,
+ "explicit_NC": 29,
+ "error": 0,
+ "warning": 0,
+ "exclusion": 0,
+ "mismatched_pins": 0,
+ "mismatched_instances": 0,
+ "mismatched_footprints": 0,
+ "electrical_types": {
+  "passive": 260,
+  "power_out": 5,
+  "power_in": 34,
+  "output": 21,
+  "input": 41,
+  "bidirectional": 7,
+  "open_collector": 6,
+  "no_connect": 3,
+  "passive+no_connect": 2,
+  "bidirectional+no_connect": 16,
+  "input+no_connect": 3,
+  "output+no_connect": 5
+ },
+ "source_circuit_sha256": "0ecf575102f57f57aa78f95663d42b5b9e53e53a2588d206b6ed89434caa4fb2",
+ "netlist_sha256": "8113a38bfa5602bfe3075ce82302f9d7e8e61e96d0738abdf67e553c2004f844",
+ "csv_sha256": "1e34cd1a2c03d9131b0b7c62eb9770885cf5e89a9a49718cf5abb3498e224002",
+ "same_netlist_before_and_after_kicad10_upgrade_ignoring_date_and_root_source_path": true,
+ "input": {
+  "LittlePaw-Mini-M1.kicad_sch": "dad50becffbbdc8bc2f34d5eb8c4564add9f8ff2f33bffc6608c13da5d19dada",
+  "Mini.kicad_sym": "f5b4ddb005c3662925676b7f31e7b980d2b84c8b27d121920089aa52c9712302",
+  "sym-lib-table": "c06defe64a25aece74e27ab74fc2c0f0c96f6aa4fdf50b904520e1eccd08565a",
+  "01_Input.kicad_sch": "eaa40856e608037141c9e7a3b370e993b087b0c39216199efee762ed10ab303a",
+  "02_Thermal.kicad_sch": "d6980dc3a9ba2403c84a191b7e72f5e6ac8486bef9dc224a1a8a5466a1f6cb1a",
+  "03_Supply.kicad_sch": "3c644cb97465974fbee78845a0f1940a1512fba2704012079ac87aac81eb6e4a",
+  "04_Controller.kicad_sch": "2435c1a230fc26df13d11603dcb5fc0447c9e22b40c728c9004e9d1b9c6f01f1",
+  "05_Playback.kicad_sch": "4abe32c29fec4fc9fa1e589bb0a5cb6732ccfdcfa7132762adb609fc5c102a99",
+  "06_Capture.kicad_sch": "b3ae4e1824f1e9a738c88199df50f9ca09ebeda56b28dd0bebdc73f022b53687",
+  "07_Mics.kicad_sch": "d1cd6f294198a6b2203af46ceb42804ea32c30696abe53b4e89b2b0badead834",
+  "08_Reference.kicad_sch": "08b5f1437317ad4eaeef08f43b94b08db743cc7806a980d1bd33811ad4517bf5"
+ },
+ "additional_four_nondefault_rules": {
+  "error": 0,
+  "warning": 37,
+  "exclusion": 0,
+  "single_global_label": 37,
+  "four_way_junction": 0,
+  "simulation_model_issue": 0,
+  "footprint_filter": 0,
+  "ignored_checks": []
+ },
+ "isolated_local_label_variant": {
+  "same_pin_partition": true,
+  "renamed_nets": 37,
+  "renamed_endpoints": 89,
+  "released": false
+ }
+}

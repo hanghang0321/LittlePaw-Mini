@@ -1,0 +1,70 @@
+{
+  "KiCad_board_sha256": "a79ca7c45cdb80312a83e788a384092269561d61bfc4dbe52b914517bef1db4a",
+  "Gerber_zip_sha256": "09bffa35ecf9c54e83f2d2b8fb674592982ac98d93225d9b8262c3a71b5bcc1f",
+  "BOM_sha256": "fc101d7238156cfa7cbcdb7df3b66ad407d13ae17fda491fd60b62dc4784045f",
+  "CPL_sha256": "8616fc9a7a53457900a42504f746e3d57fae956f1cb8e07aa8e38b012faef1d8",
+  "nets_xml_sha256": "8113a38bfa5602bfe3075ce82302f9d7e8e61e96d0738abdf67e553c2004f844",
+  "schematic_manifests_checked": 9,
+  "identical_schematic_and_library_files": 11,
+  "part_positions": 131,
+  "physical_named_pads": 420,
+  "unique_pin_net_pairs": 403,
+  "net_count": 121,
+  "NC": 29,
+  "BOM_codes": 47,
+  "original_mounting_coordinate_matches": 420,
+  "critical_paths_checked": 48,
+  "critical_endpoints_checked": 172,
+  "connector_pin_1_2_3": {
+    "J1": [
+      "BAT",
+      "NTC",
+      "GND"
+    ],
+    "H3": [
+      "SPK_N",
+      "SPK_P"
+    ]
+  },
+  "routing_check": {
+    "net_count": 121,
+    "physical_pads": 420,
+    "opens": 0,
+    "shorts": 0,
+    "floating": 0,
+    "via_in_exposed_land": 0,
+    "min_annulus": 0.124983
+  },
+  "image_sha256": {
+    "LP-MINI-M1-TEST-0x0.bin": "8c7207f690966bfa2d593b3293631b8e2a0ab32596e592246070b91cf6670550"
+  },
+  "firmware_and_analysis_files_with_verified_hashes": {
+    "Mini-Fixture": 27,
+    "Mini-Validation": 6
+  },
+  "transaction": "local file audit only",
+  "audio_sweep_cases": 512,
+  "audio_sweep_ref_max_dBFS": -8.086977826918218,
+  "audio_fixture_8ohm_sine_mW": 0.3086508780583471,
+  "thermal_nominal_rail_cases": 512,
+  "thermal_supply_and_ground_cases": 8192,
+  "copper_pitches_mm": [
+    0.025,
+    0.018
+  ],
+  "physical_test_status": "not run",
+  "locator_checked_pads": 31,
+  "locator_checked_viewports_px": [
+    [
+      1200,
+      900
+    ],
+    [
+      360,
+      760
+    ]
+  ],
+  "runtime_integrator_synthetic_accepted": 3,
+  "runtime_integrator_empty_or_invalid_rejected": 18,
+  "fixture_image_audit": "passed offline"
+}

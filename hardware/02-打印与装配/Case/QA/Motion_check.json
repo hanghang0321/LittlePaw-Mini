@@ -1,0 +1,91 @@
+{
+  "battery": {
+    "26.2": {
+      "degrees_sampled": 181,
+      "stroke_samples": 89,
+      "error": 0.0017,
+      "cable_tray": 2.0092,
+      "cable_deck": 2.43303,
+      "plug_tray": 9.9867,
+      "plug_cell": 11.98,
+      "tool_tray": 1.9523,
+      "tool_cell": 4.3323,
+      "cell_deck": 2.38,
+      "tray_deck": 0.0,
+      "bend": 2.40392,
+      "u": 0.00334,
+      "w": 4.20098,
+      "first_clip_axial_error_max_mm": 0.12372
+    },
+    "27.2": {
+      "degrees_sampled": 181,
+      "stroke_samples": 89,
+      "error": 0.0017,
+      "cable_tray": 1.66327,
+      "cable_deck": 2.01754,
+      "plug_tray": 10.15074,
+      "plug_cell": 11.98,
+      "tool_tray": 2.9523,
+      "tool_cell": 5.3323,
+      "cell_deck": 2.38,
+      "tray_deck": 0.0,
+      "bend": 2.59844,
+      "u": 0.17,
+      "w": 3.73624,
+      "first_clip_axial_error_max_mm": 0.12372
+    },
+    "28.2": {
+      "degrees_sampled": 181,
+      "stroke_samples": 89,
+      "error": 0.0017,
+      "cable_tray": 1.16327,
+      "cable_deck": 1.61566,
+      "plug_tray": 10.4041,
+      "plug_cell": 11.98,
+      "tool_tray": 3.9523,
+      "tool_cell": 6.3323,
+      "cell_deck": 2.38,
+      "tray_deck": 0.0,
+      "bend": 2.68728,
+      "u": 0.17,
+      "w": 3.31389,
+      "first_clip_axial_error_max_mm": 0.12372
+    }
+  },
+  "speaker": {
+    "22.0": {
+      "poses": 27,
+      "right_shoulder": 0.195,
+      "right_wall": 0.395,
+      "north_speaker_post": 2.82603,
+      "right_switch_lip": 1.06851,
+      "box_after_exit": 0.15186,
+      "conductor_gap": 0.07905,
+      "bend": 1.01457,
+      "error": 0.00037
+    },
+    "25.0": {
+      "poses": 27,
+      "right_shoulder": 0.195,
+      "right_wall": 0.395,
+      "north_speaker_post": 2.35068,
+      "right_switch_lip": 1.06851,
+      "box_after_exit": 0.10568,
+      "conductor_gap": 0.17,
+      "bend": 1.05158,
+      "error": 0.00018
+    },
+    "28.0": {
+      "poses": 27,
+      "right_shoulder": 0.195,
+      "right_wall": 0.395,
+      "north_speaker_post": 1.0198,
+      "right_switch_lip": 1.06851,
+      "box_after_exit": 0.10568,
+      "conductor_gap": 0.17,
+      "bend": 1.05158,
+      "error": 0.00023
+    }
+  },
+  "scope": "2D section in each PH lead plane and 3D sampled speaker centerlines. No elastic deformation model. Positions are nominal. Only identified obstacles are screened. The pack is held upright until the PH plug seats."
+}

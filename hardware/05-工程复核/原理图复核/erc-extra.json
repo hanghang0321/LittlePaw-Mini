@@ -1,0 +1,623 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-19T20:05:01",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611",
+            "violations": []
+        },
+        {
+            "path": "/01 USB and charge/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611/e99eb6c9-ed25-501e-822f-547e7afe0467",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'CC1'",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 59.69
+                            },
+                            "uuid": "5e21d47e-a2ff-5974-86f7-fea8a2cb748a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'CC2'",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 77.47
+                            },
+                            "uuid": "b67d8d9e-f24f-5c62-8b95-e69663e92bef"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/02 Battery protection/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611/ec9bd801-7556-5573-9047-50e94c9b5223",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'LAD'",
+                            "pos": {
+                                "x": 58.42,
+                                "y": 125.73
+                            },
+                            "uuid": "603ca952-37e4-5a21-a5f6-3e906da7381e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'WIN'",
+                            "pos": {
+                                "x": 312.42,
+                                "y": 88.9
+                            },
+                            "uuid": "f6d29d14-ca6f-5b20-ba45-cc4b1ecee78a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/03 Power rails/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611/2ff9c609-e837-5459-9c4e-502e10fdfd82",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'LX1'",
+                            "pos": {
+                                "x": 231.14,
+                                "y": 83.82
+                            },
+                            "uuid": "f14a0f36-481b-5fe7-852e-a3df663cbe77"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'LX2'",
+                            "pos": {
+                                "x": 231.14,
+                                "y": 109.22
+                            },
+                            "uuid": "cc515a2a-efa9-5be5-bcc5-4f83bf8ddef6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'FB'",
+                            "pos": {
+                                "x": 241.3,
+                                "y": 127.0
+                            },
+                            "uuid": "d47825de-a195-5add-92a9-359a675d8153"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/04 Controller/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611/827f9278-bb23-5193-b594-ef937e7386dd",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'LED_A'",
+                            "pos": {
+                                "x": 353.06,
+                                "y": 213.36
+                            },
+                            "uuid": "f3b9d580-23ef-5bb6-ad46-159c8b6f0bcb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/05 Playback/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611/42bb9bd5-8b34-5a4f-82c2-b7b3084601ce",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'DAC_REF'",
+                            "pos": {
+                                "x": 111.76,
+                                "y": 119.38
+                            },
+                            "uuid": "410c4559-7ba6-5365-aad8-f16b9aeea708"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'ADC_REF'",
+                            "pos": {
+                                "x": 111.76,
+                                "y": 134.62
+                            },
+                            "uuid": "a9718a59-d28c-58a7-b407-8c80f70cac4d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'VMID'",
+                            "pos": {
+                                "x": 111.76,
+                                "y": 149.86
+                            },
+                            "uuid": "37c0ddb2-54a1-5af2-9be1-2b353ddd2e54"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'AC_P'",
+                            "pos": {
+                                "x": 248.92,
+                                "y": 88.9
+                            },
+                            "uuid": "a9e66ac8-7a37-53fe-8510-37911cc96c01"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'AC_N'",
+                            "pos": {
+                                "x": 248.92,
+                                "y": 116.84
+                            },
+                            "uuid": "914c84bb-a503-5e28-8c3d-47f17a6894ab"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'PA_EN'",
+                            "pos": {
+                                "x": 276.86,
+                                "y": 144.78
+                            },
+                            "uuid": "7ef9db76-080d-5fe0-a48e-f21b1de02179"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'PA_IN_P'",
+                            "pos": {
+                                "x": 281.94,
+                                "y": 88.9
+                            },
+                            "uuid": "0187cafa-01e6-5eeb-a18f-6fac88bfdeec"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'PA_IN_N'",
+                            "pos": {
+                                "x": 281.94,
+                                "y": 116.84
+                            },
+                            "uuid": "ebd5bcf8-c44a-5418-81ea-93f6cb536f03"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'PA_OUT_P'",
+                            "pos": {
+                                "x": 336.55,
+                                "y": 88.9
+                            },
+                            "uuid": "d1c5a0c7-abf4-5593-b1c4-fba5e02a0280"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'PA_OUT_N'",
+                            "pos": {
+                                "x": 336.55,
+                                "y": 116.84
+                            },
+                            "uuid": "9ab414cd-8498-5875-a223-c02d3e5eeb2f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'SPK_P'",
+                            "pos": {
+                                "x": 363.22,
+                                "y": 88.9
+                            },
+                            "uuid": "d16c1013-c388-5639-82d1-09ad9fe05990"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'SPK_N'",
+                            "pos": {
+                                "x": 363.22,
+                                "y": 101.6
+                            },
+                            "uuid": "a183c6d1-2f00-5ac7-9cbc-ba578592459b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/06 Capture/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611/d20c0bf2-c526-5a20-8642-ed7e57236db2",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'SDOUT'",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 175.26
+                            },
+                            "uuid": "5660960d-c91b-5b2a-8c24-68f7d7d8d968"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/07 Microphones/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611/e2c6b5f3-1e84-56a8-8f18-0dc7d439d755",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'MIC1'",
+                            "pos": {
+                                "x": 147.32,
+                                "y": 66.04
+                            },
+                            "uuid": "27346bfe-e68a-558d-8e3f-3d716c2cf4c6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'MIC2'",
+                            "pos": {
+                                "x": 147.32,
+                                "y": 165.1
+                            },
+                            "uuid": "31d229e0-7bf7-5e41-ab68-1f1d6e50f591"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'M1_P'",
+                            "pos": {
+                                "x": 254.0,
+                                "y": 68.58
+                            },
+                            "uuid": "6ff31574-51fe-5655-9c9a-495a25153140"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'M1_N'",
+                            "pos": {
+                                "x": 254.0,
+                                "y": 101.6
+                            },
+                            "uuid": "42dbcd2a-1bcb-5c50-b37a-c8e17d231e0d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'M2_P'",
+                            "pos": {
+                                "x": 254.0,
+                                "y": 167.64
+                            },
+                            "uuid": "2d7cfb8f-d6d2-5617-9c41-4c7af7afa42e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'M2_N'",
+                            "pos": {
+                                "x": 254.0,
+                                "y": 200.66
+                            },
+                            "uuid": "0778dc93-f24e-5e49-b3dd-4034f16463e1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/08 AEC reference/",
+            "uuid_path": "/486c9a73-7037-5d1b-88ba-d432e6242611/71e65759-4bff-5cd6-973b-3240a0e02df7",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'AX_P'",
+                            "pos": {
+                                "x": 77.47,
+                                "y": 68.58
+                            },
+                            "uuid": "3c10fd66-641e-5cff-8259-679d91f7e385"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'AX_N'",
+                            "pos": {
+                                "x": 77.47,
+                                "y": 157.48
+                            },
+                            "uuid": "04c4e9da-dea0-5ea7-96c2-d93ca21b3763"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'AY_P'",
+                            "pos": {
+                                "x": 133.35,
+                                "y": 68.58
+                            },
+                            "uuid": "9b5ead08-b8f9-5502-827a-e7e0d4e13665"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'AY_N'",
+                            "pos": {
+                                "x": 133.35,
+                                "y": 157.48
+                            },
+                            "uuid": "83972fc5-ff3d-5aee-b611-3bf4a2ec60ce"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'AZ_P'",
+                            "pos": {
+                                "x": 179.07,
+                                "y": 68.58
+                            },
+                            "uuid": "f8303c5c-31a3-5460-9a09-2cb015adf432"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'AZ_N'",
+                            "pos": {
+                                "x": 179.07,
+                                "y": 157.48
+                            },
+                            "uuid": "82814e6f-d650-5907-911c-83142117e714"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'AW_P'",
+                            "pos": {
+                                "x": 250.19,
+                                "y": 68.58
+                            },
+                            "uuid": "0710a414-7fc2-59b3-a958-ef5d4fe033f4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'AW_N'",
+                            "pos": {
+                                "x": 250.19,
+                                "y": 157.48
+                            },
+                            "uuid": "a9e0a690-4da2-5830-9d6e-ee3f6d268f90"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'M3_P'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 68.58
+                            },
+                            "uuid": "bb0e7144-13e3-566c-a5cb-d722b44482c2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'M3_N'",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 157.48
+                            },
+                            "uuid": "bbefeabc-d0e9-56eb-b411-72d738e63eb6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        }
+    ],
+    "source": "LittlePaw-Mini-M1.kicad_sch"
+}

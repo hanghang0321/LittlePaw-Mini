@@ -1,0 +1,184 @@
+{
+  "01_UI": {
+    "print_dims_mm": [
+      28.5,
+      41.0,
+      6.7
+    ],
+    "in_assembly_XY_Z": [
+      -2.55,
+      25.95,
+      -8.35,
+      32.65,
+      -1.7,
+      5.0
+    ],
+    "analytic_volume_mm3": 2559.01731,
+    "roundtrip_valid": true,
+    "roundtrip_volume_mm3": 2559.01731,
+    "mesh_vol": 2558.97534,
+    "connected": 1,
+    "faces": 24094,
+    "watertight": true,
+    "oriented": true,
+    "base_z": 0.0,
+    "step_sha256": "c376a10aaa92f52f25b4b3de6069d3b869f741f63604b1ec23c097628f39a9d0",
+    "stl_sha256": "bea4e69a779eb676be50299804cd782412f1abbd67b813004e2484f5de806814"
+  },
+  "02_Thin": {
+    "print_dims_mm": [
+      28.5,
+      41.0,
+      17.45
+    ],
+    "in_assembly_XY_Z": [
+      -2.55,
+      25.95,
+      -8.35,
+      32.65,
+      -16.75,
+      0.7
+    ],
+    "analytic_volume_mm3": 4757.79947,
+    "roundtrip_valid": true,
+    "roundtrip_volume_mm3": 4757.79947,
+    "mesh_vol": 4757.64625,
+    "connected": 1,
+    "faces": 17756,
+    "watertight": true,
+    "oriented": true,
+    "base_z": 0.0,
+    "step_sha256": "2bd6129adaeeea42ef38f01c7b6396900479b7e34c8d3cb1a5ec1bb2ed8615f1",
+    "stl_sha256": "bbfdc3886b1f672635cc0c30a5cfe52c5f42d338aa12680d0db4e959337fad85"
+  },
+  "03_Key": {
+    "print_dims_mm": [
+      3.1,
+      5.82,
+      2.16
+    ],
+    "in_assembly_XY_Z": [
+      24.365,
+      26.525,
+      19.34,
+      25.16,
+      -0.6,
+      2.5
+    ],
+    "analytic_volume_mm3": 25.62735,
+    "roundtrip_valid": true,
+    "roundtrip_volume_mm3": 25.62735,
+    "mesh_vol": 25.62623,
+    "connected": 1,
+    "faces": 9500,
+    "watertight": true,
+    "oriented": true,
+    "base_z": -0.0,
+    "step_sha256": "0e0956326e01f7aef266d3bb937a2688c5f7aa9c6c6b5395c1e029dffbe4f672",
+    "stl_sha256": "20574b721e418622520f5591f4b4e11257ba395216b8d53cbc117fb072ed386a"
+  },
+  "04_Carrier": {
+    "print_dims_mm": [
+      28.5,
+      41.0,
+      16.85
+    ],
+    "in_assembly_XY_Z": [
+      -2.55,
+      25.95,
+      -8.35,
+      32.65,
+      -16.15,
+      0.7
+    ],
+    "analytic_volume_mm3": 3878.31244,
+    "roundtrip_valid": true,
+    "roundtrip_volume_mm3": 3878.31244,
+    "mesh_vol": 3878.18068,
+    "connected": 1,
+    "faces": 6572,
+    "watertight": true,
+    "oriented": true,
+    "base_z": 0.0,
+    "step_sha256": "bc4effcb70ea49cd2a004d3d92dc8109ff60a6d60222e295b12144807073138a",
+    "stl_sha256": "67e8771c274ba724c478c54f9d2bbba77586cdd7eff1376da31cf49d1538a6d1"
+  },
+  "05_VentDeck": {
+    "print_dims_mm": [
+      38.6,
+      49.5,
+      12.98
+    ],
+    "in_assembly_XY_Z": [
+      -7.6,
+      31.0,
+      -8.35,
+      41.15,
+      -19.4,
+      -6.42
+    ],
+    "analytic_volume_mm3": 3203.55765,
+    "roundtrip_valid": true,
+    "roundtrip_volume_mm3": 3203.55765,
+    "mesh_vol": 3203.51819,
+    "connected": 1,
+    "faces": 12184,
+    "watertight": true,
+    "oriented": true,
+    "base_z": 0.0,
+    "step_sha256": "f6342b24c491112e43148c54408d83efa177ae8f00a03c9ace76ad15045d8c17",
+    "stl_sha256": "6bded42c01c2660648fd7645bf92a41b7a85143be5abca306b7f1bb7dcb12bc4"
+  },
+  "06_Bay": {
+    "print_dims_mm": [
+      38.6,
+      49.5,
+      17.69
+    ],
+    "in_assembly_XY_Z": [
+      -7.6,
+      31.0,
+      -8.35,
+      41.15,
+      -34.55,
+      -16.86
+    ],
+    "analytic_volume_mm3": 6353.30121,
+    "roundtrip_valid": true,
+    "roundtrip_volume_mm3": 6353.30121,
+    "mesh_vol": 6352.99524,
+    "connected": 1,
+    "faces": 9676,
+    "watertight": true,
+    "oriented": true,
+    "base_z": 0.0,
+    "step_sha256": "7ba10114d9bf52b8504b32ea00cc0e703c1f075e2471a65b29e930667ef868bb",
+    "stl_sha256": "6a259e52ede35f6c5dce8adf91c95cdcea40985cf3ff6c505743697fbf7c4827"
+  },
+  "07_EdgeStand": {
+    "print_dims_mm": [
+      33.25,
+      39.85,
+      6.44
+    ],
+    "in_assembly_XY_Z": [
+      -5.12,
+      1.32,
+      -7.75,
+      32.1,
+      -22.5,
+      10.75
+    ],
+    "analytic_volume_mm3": 3260.7298,
+    "roundtrip_valid": true,
+    "roundtrip_volume_mm3": 3260.7298,
+    "mesh_vol": 3260.72955,
+    "connected": 1,
+    "faces": 164,
+    "watertight": true,
+    "oriented": true,
+    "base_z": 0.0,
+    "step_sha256": "d8b1d9ebaebad7280a9d74deb220384d43c374f534921afe5ac159b20ad92bc4",
+    "stl_sha256": "7525fb37ba58f67101bc779ce331745e54e96b17c3c0d5751bdc5846c55e5457"
+  }
+}

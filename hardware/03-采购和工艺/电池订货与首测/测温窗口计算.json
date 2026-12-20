@@ -1,0 +1,73 @@
+{
+  "scope": "Sensitivity estimates only. No physical test.",
+  "copper_report_sha256": "63a3639779007ea9c40f0ee9c0bc702c536b4816dbd865467e489dd1f427c7b1",
+  "nominal": {
+    "cold_C": 9.01361,
+    "hot_C": 40.38605,
+    "cold_ohm": 19208.0,
+    "hot_ohm": 5681.51
+  },
+  "unequal_feeds_nominal_parts_equal_return": [
+    {
+      "grid_mm": 0.025,
+      "R15_minus_R19_mV": 8.21094,
+      "cold_C": 8.90156,
+      "hot_C": 40.31185,
+      "cold_ohm": 19301.12,
+      "hot_ohm": 5696.26
+    },
+    {
+      "grid_mm": 0.018,
+      "R15_minus_R19_mV": 8.04993,
+      "cold_C": 8.90377,
+      "hot_C": 40.3133,
+      "cold_ohm": 19299.28,
+      "hot_ohm": 5695.97
+    }
+  ],
+  "uniform_rail_4p75V": {
+    "cases": 512,
+    "cold_C": [
+      6.73459,
+      11.19595
+    ],
+    "hot_C": [
+      38.46474,
+      42.35551
+    ],
+    "cold_ohm": [
+      17768.67,
+      20840.24
+    ],
+    "hot_ohm": [
+      5393.08,
+      5987.88
+    ]
+  },
+  "offset_case_local_R19_4p75V": {
+    "cases": 8192,
+    "cold_C": [
+      5.69794,
+      12.19552
+    ],
+    "hot_C": [
+      37.15283,
+      43.80313
+    ],
+    "cold_ohm": [
+      17025.23,
+      21803.17
+    ],
+    "hot_ohm": [
+      5134.02,
+      6276.47
+    ]
+  },
+  "offset_assumptions_mV_plus_minus": {
+    "R15_minus_R19": 20,
+    "GND_R18": 10,
+    "GND_R20": 10,
+    "NTC_return": 20,
+    "comparator": 6
+  }
+}

@@ -1,0 +1,1033 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "486c9a73-7037-5d1b-88ba-d432e6242611")
+	(paper "A3")
+	(title_block
+		(title "LittlePaw Mini  /  Voice terminal")
+		(rev "M1")
+		(company "LITTLEPAW   /   ESP32-S3   /   4L")
+		(comment 1 "USB-C    /    1S Li-ion    /    16 kHz audio    /    Index")
+	)
+	(lib_symbols)
+	(text "I²C     /     I²S     /     USB     /     PA_CMD"
+		(exclude_from_sim no)
+		(at 219.964 125.984 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.47 1.47)
+				(color 70 90 106 1)
+			)
+			(justify left)
+		)
+		(uuid "045dd4e9-b903-54ed-afaa-5d2be36004cd")
+	)
+	(text "在功放之前取样，送往第三路输入"
+		(exclude_from_sim no)
+		(at 219.964 210.82 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.62 1.62)
+				(color 26 55 72 1)
+			)
+			(justify left)
+		)
+		(uuid "04755b67-915a-5e71-92fa-853b06252da5")
+	)
+	(text "17 parts"
+		(exclude_from_sim no)
+		(at 393.7 79.248 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.33 1.33)
+				(color 70 90 106 1)
+			)
+			(justify right)
+		)
+		(uuid "075cefab-962e-59b1-98d6-37b28deb772f")
+	)
+	(text "U4   ·   LED1   ·   Key4   ·   Key5"
+		(exclude_from_sim no)
+		(at 393.7 107.95 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.48 1.48)
+				(bold yes)
+				(color 26 55 72 1)
+			)
+			(justify right)
+		)
+		(uuid "08fbf1e9-e9ae-56bc-9680-2c2535c5576f")
+	)
+	(text "双麦与回采，四通道时分复用"
+		(exclude_from_sim no)
+		(at 219.964 164.084 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.62 1.62)
+				(color 26 55 72 1)
+			)
+			(justify left)
+		)
+		(uuid "0ead16a3-7dea-5958-827f-f7aaa1f04192")
+	)
+	(text "U5   ·   Q1   ·   ADC1"
+		(exclude_from_sim no)
+		(at 393.7 61.214 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.48 1.48)
+				(bold yes)
+				(color 26 55 72 1)
+			)
+			(justify right)
+		)
+		(uuid "19d159cc-9949-5cb5-b918-b3eb541932d1")
+	)
+	(text "MIC1   ·   MIC2"
+		(exclude_from_sim no)
+		(at 199.39 201.422 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.48 1.48)
+				(bold yes)
+				(color 26 55 72 1)
+			)
+			(justify right)
+		)
+		(uuid "1d353529-ec4d-5640-ada0-9b149652c091")
+	)
+	(text "ESP32-S3-WROOM-1-N16R8     •     USB-C 5 V     •     1S Li-ion     •     16 kHz     •     2 microphones     •     AEC"
+		(exclude_from_sim no)
+		(at 20.32 35.56 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.77 1.77)
+				(color 70 90 106 1)
+			)
+			(justify left)
+		)
+		(uuid "227d5e6d-4468-54d7-9895-8af9a1bd7b39")
+	)
+	(text "双麦输入与交流耦合"
+		(exclude_from_sim no)
+		(at 25.654 201.422 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 2 2)
+				(bold yes)
+				(color 12 113 123 1)
+			)
+			(justify left)
+		)
+		(uuid "2808ec3d-60da-50c2-98bf-41b87fd8a98f")
+	)
+	(text "NTC     /     CE_N     /     AD_SYS     /     AD_USB"
+		(exclude_from_sim no)
+		(at 219.964 79.248 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.47 1.47)
+				(color 70 90 106 1)
+			)
+			(justify left)
+		)
+		(uuid "321809e2-5cee-5bf0-888d-7faabb65781a")
+	)
+	(text "升降压与低噪声供电"
+		(exclude_from_sim no)
+		(at 25.654 107.95 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 2 2)
+				(bold yes)
+				(color 12 113 123 1)
+			)
+			(justify left)
+		)
+		(uuid "35d2cb8d-9d23-5928-8f50-b46d1632d9aa")
+	)
+	(text "BIAS12     /     IN1_P,N     /     IN2_P,N"
+		(exclude_from_sim no)
+		(at 25.654 219.456 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.47 1.47)
+				(color 70 90 106 1)
+			)
+			(justify left)
+		)
+		(uuid "36a62c5b-0731-5e51-b186-7b9837d82727")
+	)
+	(text "3.3 V 数字主轨，3.0 V 低噪声模拟供电"
+		(exclude_from_sim no)
+		(at 25.654 117.348 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.62 1.62)
+				(color 26 55 72 1)
+			)
+			(justify left)
+		)
+		(uuid "445655f1-6681-574b-a25f-eb7a5b9e6212")
+	)
+	(text "SYS     /     V33     /     A30"
+		(exclude_from_sim no)
+		(at 25.654 125.984 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.47 1.47)
+				(color 70 90 106 1)
+			)
+			(justify left)
+		)
+		(uuid "4644352f-ec13-595f-a60a-b6d63d9c76ba")
+	)
+	(text "J1 依引脚号核对极性。两条扬声器线均为有源输出，均不可接地。"
+		(exclude_from_sim no)
+		(at 20.32 256.794 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.54 1.54)
+				(color 26 55 72 1)
+			)
+			(justify left)
+		)
+		(uuid "4848df2c-616e-59cc-b6ac-03a59d612ae7")
+	)
+	(text "Wi-Fi 模组、下载、复位和音频时钟"
+		(exclude_from_sim no)
+		(at 219.964 117.348 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.62 1.62)
+				(color 26 55 72 1)
+			)
+			(justify left)
+		)
+		(uuid "51f6b2b0-2c3a-51e1-8a27-27c21a306173")
+	)
+	(text "VBUS     /     BAT     /     SYS"
+		(exclude_from_sim no)
+		(at 25.654 79.248 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.47 1.47)
+				(color 70 90 106 1)
+			)
+			(justify left)
+		)
+		(uuid "5209850f-cfca-5fac-93c0-ae244720aa81")
+	)
+	(text "顶部进声，左右两路模拟输入"
+		(exclude_from_sim no)
+		(at 25.654 210.82 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.62 1.62)
+				(color 26 55 72 1)
+			)
+			(justify left)
+		)
+		(uuid "53875543-84f0-509c-aa40-42ca939f2227")
+	)
+	(text "主控模组与用户接口"
+		(exclude_from_sim no)
+		(at 219.964 107.95 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 2 2)
+				(bold yes)
+				(color 12 113 123 1)
+			)
+			(justify left)
+		)
+		(uuid "5c6b197a-a8d4-592b-9ca0-0c9a780aec8b")
+	)
+	(text "数模转换，桥接功放，8 Ω 扬声器"
+		(exclude_from_sim no)
+		(at 25.654 164.084 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.62 1.62)
+				(color 26 55 72 1)
+			)
+			(justify left)
+		)
+		(uuid "6063b61b-08b1-5f00-b63d-b7ac4297bcd8")
+	)
+	(text "独立电芯温度窗口，系统电压与 USB 采样"
+		(exclude_from_sim no)
+		(at 219.964 70.612 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.62 1.62)
+				(color 26 55 72 1)
+			)
+			(justify left)
+		)
+		(uuid "73aa562e-9cff-57de-b6e2-38c1b021909c")
+	)
+	(text "16 parts"
+		(exclude_from_sim no)
+		(at 393.7 219.456 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.33 1.33)
+				(color 70 90 106 1)
+			)
+			(justify right)
+		)
+		(uuid "7748f638-0119-52ea-999e-409a1c06cbe2")
+	)
+	(text "上电检查    /    FIRST POWER"
+		(exclude_from_sim no)
+		(at 20.32 240.03 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.74 1.74)
+				(bold yes)
+				(color 142 78 21 1)
+			)
+			(justify left)
+		)
+		(uuid "7b23ee20-c68e-52cf-bd12-e3d328d57724")
+	)
+	(text "USB 正反插，单节锂电，系统电源路径"
+		(exclude_from_sim no)
+		(at 25.654 70.612 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.62 1.62)
+				(color 26 55 72 1)
+			)
+			(justify left)
+		)
+		(uuid "7c566ab4-e093-58e8-b055-423e5c48d212")
+	)
+	(text "U2   ·   L1   ·   U3"
+		(exclude_from_sim no)
+		(at 199.39 107.95 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.48 1.48)
+				(bold yes)
+				(color 26 55 72 1)
+			)
+			(justify right)
+		)
+		(uuid "8734a34d-092f-50e3-97e7-1076953a22ab")
+	)
+	(text "14 parts"
+		(exclude_from_sim no)
+		(at 199.39 219.456 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.33 1.33)
+				(color 70 90 106 1)
+			)
+			(justify right)
+		)
+		(uuid "8a442f13-fc1e-5255-9a6b-62828836d607")
+	)
+	(text "16 parts"
+		(exclude_from_sim no)
+		(at 393.7 172.72 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.33 1.33)
+				(color 70 90 106 1)
+			)
+			(justify right)
+		)
+		(uuid "8bb807ce-0876-5239-a6ac-13df1c193b39")
+	)
+	(text "131 个器件   ·   47 种物料编码   ·   叉号标示有意留空的引脚"
+		(exclude_from_sim no)
+		(at 20.32 264.668 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.5 1.5)
+				(color 70 90 106 1)
+			)
+			(justify left)
+		)
+		(uuid "8cf146d5-5fb7-5855-b252-0c5db8eeae79")
+	)
+	(text "USB 接口与锂电充电"
+		(exclude_from_sim no)
+		(at 25.654 61.214 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 2 2)
+				(bold yes)
+				(color 12 113 123 1)
+			)
+			(justify left)
+		)
+		(uuid "8e984605-3e05-55aa-8f0e-3138dced3052")
+	)
+	(text "17 parts"
+		(exclude_from_sim no)
+		(at 199.39 79.248 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.33 1.33)
+				(color 70 90 106 1)
+			)
+			(justify right)
+		)
+		(uuid "a7661584-2d16-579f-bd96-4019cb7bac3a")
+	)
+	(text "回声参考与差分衰减"
+		(exclude_from_sim no)
+		(at 219.964 201.422 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 2 2)
+				(bold yes)
+				(color 12 113 123 1)
+			)
+			(justify left)
+		)
+		(uuid "ad8a416e-4412-57be-9dff-44c2e66e4e2e")
+	)
+	(text "16 parts"
+		(exclude_from_sim no)
+		(at 393.7 125.984 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.33 1.33)
+				(color 70 90 106 1)
+			)
+			(justify right)
+		)
+		(uuid "af37be1f-c420-5703-bdee-c2247499f324")
+	)
+	(text "J2   ·   D1   ·   U1   ·   J1"
+		(exclude_from_sim no)
+		(at 199.39 61.214 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.48 1.48)
+				(bold yes)
+				(color 26 55 72 1)
+			)
+			(justify right)
+		)
+		(uuid "b03a054b-b1ab-588a-a89b-e732ff3be01d")
+	)
+	(text "LITTLEPAW     /     M1     /     SCHEMATIC"
+		(exclude_from_sim no)
+		(at 400.05 22.86 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 2 2)
+				(bold yes)
+				(color 12 113 123 1)
+			)
+			(justify right)
+		)
+		(uuid "b5a5316b-ac9c-56eb-8e86-1afaca36130b")
+	)
+	(text "解码器与扬声器功放"
+		(exclude_from_sim no)
+		(at 25.654 154.686 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 2 2)
+				(bold yes)
+				(color 12 113 123 1)
+			)
+			(justify left)
+		)
+		(uuid "bc160828-958d-5464-beec-381db432bd20")
+	)
+	(text "U6   ·   U7   ·   H3"
+		(exclude_from_sim no)
+		(at 199.39 154.686 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.48 1.48)
+				(bold yes)
+				(color 26 55 72 1)
+			)
+			(justify right)
+		)
+		(uuid "bfe4c1be-22b9-5c6f-b9dc-b7b775649f27")
+	)
+	(text "24 parts"
+		(exclude_from_sim no)
+		(at 199.39 172.72 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.33 1.33)
+				(color 70 90 106 1)
+			)
+			(justify right)
+		)
+		(uuid "d1a88af5-cca8-5e94-92b2-8b32329d2b50")
+	)
+	(text "IN1,2,3     /     BIAS12     /     I2S_RX"
+		(exclude_from_sim no)
+		(at 219.964 172.72 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.47 1.47)
+				(color 70 90 106 1)
+			)
+			(justify left)
+		)
+		(uuid "d8a17d9e-1888-5b9f-9030-51e237cd665d")
+	)
+	(text "温度窗口与电压采样"
+		(exclude_from_sim no)
+		(at 219.964 61.214 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 2 2)
+				(bold yes)
+				(color 12 113 123 1)
+			)
+			(justify left)
+		)
+		(uuid "da67ec26-1d5a-58a7-83f2-3d8e80c97703")
+	)
+	(text "R37   ·   R75   ·   R40"
+		(exclude_from_sim no)
+		(at 393.7 201.422 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.48 1.48)
+				(bold yes)
+				(color 26 55 72 1)
+			)
+			(justify right)
+		)
+		(uuid "dc878fe7-b929-58ab-93a8-fd2cde3a6550")
+	)
+	(text "仅限标准 5 V。首板先断开电池，核对 V33、A30 和功放静音后再试音。"
+		(exclude_from_sim no)
+		(at 20.32 248.92 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.54 1.54)
+				(color 26 55 72 1)
+			)
+			(justify left)
+		)
+		(uuid "e877d948-c561-5016-9481-dbadb92af906")
+	)
+	(text "11 parts"
+		(exclude_from_sim no)
+		(at 199.39 125.984 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.33 1.33)
+				(color 70 90 106 1)
+			)
+			(justify right)
+		)
+		(uuid "e91df028-8e71-581f-9dff-77722e21b2e1")
+	)
+	(text "U8   ·   R47"
+		(exclude_from_sim no)
+		(at 393.7 154.686 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.48 1.48)
+				(bold yes)
+				(color 26 55 72 1)
+			)
+			(justify right)
+		)
+		(uuid "e9eb3784-a142-5006-a048-37f4c32f2dcc")
+	)
+	(text "小爪 Mini    /    语音终端电路图"
+		(exclude_from_sim no)
+		(at 20.32 22.86 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 3.7 3.7)
+				(bold yes)
+				(color 26 55 72 1)
+			)
+			(justify left)
+		)
+		(uuid "f05a0e1c-2402-503f-9003-0736faa28b25")
+	)
+	(text "LINE_P,N     /     IN3_P,N"
+		(exclude_from_sim no)
+		(at 219.964 219.456 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.47 1.47)
+				(color 70 90 106 1)
+			)
+			(justify left)
+		)
+		(uuid "f31d7e35-f4b3-599e-88c3-e352863dd6bb")
+	)
+	(text "四通道采集与参考电源"
+		(exclude_from_sim no)
+		(at 219.964 154.686 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 2 2)
+				(bold yes)
+				(color 12 113 123 1)
+			)
+			(justify left)
+		)
+		(uuid "f3e16d4b-4f28-582d-a53a-37589c2a8fec")
+	)
+	(text "I2S_TX     /     LINE_P,N     /     SPK_P,N"
+		(exclude_from_sim no)
+		(at 25.654 172.72 0)
+		(effects
+			(font
+				(face "Microsoft YaHei UI")
+				(size 1.47 1.47)
+				(color 70 90 106 1)
+			)
+			(justify left)
+		)
+		(uuid "f9886e2f-f7b9-5a0e-ad98-5a935ff20e68")
+	)
+	(sheet
+		(at 20.32 100.076)
+		(size 185.42 33.782)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 158 193 194 1)
+		)
+		(fill
+			(color 244 250 248 1)
+		)
+		(uuid "2ff9c609-e837-5459-9c4e-502e10fdfd82")
+		(property "Sheetname" "03 Power rails"
+			(at 20.32 97.0534 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.69 1.69)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "03_Supply.kicad_sch"
+			(at 20.32 136.0424 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.14 1.14)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 146.812)
+		(size 185.42 33.782)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 158 193 194 1)
+		)
+		(fill
+			(color 244 250 248 1)
+		)
+		(uuid "42bb9bd5-8b34-5a4f-82c2-b7b3084601ce")
+		(property "Sheetname" "05 Playback"
+			(at 20.32 143.7894 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.69 1.69)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "05_Playback.kicad_sch"
+			(at 20.32 182.7784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.14 1.14)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 214.63 193.548)
+		(size 185.42 33.782)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 158 193 194 1)
+		)
+		(fill
+			(color 244 250 248 1)
+		)
+		(uuid "71e65759-4bff-5cd6-973b-3240a0e02df7")
+		(property "Sheetname" "08 AEC reference"
+			(at 214.63 190.5254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.69 1.69)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "08_Reference.kicad_sch"
+			(at 214.63 229.5144 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.14 1.14)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 214.63 100.076)
+		(size 185.42 33.782)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 158 193 194 1)
+		)
+		(fill
+			(color 244 250 248 1)
+		)
+		(uuid "827f9278-bb23-5193-b594-ef937e7386dd")
+		(property "Sheetname" "04 Controller"
+			(at 214.63 97.0534 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.69 1.69)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "04_Controller.kicad_sch"
+			(at 214.63 136.0424 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.14 1.14)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 214.63 146.812)
+		(size 185.42 33.782)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 158 193 194 1)
+		)
+		(fill
+			(color 244 250 248 1)
+		)
+		(uuid "d20c0bf2-c526-5a20-8642-ed7e57236db2")
+		(property "Sheetname" "06 Capture"
+			(at 214.63 143.7894 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.69 1.69)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "06_Capture.kicad_sch"
+			(at 214.63 182.7784 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.14 1.14)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 193.548)
+		(size 185.42 33.782)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 158 193 194 1)
+		)
+		(fill
+			(color 244 250 248 1)
+		)
+		(uuid "e2c6b5f3-1e84-56a8-8f18-0dc7d439d755")
+		(property "Sheetname" "07 Microphones"
+			(at 20.32 190.5254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.69 1.69)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "07_Mics.kicad_sch"
+			(at 20.32 229.5144 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.14 1.14)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 53.34)
+		(size 185.42 33.782)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 158 193 194 1)
+		)
+		(fill
+			(color 244 250 248 1)
+		)
+		(uuid "e99eb6c9-ed25-501e-822f-547e7afe0467")
+		(property "Sheetname" "01 USB and charge"
+			(at 20.32 50.3174 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.69 1.69)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "01_Input.kicad_sch"
+			(at 20.32 89.3064 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.14 1.14)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 214.63 53.34)
+		(size 185.42 33.782)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 158 193 194 1)
+		)
+		(fill
+			(color 244 250 248 1)
+		)
+		(uuid "ec9bd801-7556-5573-9047-50e94c9b5223")
+		(property "Sheetname" "02 Battery protection"
+			(at 214.63 50.3174 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.69 1.69)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "02_Thermal.kicad_sch"
+			(at 214.63 89.3064 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.14 1.14)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "LittlePaw-Mini-M1"
+				(path "/486c9a73-7037-5d1b-88ba-d432e6242611"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

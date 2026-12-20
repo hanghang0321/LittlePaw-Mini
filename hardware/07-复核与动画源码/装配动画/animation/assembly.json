@@ -1,0 +1,818 @@
+{
+  "units": "mm",
+  "frame": "Right handed. PCB F copper top-left datum is (0,0,0). +X to BOOT, +Y toward antenna, +Z toward F face and mic windows. USB-C exits toward -Y. B plane is z=-1.20. All STL already at installed global positions, no recenter, no final rotation. PCB spans [0,23.40] x [-30,0].",
+  "variants": {
+    "thin": "both+thin",
+    "battery": "both+battery"
+  },
+  "colors": "sRGB hex. Cosmetic only.",
+  "pcb": {
+    "id": "PCBA",
+    "step": 5,
+    "from_offset_mm": [
+      0,
+      0,
+      9
+    ],
+    "note": "F 面朝 +Z。H3 和 J1 均在 B 面，端子由下向上接入。装配期间保持按键和电源断开，先接喇叭，接电池以前核极性。"
+  },
+  "notes": [
+    "from_offset_mm 用于爆炸展示，带线局部位移须视为示意。成品线束不允许拆线和拉长。",
+    "装入前体、面盖与电池仓可作为三个可独立准备的组合。先理线、再扣合。电池插头从后往前穿过隔板和背壳，最后接入。",
+    "动画用非等时分解。实装时只按胶壳，禁止沿导线拉扯连接器或热插拔。"
+  ],
+  "parts": [
+    {
+      "id": "01_UI",
+      "name": "操作面盖",
+      "variant": "both",
+      "step": 8,
+      "group": "cover",
+      "color": "#F5F1E6",
+      "file": "01_UI.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        34
+      ],
+      "center_mm": [
+        11.7,
+        -12.15,
+        1.65
+      ],
+      "bounds_mm": [
+        [
+          -2.55,
+          -32.65,
+          -1.7
+        ],
+        [
+          25.95,
+          8.35,
+          5.0
+        ]
+      ],
+      "note": "先倒置面盖，装入左右键帽。末步让 USB-C 朝 Y 负方向，垂直合盖，四角依次扣合。",
+      "sha256": "1f875a0d8731a988c64c9ec084a4b5887f366f687702e9e553258f7bc7064cbd"
+    },
+    {
+      "id": "02_Thin",
+      "name": "薄款后壳",
+      "variant": "thin",
+      "step": 1,
+      "group": "carrier",
+      "color": "#275B5E",
+      "file": "02_Thin.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -16
+      ],
+      "center_mm": [
+        11.7,
+        -12.15,
+        -8.025
+      ],
+      "bounds_mm": [
+        [
+          -2.55,
+          -32.65,
+          -16.75
+        ],
+        [
+          25.95,
+          8.35,
+          0.7
+        ]
+      ],
+      "note": "背面格栅朝外，开槽对准 USB-C。声腔放在裸露的内侧台阶上。",
+      "sha256": "ccd038657da7107d3ef012df166c118805674a18e20ee1f191fbb7122e1b8ea0"
+    },
+    {
+      "id": "04_Carrier",
+      "name": "电池款音腔托架",
+      "variant": "battery",
+      "step": 1,
+      "group": "carrier",
+      "color": "#275B5E",
+      "file": "04_Carrier.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -16
+      ],
+      "center_mm": [
+        11.7,
+        -12.15,
+        -7.725
+      ],
+      "bounds_mm": [
+        [
+          -2.55,
+          -32.65,
+          -16.15
+        ],
+        [
+          25.95,
+          8.35,
+          0.7
+        ]
+      ],
+      "note": "大开口对准扬声器。上方小矩孔用于电池线。",
+      "sha256": "9da717e3f1f020393f4875e56a5eadf6e0cf330c94624e10c8bed3fd6eab9c31"
+    },
+    {
+      "id": "05_VentDeck",
+      "name": "出声层和隔板",
+      "variant": "battery",
+      "step": 2,
+      "group": "deck",
+      "color": "#73AC9B",
+      "file": "05_VentDeck.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -31
+      ],
+      "center_mm": [
+        11.7,
+        -16.4,
+        -12.91
+      ],
+      "bounds_mm": [
+        [
+          -7.6,
+          -41.15,
+          -19.4
+        ],
+        [
+          31.0,
+          8.35,
+          -6.42
+        ]
+      ],
+      "note": "隔板平面朝电池，四个外扣朝音腔托架。三边出音窗必须保持畅通。",
+      "sha256": "407f157ff2d9ea807a2aa407d2cdb214f87d17603d18993d5272e018eae9713c"
+    },
+    {
+      "id": "Seal_SPK",
+      "name": "扬声器闭孔双面胶框",
+      "variant": "both",
+      "step": 3,
+      "group": "speaker_gasket",
+      "color": "#79786B",
+      "file": "Seal_SPK.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -10
+      ],
+      "center_mm": [
+        11.07,
+        -22.82,
+        -14.8
+      ],
+      "bounds_mm": [
+        [
+          0.97,
+          -30.62,
+          -15.3
+        ],
+        [
+          21.17,
+          -15.02,
+          -14.3
+        ]
+      ],
+      "note": "贴在声腔边框上，全周密封。胶带不压振膜。",
+      "sha256": "94d8b745b0b1713d6d81c569ad1de14a0ab07adbb779e184f7921e97c218cbf9"
+    },
+    {
+      "id": "SPK_HR",
+      "name": "扬声器原厂音腔",
+      "variant": "both",
+      "step": 4,
+      "group": "speaker",
+      "color": "#20282B",
+      "file": "SPK_HR.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -4
+      ],
+      "center_mm": [
+        11.07,
+        -22.82,
+        -9.05
+      ],
+      "bounds_mm": [
+        [
+          0.77,
+          -30.82,
+          -14.3
+        ],
+        [
+          21.37,
+          -14.82,
+          -3.8
+        ]
+      ],
+      "note": "振膜朝 Z 负向。出线位于 X 正侧靠天线端。",
+      "sha256": "cd42ed47c6ce91f23b4b0c0e22e61841fb945fd409065182286f640b461ef7d4"
+    },
+    {
+      "id": "SPK_membrane",
+      "name": "振膜示意",
+      "variant": "both",
+      "step": 4,
+      "group": "speaker",
+      "color": "#3C4449",
+      "file": "SPK_membrane.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -4
+      ],
+      "center_mm": [
+        11.07,
+        -22.82,
+        -13.93
+      ],
+      "bounds_mm": [
+        [
+          3.41,
+          -28.13,
+          -14.07
+        ],
+        [
+          18.73,
+          -17.51,
+          -13.79
+        ]
+      ],
+      "note": "振膜朝 Z 负向。出线位于 X 正侧靠天线端。",
+      "sha256": "f0f5680884e350197e6c7c4929170529cbaf709cc0f2cacb7bb3bb8acaf6129f"
+    },
+    {
+      "id": "SPK_dustcap",
+      "name": "防尘帽示意",
+      "variant": "both",
+      "step": 4,
+      "group": "speaker",
+      "color": "#12171B",
+      "file": "SPK_dustcap.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -4
+      ],
+      "center_mm": [
+        11.07,
+        -22.82,
+        -14.125
+      ],
+      "bounds_mm": [
+        [
+          5.37,
+          -26.17,
+          -14.18
+        ],
+        [
+          16.77,
+          -19.47,
+          -14.07
+        ]
+      ],
+      "note": "振膜朝 Z 负向。出线位于 X 正侧靠天线端。",
+      "sha256": "b6d0c78298e4c6d423aeaa67ba9553755eeec7772623cafc597eb7a1dbfe8118"
+    },
+    {
+      "id": "SPK_P",
+      "name": "扬声器红线正",
+      "variant": "both",
+      "step": 5,
+      "group": "speaker_leads",
+      "color": "#D95137",
+      "file": "SPK_P.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -4
+      ],
+      "center_mm": [
+        19.191,
+        -12.9225,
+        -9.8475
+      ],
+      "bounds_mm": [
+        [
+          15.137,
+          -18.335,
+          -12.745
+        ],
+        [
+          23.245,
+          -7.51,
+          -6.95
+        ]
+      ],
+      "note": "H3 1 黑负 2 红正。只握胶壳，沿 +Z 对准插入板背座。先核实原厂胶壳 1 号腔接黑线，2 号腔接红线。",
+      "sha256": "62c58b40c30e81b424d1b031d5f788daa40140881f83864666a001c97a29bb53"
+    },
+    {
+      "id": "SPK_N",
+      "name": "扬声器黑线负",
+      "variant": "both",
+      "step": 5,
+      "group": "speaker_leads",
+      "color": "#20232D",
+      "file": "SPK_N.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -4
+      ],
+      "center_mm": [
+        20.1272,
+        -12.6975,
+        -10.2475
+      ],
+      "bounds_mm": [
+        [
+          17.0095,
+          -19.135,
+          -13.5449
+        ],
+        [
+          23.245,
+          -6.2601,
+          -6.95
+        ]
+      ],
+      "note": "H3 1 黑负 2 红正。只握胶壳，沿 +Z 对准插入板背座。先核实原厂胶壳 1 号腔接黑线，2 号腔接红线。",
+      "sha256": "3224be586d85cea7dc5e1a5bbd9b9744b306367abb18924683bf261b27b34bb8"
+    },
+    {
+      "id": "51021",
+      "name": "PicoBlade 51021-0200 露出段",
+      "variant": "both",
+      "step": 5,
+      "group": "speaker_leads",
+      "color": "#E1DECA",
+      "file": "51021.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -4
+      ],
+      "center_mm": [
+        19.8,
+        -7.2,
+        -6.425
+      ],
+      "bounds_mm": [
+        [
+          18.2,
+          -9.325,
+          -6.95
+        ],
+        [
+          21.4,
+          -5.075,
+          -5.9
+        ]
+      ],
+      "note": "H3 1 黑负 2 红正。只握胶壳，沿 +Z 对准插入板背座。先核实原厂胶壳 1 号腔接黑线，2 号腔接红线。",
+      "sha256": "96d12c217dc7baf66aa6c3b4ffa7f8a267e13588ddb9e3d847888584e3abea33"
+    },
+    {
+      "id": "06_Bay",
+      "name": "隔离电池托",
+      "variant": "battery",
+      "step": 6,
+      "group": "tray",
+      "color": "#2A5457",
+      "file": "06_Bay.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -68
+      ],
+      "center_mm": [
+        11.7,
+        -16.4,
+        -25.705
+      ],
+      "bounds_mm": [
+        [
+          -7.6,
+          -41.15,
+          -34.55
+        ],
+        [
+          31.0,
+          8.35,
+          -16.86
+        ]
+      ],
+      "note": "固定绝缘贴和成品电池。线束穿过两层小矩孔，断电核极性后插入 J1，最后四角压合。",
+      "sha256": "25f3e22d68d8fa16c209578248e7ee5ad0e65f1ac8a6b9db7d4654d216a73f12"
+    },
+    {
+      "id": "Strip1",
+      "name": "电池绝缘固定贴 1",
+      "variant": "battery",
+      "step": 6,
+      "group": "pack_tape",
+      "color": "#D3D9CE",
+      "file": "Strip1.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -59
+      ],
+      "center_mm": [
+        4.5,
+        -20.3,
+        -32.99
+      ],
+      "bounds_mm": [
+        [
+          1.5,
+          -34.3,
+          -33.2
+        ],
+        [
+          7.5,
+          -6.3,
+          -32.78
+        ]
+      ],
+      "note": "绝缘固定，胶层不超过 0.42 mm。",
+      "sha256": "55b1d7cc24468b1a4688b1a61fd28446fdd94d0533b7361f94836648f725ea6f"
+    },
+    {
+      "id": "Strip2",
+      "name": "电池绝缘固定贴 2",
+      "variant": "battery",
+      "step": 6,
+      "group": "pack_tape",
+      "color": "#D3D9CE",
+      "file": "Strip2.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -59
+      ],
+      "center_mm": [
+        18.9,
+        -20.3,
+        -32.99
+      ],
+      "bounds_mm": [
+        [
+          15.9,
+          -34.3,
+          -33.2
+        ],
+        [
+          21.9,
+          -6.3,
+          -32.78
+        ]
+      ],
+      "note": "绝缘固定，胶层不超过 0.42 mm。",
+      "sha256": "53e9220b69796c5a8296c2978492d6b4ba575635a40c275d6d74bac770a3453b"
+    },
+    {
+      "id": "Cell",
+      "name": "带保护板和热敏电阻的成品电池",
+      "variant": "battery",
+      "step": 6,
+      "group": "pack",
+      "color": "#899495",
+      "file": "Cell.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -51
+      ],
+      "center_mm": [
+        11.7,
+        -19.65,
+        -27.28
+      ],
+      "bounds_mm": [
+        [
+          -4.3,
+          -39.15,
+          -32.78
+        ],
+        [
+          27.7,
+          -0.15,
+          -21.78
+        ]
+      ],
+      "note": "含膜、温感和保护板最大 39×32×11 mm，出线朝 Y 正向。不可挤压。",
+      "sha256": "8314ec4300a8b486842f71bc163dac8defd7d95f8571b7d6c8c718a25bd6f22e"
+    },
+    {
+      "id": "BAT_P",
+      "name": "电池正极",
+      "variant": "battery",
+      "step": 6,
+      "group": "pack_leads",
+      "color": "#D95137",
+      "file": "BAT_P.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -51
+      ],
+      "center_mm": [
+        9.4,
+        -0.4573,
+        -18.79
+      ],
+      "bounds_mm": [
+        [
+          8.9,
+          -6.05,
+          -27.78
+        ],
+        [
+          9.9,
+          5.1354,
+          -9.8
+        ]
+      ],
+      "note": "断开 USB-C。先把插头由隔板穿向主板，再对准 J1，沿 +Z 插入。1 正 2 温度 3 负。",
+      "sha256": "a307c9912ead581ec2c67416eed8cf709be2d3c47ce77e5766b9fa1f3ce559a6"
+    },
+    {
+      "id": "BAT_T",
+      "name": "温度检测",
+      "variant": "battery",
+      "step": 6,
+      "group": "pack_leads",
+      "color": "#F4BD48",
+      "file": "BAT_T.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -51
+      ],
+      "center_mm": [
+        11.4,
+        -0.4573,
+        -18.79
+      ],
+      "bounds_mm": [
+        [
+          10.9,
+          -6.05,
+          -27.78
+        ],
+        [
+          11.9,
+          5.1354,
+          -9.8
+        ]
+      ],
+      "note": "断开 USB-C。先把插头由隔板穿向主板，再对准 J1，沿 +Z 插入。1 正 2 温度 3 负。",
+      "sha256": "ebf17893c7014c9bc7a9a558ba3551abce078a483a5656ae4e17fdb2ee02ee43"
+    },
+    {
+      "id": "BAT_N",
+      "name": "电池负极",
+      "variant": "battery",
+      "step": 6,
+      "group": "pack_leads",
+      "color": "#232831",
+      "file": "BAT_N.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -51
+      ],
+      "center_mm": [
+        13.4,
+        -0.4573,
+        -18.79
+      ],
+      "bounds_mm": [
+        [
+          12.9,
+          -6.05,
+          -27.78
+        ],
+        [
+          13.9,
+          5.1354,
+          -9.8
+        ]
+      ],
+      "note": "断开 USB-C。先把插头由隔板穿向主板，再对准 J1，沿 +Z 插入。1 正 2 温度 3 负。",
+      "sha256": "5830c736b075864557320e7d637ac0934fa4f4b7f07a688b0a4225d8a7c8f452"
+    },
+    {
+      "id": "PHR3",
+      "name": "JST PHR-3 露出段",
+      "variant": "battery",
+      "step": 6,
+      "group": "pack_leads",
+      "color": "#F3EFDC",
+      "file": "PHR3.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        -51
+      ],
+      "center_mm": [
+        11.4,
+        -5.55,
+        -8.8
+      ],
+      "bounds_mm": [
+        [
+          7.5,
+          -7.8,
+          -9.8
+        ],
+        [
+          15.3,
+          -3.3,
+          -7.8
+        ]
+      ],
+      "note": "断开 USB-C。先把插头由隔板穿向主板，再对准 J1，沿 +Z 插入。1 正 2 温度 3 负。",
+      "sha256": "a4cf9e391409b0631ca36d56854711b75a0531798c0aba43f689006d98c0e062"
+    },
+    {
+      "id": "Seal_MIC2",
+      "name": "左侧 MIC2 密封垫",
+      "variant": "both",
+      "step": 7,
+      "group": "mic",
+      "color": "#6B7978",
+      "file": "Seal_MIC2.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        17
+      ],
+      "center_mm": [
+        2.25,
+        -27.25,
+        1.57
+      ],
+      "bounds_mm": [
+        [
+          0.5,
+          -29.4,
+          1.1
+        ],
+        [
+          4.0,
+          -25.1,
+          2.04
+        ]
+      ],
+      "note": "孔中心 2.25, −26.80。孔位靠天线端，避开声孔贴在拾音器顶盖上。",
+      "sha256": "acd4178e70d58e0e5c0fd1227a1ae31254812d95b773c56940d0c9342701a6e0"
+    },
+    {
+      "id": "Seal_MIC1",
+      "name": "右侧 MIC1 密封垫",
+      "variant": "both",
+      "step": 7,
+      "group": "mic",
+      "color": "#6B7978",
+      "file": "Seal_MIC1.stl",
+      "from_offset_mm": [
+        0,
+        0,
+        17
+      ],
+      "center_mm": [
+        21.15,
+        -27.25,
+        1.57
+      ],
+      "bounds_mm": [
+        [
+          19.4,
+          -29.4,
+          1.1
+        ],
+        [
+          22.9,
+          -25.1,
+          2.04
+        ]
+      ],
+      "note": "孔中心 21.15, −26.80。孔位靠天线端，避开声孔贴在拾音器顶盖上。",
+      "sha256": "eb902382170ef2cf43fec84f425f0b2688e198a2e05c00c7464ec23de1802d1b"
+    },
+    {
+      "id": "KeyL",
+      "name": "左侧 RST 键帽",
+      "variant": "both",
+      "step": 8,
+      "group": "keys",
+      "color": "#F2985E",
+      "file": "KeyL.stl",
+      "from_offset_mm": [
+        -12,
+        0,
+        26
+      ],
+      "center_mm": [
+        -2.045,
+        -22.25,
+        0.95
+      ],
+      "bounds_mm": [
+        [
+          -3.125,
+          -25.16,
+          -0.6
+        ],
+        [
+          -0.965,
+          -19.34,
+          2.5
+        ]
+      ],
+      "note": "窄头朝外，宽面朝开关。按键帽从面盖开口沿 +Z 滑入，保持到合盖。",
+      "sha256": "e97b4a625e45980fc2708a0e8d0071e5165299d60e184e81174e2d22b51d5d4b"
+    },
+    {
+      "id": "03_Key",
+      "name": "右侧 BOOT 键帽",
+      "variant": "both",
+      "step": 8,
+      "group": "keys",
+      "color": "#F2985E",
+      "file": "03_Key.stl",
+      "from_offset_mm": [
+        12,
+        0,
+        26
+      ],
+      "center_mm": [
+        25.445,
+        -22.25,
+        0.95
+      ],
+      "bounds_mm": [
+        [
+          24.365,
+          -25.16,
+          -0.6
+        ],
+        [
+          26.525,
+          -19.34,
+          2.5
+        ]
+      ],
+      "note": "窄头朝外，宽面朝开关。按键帽从面盖开口沿 +Z 滑入，保持到合盖。",
+      "sha256": "c941ce3d0f9fe356b8de3dad2cfb1fd389a7e12756b1eea75872fdbc0d7b40d4"
+    },
+    {
+      "id": "07_EdgeStand",
+      "name": "可选薄款侧立底托",
+      "variant": "thin",
+      "step": 9,
+      "group": "stand",
+      "color": "#80B2A1",
+      "file": "07_EdgeStand.stl",
+      "from_offset_mm": [
+        -25,
+        0,
+        0
+      ],
+      "center_mm": [
+        -1.9,
+        -12.175,
+        -5.875
+      ],
+      "bounds_mm": [
+        [
+          -5.12,
+          -32.1,
+          -22.5
+        ],
+        [
+          1.32,
+          7.75,
+          10.75
+        ]
+      ],
+      "note": "RST 一侧朝底托，按键悬在槽内。沿 X 负方向落入，USB-C 和出音面均留空。",
+      "sha256": "7463f893747f6226fbb5183955dc64e3eeb0266025aa8f4d382bc9aa7d7d7fb5"
+    }
+  ]
+}

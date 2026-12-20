@@ -1,0 +1,168 @@
+(footprint "M1_R26"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "R26"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(uuid "2bb0f6f7-5abc-47fc-8379-fbec251d4f9f")
+		(effects
+			(font
+				(size 0.205 0.205)
+				(thickness 0.0287)
+			)
+		)
+	)
+	(property "Value" "100K ±1%"
+		(at 0 0.6 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ccbde48f-9f48-4d1d-94e0-c9bb43f4300d")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "Datasheet" "https://jlcpcb.com/partdetail/C106224"
+		(at 0 0.6 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f85fd774-dbc4-4b38-920c-7d2fb72039d8")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0.6 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "14fe05e4-50b9-4085-b999-663c9a9aab38")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "MPN" "RC0201FR-07100KL"
+		(at 0 0.6 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c5b735ef-3328-5bd4-8ea9-36a0fa02311e")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "LCSC" "C106224"
+		(at 0 0.6 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2980102c-ec2b-5237-9182-ff2509333e29")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "Package" "0201"
+		(at 0 0.6 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "66701e7f-5ffd-58fa-92a1-a8af40dd205b")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(sheetname "02 Battery protection")
+	(sheetfile "02_Thermal.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.535 -0.265)
+		(end -0.535 0.265)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ae1f0289-ca64-5cfb-93fd-bbda3accae47")
+	)
+	(fp_line
+		(start -0.535 0.265)
+		(end 0.535 0.265)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1e1c7f61-b45d-57b5-971f-1e93aa00c887")
+	)
+	(fp_line
+		(start 0.535 -0.265)
+		(end -0.535 -0.265)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "508caae2-bf42-5365-a68c-888c8a7336ed")
+	)
+	(fp_line
+		(start 0.535 0.265)
+		(end 0.535 -0.265)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d5764ea8-7ba5-5f3a-91c4-513a97ad837c")
+	)
+	(fp_rect
+		(start -0.3 -0.15)
+		(end 0.3 0.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "619f48a3-464c-56a7-b153-c1bb2d49551b")
+	)
+	(pad "1" smd rect
+		(at -0.28 0)
+		(size 0.32 0.34)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e53e810e-c5b9-5a4f-8ca4-a2a643f8dd01")
+	)
+	(pad "2" smd rect
+		(at 0.28 0)
+		(size 0.32 0.34)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ae868b11-4e67-5670-ad14-ce218431e576")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D/R1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

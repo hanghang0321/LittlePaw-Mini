@@ -1,0 +1,182 @@
+(footprint "M1_LED1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "LED1"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(uuid "7eb53c71-e944-4dc6-9628-7e58c66d45a2")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.042)
+			)
+		)
+	)
+	(property "Value" "GREEN 525nm"
+		(at 0 0.6 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0bf6b264-c33e-4079-a146-f7aa13e6b4bf")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "Datasheet" "https://jlcpcb.com/partdetail/C375447"
+		(at 0 0.6 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "562f2453-6aa6-4fa8-889e-41ebe4b0515a")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0.6 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d6e5f9d6-2b42-4e7c-b74e-706ece3aaa09")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "MPN" "E6C0603VGAC1UDA"
+		(at 0 0.6 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eb0e11d5-7170-56ca-b9d4-98d1581cafc1")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "LCSC" "C375447"
+		(at 0 0.6 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "992cd604-2814-5995-b42e-681011c1201a")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(property "Package" "LED0603"
+		(at 0 0.6 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "45b12652-5497-5a65-bb1d-2ca7e0b5bd00")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.07)
+			)
+		)
+	)
+	(sheetname "04 Controller")
+	(sheetfile "04_Controller.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.26 -0.51)
+		(end -1.26 0.51)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "353f92f3-103a-546a-89a5-a4e53ca8adc5")
+	)
+	(fp_line
+		(start -1.26 0.51)
+		(end 1.26 0.51)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "62e9f9f6-e789-5d1d-9e9d-a50028c92732")
+	)
+	(fp_line
+		(start 1.26 -0.51)
+		(end -1.26 -0.51)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bdd5e2fd-6991-5f01-b702-76d823667b39")
+	)
+	(fp_line
+		(start 1.26 0.51)
+		(end 1.26 -0.51)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f5f7e012-b8ee-58cf-b2c6-fe98fd8843cc")
+	)
+	(fp_rect
+		(start -0.8 -0.4)
+		(end 0.8 0.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "d0fea4c9-ba60-50c3-94fe-b4adf06286e0")
+	)
+	(fp_circle
+		(center -0.62 -0.22)
+		(end -0.53 -0.22)
+		(stroke
+			(width 0.04)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "9ba7ff5c-6041-5779-aa6d-608e608dd95b")
+	)
+	(pad "1" smd rect
+		(at -0.75 0)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "12166c32-fb95-5a7e-950e-891700eaba0c")
+	)
+	(pad "2" smd rect
+		(at 0.75 0)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(zone_connect 1)
+		(thermal_bridge_width 0.225)
+		(thermal_gap 0.21)
+		(uuid "ba8c88dc-12b1-593f-a885-1fead234974e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D/LED1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

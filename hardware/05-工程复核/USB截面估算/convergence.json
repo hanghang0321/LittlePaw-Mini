@@ -1,0 +1,294 @@
+{
+  "series_plate_relative_error": 1.4210854715202004e-14,
+  "file_sha256": "7c2e9b994ee76ad444da64429f9f03befbf6ea996d22e5f981613d424d44fe1e",
+  "runs": [
+    {
+      "gap": 0.14698485,
+      "cases": [
+        "base",
+        "fine",
+        "finer_flip",
+        "far5_dirichlet",
+        "far5_flip"
+      ],
+      "data": [
+        {
+          "ohm": 87.2905,
+          "eff_Dk": 2.93133,
+          "C_air_pF_m": 44.63857,
+          "C_odd_pF_m": 130.85021,
+          "vertices": 9020
+        },
+        {
+          "ohm": 87.4745,
+          "eff_Dk": 2.93093,
+          "C_air_pF_m": 44.54772,
+          "C_odd_pF_m": 130.56617,
+          "vertices": 19800
+        },
+        {
+          "ohm": 87.5467,
+          "eff_Dk": 2.93076,
+          "C_air_pF_m": 44.51224,
+          "C_odd_pF_m": 130.45479,
+          "vertices": 33852
+        },
+        {
+          "ohm": 87.2899,
+          "eff_Dk": 2.93131,
+          "C_air_pF_m": 44.63903,
+          "C_odd_pF_m": 130.85068,
+          "vertices": 10502
+        },
+        {
+          "ohm": 87.2947,
+          "eff_Dk": 2.93121,
+          "C_air_pF_m": 44.6373,
+          "C_odd_pF_m": 130.84135,
+          "vertices": 10502
+        }
+      ],
+      "spread_ohm": 0.2568
+    },
+    {
+      "gap": 0.20355339,
+      "cases": [
+        "base",
+        "fine",
+        "finer_flip",
+        "far5_dirichlet",
+        "far5_flip"
+      ],
+      "data": [
+        {
+          "ohm": 91.798,
+          "eff_Dk": 2.95903,
+          "C_air_pF_m": 42.24757,
+          "C_odd_pF_m": 125.01171,
+          "vertices": 9266
+        },
+        {
+          "ohm": 91.9793,
+          "eff_Dk": 2.95872,
+          "C_air_pF_m": 42.16646,
+          "C_odd_pF_m": 124.75878,
+          "vertices": 20280
+        },
+        {
+          "ohm": 92.0508,
+          "eff_Dk": 2.9586,
+          "C_air_pF_m": 42.13456,
+          "C_odd_pF_m": 124.6595,
+          "vertices": 34632
+        },
+        {
+          "ohm": 91.797,
+          "eff_Dk": 2.959,
+          "C_air_pF_m": 42.24822,
+          "C_odd_pF_m": 125.01238,
+          "vertices": 10769
+        },
+        {
+          "ohm": 91.7996,
+          "eff_Dk": 2.95896,
+          "C_air_pF_m": 42.24731,
+          "C_odd_pF_m": 125.00795,
+          "vertices": 10769
+        }
+      ],
+      "spread_ohm": 0.2538
+    },
+    {
+      "gap": 0.21769553,
+      "cases": [
+        "base",
+        "fine",
+        "finer_flip",
+        "far5_dirichlet",
+        "far5_flip"
+      ],
+      "data": [
+        {
+          "ohm": 92.5803,
+          "eff_Dk": 2.96613,
+          "C_air_pF_m": 41.84043,
+          "C_odd_pF_m": 124.10398,
+          "vertices": 9266
+        },
+        {
+          "ohm": 92.7654,
+          "eff_Dk": 2.96581,
+          "C_air_pF_m": 41.7591,
+          "C_odd_pF_m": 123.84971,
+          "vertices": 20400
+        },
+        {
+          "ohm": 92.8364,
+          "eff_Dk": 2.96571,
+          "C_air_pF_m": 41.72794,
+          "C_odd_pF_m": 123.75278,
+          "vertices": 34788
+        },
+        {
+          "ohm": 92.5792,
+          "eff_Dk": 2.96609,
+          "C_air_pF_m": 41.84113,
+          "C_odd_pF_m": 124.1047,
+          "vertices": 10769
+        },
+        {
+          "ohm": 92.5815,
+          "eff_Dk": 2.96606,
+          "C_air_pF_m": 41.84033,
+          "C_odd_pF_m": 124.10089,
+          "vertices": 10769
+        }
+      ],
+      "spread_ohm": 0.2572
+    },
+    {
+      "gap": 0.22,
+      "cases": [
+        "base",
+        "fine",
+        "finer_flip",
+        "far5_dirichlet",
+        "far5_flip"
+      ],
+      "data": [
+        {
+          "ohm": 92.698,
+          "eff_Dk": 2.96727,
+          "C_air_pF_m": 41.77921,
+          "C_odd_pF_m": 123.97038,
+          "vertices": 9266
+        },
+        {
+          "ohm": 92.8838,
+          "eff_Dk": 2.96696,
+          "C_air_pF_m": 41.69781,
+          "C_odd_pF_m": 123.71578,
+          "vertices": 20400
+        },
+        {
+          "ohm": 92.9549,
+          "eff_Dk": 2.96685,
+          "C_air_pF_m": 41.66668,
+          "C_odd_pF_m": 123.6189,
+          "vertices": 34788
+        },
+        {
+          "ohm": 92.6969,
+          "eff_Dk": 2.96724,
+          "C_air_pF_m": 41.77992,
+          "C_odd_pF_m": 123.97111,
+          "vertices": 10769
+        },
+        {
+          "ohm": 92.6992,
+          "eff_Dk": 2.96721,
+          "C_air_pF_m": 41.77914,
+          "C_odd_pF_m": 123.96739,
+          "vertices": 10769
+        }
+      ],
+      "spread_ohm": 0.258
+    },
+    {
+      "gap": 0.35,
+      "cases": [
+        "base",
+        "fine",
+        "finer_flip",
+        "far5_dirichlet",
+        "far5_flip"
+      ],
+      "data": [
+        {
+          "ohm": 96.734,
+          "eff_Dk": 3.0229,
+          "C_air_pF_m": 39.66599,
+          "C_odd_pF_m": 119.90636,
+          "vertices": 9676
+        },
+        {
+          "ohm": 96.9193,
+          "eff_Dk": 3.02259,
+          "C_air_pF_m": 39.59222,
+          "C_odd_pF_m": 119.67086,
+          "vertices": 21000
+        },
+        {
+          "ohm": 96.9912,
+          "eff_Dk": 3.02248,
+          "C_air_pF_m": 39.56353,
+          "C_odd_pF_m": 119.58015,
+          "vertices": 35724
+        },
+        {
+          "ohm": 96.7318,
+          "eff_Dk": 3.02283,
+          "C_air_pF_m": 39.66732,
+          "C_odd_pF_m": 119.90773,
+          "vertices": 11214
+        },
+        {
+          "ohm": 96.7327,
+          "eff_Dk": 3.02283,
+          "C_air_pF_m": 39.66697,
+          "C_odd_pF_m": 119.90643,
+          "vertices": 11214
+        }
+      ],
+      "spread_ohm": 0.2594
+    },
+    {
+      "gap": 0.35204581,
+      "cases": [
+        "base",
+        "fine",
+        "finer_flip",
+        "far5_dirichlet",
+        "far5_flip"
+      ],
+      "data": [
+        {
+          "ohm": 96.7708,
+          "eff_Dk": 3.02361,
+          "C_air_pF_m": 39.64622,
+          "C_odd_pF_m": 119.87489,
+          "vertices": 9676
+        },
+        {
+          "ohm": 96.9561,
+          "eff_Dk": 3.0233,
+          "C_air_pF_m": 39.5725,
+          "C_odd_pF_m": 119.63949,
+          "vertices": 21000
+        },
+        {
+          "ohm": 97.0279,
+          "eff_Dk": 3.0232,
+          "C_air_pF_m": 39.54389,
+          "C_odd_pF_m": 119.549,
+          "vertices": 35724
+        },
+        {
+          "ohm": 96.7686,
+          "eff_Dk": 3.02355,
+          "C_air_pF_m": 39.64756,
+          "C_odd_pF_m": 119.87627,
+          "vertices": 11214
+        },
+        {
+          "ohm": 96.7695,
+          "eff_Dk": 3.02354,
+          "C_air_pF_m": 39.64721,
+          "C_odd_pF_m": 119.87497,
+          "vertices": 11214
+        }
+      ],
+      "spread_ohm": 0.2593
+    }
+  ]
+}

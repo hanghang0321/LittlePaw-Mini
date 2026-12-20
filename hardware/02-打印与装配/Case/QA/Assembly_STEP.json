@@ -1,0 +1,66 @@
+{
+  "native_step": "f16bffde2007c8a9b4b966fa07efddead920c2c1f85c857d77aab567b2717920",
+  "pcb_count": 131,
+  "note": "The 1.20 mm outline uses the native STEP board face and its mechanical holes and slots. Routing, copper zones and the small vias are omitted. Exporter offsets are removed from the component planes. Each solid is a reference model. Adhesive compresses at real contacts.",
+  "thin": {
+    "filename": "Thin_M13.step",
+    "sha256": "4d248500669968aa57e9cdb597aec3f13bd4fb7d12f449e8986d2777ab5151f1",
+    "solid_count": 706,
+    "dimensions_mm": [
+      29.65,
+      41.0,
+      21.75
+    ],
+    "valid": true,
+    "parts": [
+      "01_UI",
+      "02_Thin",
+      "Seal_SPK",
+      "SPK_HR",
+      "SPK_membrane",
+      "SPK_dustcap",
+      "SPK_P",
+      "SPK_N",
+      "51021",
+      "Seal_MIC2",
+      "Seal_MIC1",
+      "KeyL",
+      "03_Key"
+    ]
+  },
+  "battery": {
+    "filename": "Battery_M13.step",
+    "sha256": "2d39b3fea64d7899b239b78efc7e7b1ec7a363bc90b9f50da6c784457980fc7b",
+    "solid_count": 715,
+    "dimensions_mm": [
+      38.6,
+      49.5,
+      39.55
+    ],
+    "valid": true,
+    "parts": [
+      "01_UI",
+      "04_Carrier",
+      "05_VentDeck",
+      "Seal_SPK",
+      "SPK_HR",
+      "SPK_membrane",
+      "SPK_dustcap",
+      "SPK_P",
+      "SPK_N",
+      "51021",
+      "06_Bay",
+      "Strip1",
+      "Strip2",
+      "Cell",
+      "BAT_P",
+      "BAT_T",
+      "BAT_N",
+      "PHR3",
+      "Seal_MIC2",
+      "Seal_MIC1",
+      "KeyL",
+      "03_Key"
+    ]
+  }
+}
