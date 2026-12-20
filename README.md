@@ -8,7 +8,15 @@
 
 > **第一次来，先看动画就好。** 下载上面的 HTML，用电脑上的 Chrome 或 Edge 打开。先选「续航版」或「轻薄版」，再打开「每步停」，就可以一边转动模型，一边看插头和键帽怎么装。动画单独下载就能离线用。
 
-**当前进度**　M13 是供首件试制的开源硬件，已做文件检查和数字试装，尚未实物打样、打印或通电。包里有离线硬件自检程序。想让它聊天，还需要另外适配语音应用和服务。
+**当前进度**　M13 是供首件试制的开源硬件，已做文件检查和数字试装，尚未实物打样、打印或通电。硬件包中保留离线自检程序，配套日常语音固件已单独提供。
+
+## 🎙️ 让小爪开口说话
+
+**[下载Mini M13 推荐语音固件](https://github.com/hanghang0321/LittlePaw-Firmware/releases/download/v1.0.0/LittlePaw-Mini-M13-Voice-0x0.bin)**　·　[Windows 控制台，内置镜像](https://github.com/hanghang0321/LittlePaw-Console/releases/download/v1.0.0/LittlePaw-Console-Windows-x64.exe)　·　[其他系统](https://github.com/hanghang0321/LittlePaw-Console/releases/tag/v1.0.0)
+
+第一次上电，请先按[原版工装手册](hardware/06-首件测试/Mini-Fixture/01-先做首板自检.md)做硬件自检。通过后，再到 [software](software) 使用这一版的语音程序。原硬件压缩包仍按发布时的内容保留。日常程序从 `0x0` 写入，会覆盖配网区。换 Wi-Fi 时不用重刷。
+
+[配网和按键说明](software/README.md)　·　[校验值](software/SHA256SUMS.txt)　·　[本板固件源码](https://github.com/hanghang0321/LittlePaw-Firmware/tree/v1.0.0/mini)　·　[控制台源码](https://github.com/hanghang0321/LittlePaw-Console)
 
 ## 🧸 先挑一个小窝
 
@@ -88,7 +96,7 @@ FR-4，成品厚 1.20 mm，沉金，绿油白字。由正面向背面排列。�
 
 ## 🐾 一起养小爪
 
-本项目原创设计采用 [CERN-OHL-P 2.0](LICENSE)，允许商用和改版。分发时请保留许可和来源说明，分发修改版源文件时请写明改了什么、何时修改。参考设计与第三方组件各自适用的条款见 [NOTICE](NOTICE.md)。
+本项目原创硬件设计采用 [CERN-OHL-P 2.0](LICENSE)，允许商用和改版。分发时请保留许可和来源说明，分发修改版源文件时请写明改了什么、何时修改。参考设计与第三方组件各自适用的条款见 [NOTICE](NOTICE.md)。
 
 [本版发布页](https://github.com/hanghang0321/LittlePaw-Mini/releases/tag/M13) · [硬件文件校验表](hardware/SHA256SUMS.txt) · [反馈打样结果](https://github.com/hanghang0321/LittlePaw-Mini/issues)
 
